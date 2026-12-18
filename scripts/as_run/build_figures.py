@@ -467,17 +467,42 @@ def channels_svg():
     return '\n'.join(o), W, H
 
 
+# ------------------------------------------------------------------ figure D: members and flow as one picture
+def members_flow_svg():
+    """One picture: the members figure on the left, scaled to the flow chart's height, and the flow chart on the right
+    (the owner's request of Dec. 18, 2026: "splicing flow.png (right side) to members.png (left side)"). Both are the
+    drawings of members.svg and flow.svg, nested unchanged; nothing is drawn again here."""
+    import re
+    f, fw, fh = flow_svg()
+    m, mw, mh = members_svg()
+    lw, gap = round(mw * fh / mh), 60
+
+    def nest(svg, x, w, h):
+        head, rest = svg.split('>', 1)
+        head, n = re.subn(r' width="[\d.]+" height="[\d.]+"', f' x="{x}" y="0" width="{w}" height="{h}"', head, count=1)
+        assert n == 1, 'the nested figure has no width and height to replace'
+        return head + '>' + rest
+    W = lw + gap + fw
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" id="members_flow" viewBox="0 0 {W} {fh}" width="{W}" height="{fh}" font-family=\'{FONT}\' role="img" '
+         'aria-label="Gifts to members of Congress from each side, politician by politician, beside the flow chart of money on record from Nvidia\'s side and from Anthropic\'s side">',
+         f'<rect width="{W}" height="{fh}" fill="{PAPER}"/>', nest(m, 0, lw, fh), nest(f, lw + gap, fw, fh),
+         f'<line x1="{lw + gap / 2}" y1="60" x2="{lw + gap / 2}" y2="{fh - 60}" stroke="{GRID}" stroke-width="2"/>', '</svg>']
+    return '\n'.join(o), W, fh
+
+
 def main():
     f, fw, fh = flow_svg()
     m, mw, mh = members_svg()
     c, cw, ch = channels_svg()
+    mf, mfw, mfh = members_flow_svg()
     if '--write' in sys.argv:
         (P / 'figure').mkdir(exist_ok=True)
         (P / 'figure/channels.svg').write_text(c, encoding='utf-8')
         (P / 'figure').mkdir(exist_ok=True)
         (P / 'figure/flow.svg').write_text(f, encoding='utf-8')
         (P / 'figure/members.svg').write_text(m, encoding='utf-8')
-    print('flow', fw, fh, len(f), '| members', mw, mh, len(m), '| channels', cw, ch, len(c))
+        (P / 'figure/members_flow.svg').write_text(mf, encoding='utf-8')
+    print('flow', fw, fh, len(f), '| members', mw, mh, len(m), '| channels', cw, ch, len(c), '| members_flow', mfw, mfh, len(mf))
 
 
 if __name__ == '__main__':

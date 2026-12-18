@@ -31,7 +31,9 @@ the cards are cut from.
   printed in both). Their type is small: they are for a page, not a phone. A third detailed figure of the study,
   channel by channel, is not published here; the card `cards/money_1_channels.png` carries its rows, and the tables
   and scripts still name it.
-- `SHA256SUMS_pictures.txt`: the sha256 of the 24 pictures.
+- `members_flow.png` (and `.svg`): the same two drawings as one wide picture, `members` on the left and `flow` on the
+  right.
+- `SHA256SUMS_pictures.txt`: the sha256 of the 25 pictures.
 
 ## The count, and its rule
 
