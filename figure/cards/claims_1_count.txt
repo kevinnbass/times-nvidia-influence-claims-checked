@@ -1,0 +1,24 @@
+THE TIMES ON NVIDIA · 69 CLAIMS CHECKED
+The Times says 20 times, in its own voice, that Nvidia or Huang did something
+
+Counted: sentences that at least three of four readers (A.I. models, working apart) took as the article’s own, naming no source and not hedged, about an act of Nvidia, Huang or its staff: 20 of the 69 claims checked.
+
+7of 20
+stand on a public record or a named person
+7 stand: 3 on the public record, 4 on a named source
+8 in part: 7 supported in part, 1 with the event documented but not Nvidia’s part
+5 thin: 1 on unnamed sources only, 4 with no source
+
+Each reader alone counts 15 to 24 such sentences, and 29% to 36% of them stand.
+
+AMONG THE 7 THAT STAND
+Nvidia paid nearly $5 million to about 30 lobbyists in 2025.
+On the public record. Matches the filings: $4,970,000, up from $640,000 in 2024.
+Nvidia pressed think-tank analysts to soften their criticism.
+A named source. One analyst, Samuel Hammond, says so by name.
+AMONG THE 13 THAT DO NOT, OR ONLY IN PART
+Nvidia enlisted three Washington firms that did not disclose the work.
+Supported in part. One of the three confirms Nvidia was a client.
+Nvidia worked to clear the government of people it saw as roadblocks.
+No source; cannot be checked. The article adds: “It is not clear whether Nvidia named Mr. Brown to anyone in the administration.”
+Standing: what a claim rests on: a public record, a named person, unnamed people, or nothing that can be checked. “How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules,” The New York Times, Dec. 17, 2026. Checks by scripts and A.I. models.

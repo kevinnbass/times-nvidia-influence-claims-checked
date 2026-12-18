@@ -1,0 +1,26 @@
+THE TIMES ON NVIDIA · 69 CLAIMS CHECKED
+6 / 6
+The article’s main claims, its sources and the record
+MEMBERS OF CONGRESS
+
+Nvidia’s allies spread rumors that a staff member of Sen. Banks was paid by a nonprofit tied to the “doomer” movement.
+
+Event documented; Nvidia’s part is not·In the article: No source given.
+
+The record. The staff member is on the record: the Horizon Institute, which Politico reported Open Philanthropy effectively created, lists two of its A.I. fellows in Banks’s office, in 2025 and 2026. (The article does not name the group; Horizon is this study’s reading.) Who repeated it, and for whom, is not shown.
+
+“Money really does purchase influence”: Sen. Josh Hawley.
+
+A named source, on the record·In the article: Hawley, by name.
+
+The record. The article reports no gift to any member of Congress. Filings since Jan. 1, 2025 show Hawley’s committees received $0 from Nvidia’s side and $8,000 from Anthropic’s ($7,000 from its employees, $1,000 from its lobbyists). In mid-December 2026 he introduced a ban on A.I. chip exports to China.
+
+THE OUTCOME
+
+“Mr. Huang had won.”
+
+Supported in part·In the article: No source given.
+
+The record. On policy, yes for 2025: licenses for the H20 in August, the H200 allowed in December. On sales, little: Nvidia’s own filing says it was “effectively foreclosed from the China market by U.S. export controls”, and that China’s government was “discouraging customers from purchasing our products”.
+
+Standing: what a claim rests on: a public record, a named person, unnamed people, or nothing that can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Checks by scripts and A.I. models.

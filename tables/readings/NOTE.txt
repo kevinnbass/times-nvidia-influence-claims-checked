@@ -1,0 +1,12 @@
+The four readers’ tables as published here.
+
+The columns deciding_words and source_words hold the first 6 words of the passage of the article each reader
+copied as the words that decided its reading, not the passage: the article’s text is the Times’s. Each reader’s
+answers (who asserts the statement, whose act it is, whether the article hedges it) are unchanged, and the count
+is made from those answers alone (tables/claims_voice.tsv).
+
+sha256 of the full tables, which the author keeps:
+0ffe88bed3d52d3210697b44ae7480b622ecfb877941484c522816fe92eec9e3  reader_a.tsv
+8ec3362855afb3294a353971ee9f436ae5423849d3a81d59aeb9bd126c6b0512  reader_b.tsv
+9e9d128e5c9b7effabd7b44a86cd3f2d40609a6b1aaf056db67b0612ef1b1985  reader_c.tsv
+ecd9c0c7f08f342e26c1f3e48cd586038d19c60d8dc9d9f9d8b465a49358da82  reader_d.tsv

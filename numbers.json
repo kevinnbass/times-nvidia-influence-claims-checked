@@ -1,0 +1,1866 @@
+{
+ "about": "Every number printed on the 22 cards (figure/cards/NAME.txt), with the table and row it comes from. \"values\" are the figures the card builder fills in (scripts/build_cards.py placeholders and computed rows); \"printed\" lists each number as it appears on each card and where it comes from. Dollar figures are whole dollars as printed; the rows hold cents.",
+ "values_from_other_tables": {
+  "nvidia_2025_lobbyists": {
+   "value": "31",
+   "meaning": "distinct lobbyists named on Nvidia’s own and its outside firms’ quarterly Senate lobbying reports (LD-2) for 2025",
+   "from": "checker H2, table lobbying_by_year.tsv (not public), row side=nvidia year=2025 line=LOBBYISTS, text \"all distinct 31\"; built from the Senate LDA reports (lda.senate.gov) of Nvidia and its five outside firms"
+  }
+ },
+ "claim_counts": {
+  "from": "tables/claims_final.tsv (columns counted, verdict_key)",
+  "values": {
+   "claims checked (rows of tables/claims_final.tsv)": 69,
+   "counted set (column counted = y: three or more of four readers)": 20,
+   "counted set that stands (verdict_key rec or named)": 7,
+   "counted set that does not stand, or only in part": 13,
+   "counted set in part (qual or role)": 8,
+   "counted set thin (unnamed or nocheck)": 5,
+   "counted set: on the public record (verdict_key rec)": 3,
+   "counted set: a named source, on the record (verdict_key named)": 4,
+   "counted set: supported in part (verdict_key qual)": 7,
+   "counted set: event documented, Nvidia’s part not (verdict_key role)": 1,
+   "counted set: unnamed sources only (verdict_key unnamed)": 1,
+   "counted set: no source; cannot be checked (verdict_key nocheck)": 4,
+   "counted set: contradicted by the record (verdict_key wrong)": 0,
+   "all claims: on the public record (verdict_key rec)": 8,
+   "all claims: a named source, on the record (verdict_key named)": 17,
+   "all claims: supported in part (verdict_key qual)": 14,
+   "all claims: event documented, Nvidia’s part not (verdict_key role)": 15,
+   "all claims: unnamed sources only (verdict_key unnamed)": 6,
+   "all claims: no source; cannot be checked (verdict_key nocheck)": 9,
+   "all claims: contradicted by the record (verdict_key wrong)": 0,
+   "counted set: ids": "C08 C14 C15 C29 C32 C33 C46 C06 C07 C11 C12 C10 C13 C61 C67 C68 C01 C16 C20 C34",
+   "counted set: ids that stand": "C08 C33 C11 C12 C68 C16 C34"
+  }
+ },
+ "count_range": {
+  "from": "tables/claims_count_sensitivity.tsv, rows \"reader a alone\" to \"reader d alone\" (and the rule row)",
+  "rows": [
+   {
+    "basis": "reader a alone",
+    "statements": "22",
+    "stand_on_record_or_named_person": "8",
+    "percent": "36",
+    "ids_that_stand": "C08 C11 C12 C16 C33 C34 C38 C68"
+   },
+   {
+    "basis": "reader b alone",
+    "statements": "22",
+    "stand_on_record_or_named_person": "8",
+    "percent": "36",
+    "ids_that_stand": "C08 C11 C12 C16 C33 C34 C38 C68"
+   },
+   {
+    "basis": "reader c alone",
+    "statements": "24",
+    "stand_on_record_or_named_person": "7",
+    "percent": "29",
+    "ids_that_stand": "C08 C11 C12 C16 C33 C34 C68"
+   },
+   {
+    "basis": "reader d alone",
+    "statements": "15",
+    "stand_on_record_or_named_person": "5",
+    "percent": "33",
+    "ids_that_stand": "C08 C11 C12 C33 C68"
+   },
+   {
+    "basis": "all four readers",
+    "statements": "14",
+    "stand_on_record_or_named_person": "5",
+    "percent": "36",
+    "ids_that_stand": "C08 C11 C12 C33 C68"
+   },
+   {
+    "basis": "THE RULE: three or more of four",
+    "statements": "20",
+    "stand_on_record_or_named_person": "7",
+    "percent": "35",
+    "ids_that_stand": "C08 C11 C12 C16 C33 C34 C68"
+   },
+   {
+    "basis": "any two or more",
+    "statements": "23",
+    "stand_on_record_or_named_person": "8",
+    "percent": "35",
+    "ids_that_stand": "C08 C11 C12 C16 C33 C34 C38 C68"
+   },
+   {
+    "basis": "without reader c: two or more of a, b, d",
+    "statements": "22",
+    "stand_on_record_or_named_person": "8",
+    "percent": "36",
+    "ids_that_stand": "C08 C11 C12 C16 C33 C34 C38 C68"
+   },
+   {
+    "basis": "any reader",
+    "statements": "26",
+    "stand_on_record_or_named_person": "8",
+    "percent": "31",
+    "ids_that_stand": "C08 C11 C12 C16 C33 C34 C38 C68"
+   }
+  ],
+  "statements_min": 15,
+  "statements_max": 24,
+  "percent_min": 29,
+  "percent_max": 36
+ },
+ "edges_on_cards": {
+  "AN-CORP-inaugural": {
+   "printed": "$50,000",
+   "usd": "50000.00",
+   "label": "to the 2025 inaugural committee",
+   "window": "2025-01-08",
+   "through": "FEC Form 13 amendment received 2025-08-07",
+   "source": "FEC file 1910509, line 36",
+   "ref": "line 36, F132.147942067, ORG ANTHROPIC, PBC 50000.00; read by the session 2026-12-18",
+   "from": "tables/flow_edges.tsv row AN-CORP-inaugural"
+  },
+  "AN-LOBBYING-2024": {
+   "printed": "$720,000",
+   "usd": "720000.00",
+   "label": "lobbying expenses 2024",
+   "window": "2024",
+   "through": "reports posted to 2025-01-21",
+   "source": "checker H2",
+   "ref": "side=anthropic year=2024 line=IN-HOUSE; lake.lda_filings filing_year 2024 registrant ANTHROPIC, 4 reports",
+   "from": "tables/flow_edges.tsv row AN-LOBBYING-2024"
+  },
+  "AN-LOBBYING-2025": {
+   "printed": "$3,130,000",
+   "usd": "3130000.00",
+   "label": "lobbying expenses 2025",
+   "window": "2025",
+   "through": "reports posted to 2026-10-20",
+   "source": "the nvidia project’s table of Senate lobbying reports (LD-2), lobbying_filings.csv (not public)",
+   "ref": "side=anthropic year=2025 in_house=yes current=yes (4 reports)",
+   "from": "tables/flow_edges.tsv row AN-LOBBYING-2025"
+  },
+  "NV-CORP-inaugural": {
+   "printed": "$1,000,000",
+   "usd": "1000000.00",
+   "label": "to the 2025 inaugural committee",
+   "window": "2025-01-13",
+   "through": "FEC Form 13 amendment received 2025-08-07",
+   "source": "FEC file 1910509, line 600",
+   "ref": "line 600, F132.148073559, ORG NVIDIA CORPORATION 1000000.00; read by the session 2026-12-18",
+   "from": "tables/flow_edges.tsv row NV-CORP-inaugural"
+  },
+  "NV-LOBBYING-2024": {
+   "printed": "$640,000",
+   "usd": "640000.00",
+   "label": "lobbying 2024: fees its two outside firms reported",
+   "window": "2024",
+   "through": "reports posted to 2025-01-21",
+   "source": "checker H2",
+   "ref": "side=nvidia year=2024 line=SUM OF OUTSIDE FIRMS income; lake.lda_filings filing_year 2024 client NVIDIA CORPORATION, 8 reports of 80000.00",
+   "from": "tables/flow_edges.tsv row NV-LOBBYING-2024"
+  },
+  "NV-LOBBYING-2025": {
+   "printed": "$4,970,000",
+   "usd": "4970000.00",
+   "label": "lobbying expenses 2025",
+   "window": "2025",
+   "through": "reports posted to 2026-10-20",
+   "source": "the nvidia project’s table of Senate lobbying reports (LD-2), lobbying_filings.csv (not public)",
+   "ref": "side=nvidia year=2025 in_house=yes current=yes (4 reports)",
+   "from": "tables/flow_edges.tsv row NV-LOBBYING-2025"
+  }
+ },
+ "money_1_channels": [
+  {
+   "row": "LOBBY",
+   "label_table": "tables/card_money_rows.tsv row LOBBY",
+   "nvidia_side": "$9,660,000",
+   "nvidia_edges": [
+    "NV-LOBBYING-2025",
+    "NV-LOBBYING-2026"
+   ],
+   "anthropic_side": "$8,770,000",
+   "anthropic_edges": [
+    "AN-LOBBYING-2025",
+    "AN-LOBBYING-2026"
+   ],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  },
+  {
+   "row": "LOBGIFT",
+   "label_table": "tables/card_money_rows.tsv row LOBGIFT",
+   "nvidia_side": "$444,323",
+   "nvidia_edges": [
+    "NV-LOB-members"
+   ],
+   "anthropic_side": "$541,502",
+   "anthropic_edges": [
+    "AN-LOB-members"
+   ],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  },
+  {
+   "row": "PAC",
+   "label_table": "tables/card_money_rows.tsv row PAC",
+   "nvidia_side": "none / $0",
+   "nvidia_edges": [
+    "NV-PAC-members"
+   ],
+   "anthropic_side": "$220,750",
+   "anthropic_edges": [
+    "AN-PAC-members"
+   ],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  },
+  {
+   "row": "EMPMEM",
+   "label_table": "tables/card_money_rows.tsv row EMPMEM",
+   "nvidia_side": "$280,290",
+   "nvidia_edges": [
+    "NV-EMP-members"
+   ],
+   "anthropic_side": "$7,087,699",
+   "anthropic_edges": [
+    "AN-EMP-members"
+   ],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  },
+  {
+   "row": "EMPALL",
+   "label_table": "tables/card_money_rows.tsv row EMPALL",
+   "nvidia_side": "$2,494,090",
+   "nvidia_edges": [
+    "NV-EMP-ALL"
+   ],
+   "anthropic_side": "$17,496,687",
+   "anthropic_edges": [
+    "AN-EMP-ALL"
+   ],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  },
+  {
+   "row": "STATE",
+   "label_table": "tables/card_money_rows.tsv row STATE",
+   "nvidia_side": "none / $0",
+   "nvidia_edges": [],
+   "anthropic_side": "$6,730,863",
+   "anthropic_edges": [
+    "AN-CORP-state"
+   ],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  },
+  {
+   "row": "CORP",
+   "label_table": "tables/card_money_rows.tsv row CORP",
+   "nvidia_side": "none / $0",
+   "nvidia_edges": [],
+   "anthropic_side": "$40,000,000",
+   "anthropic_edges": [
+    "AN-CORP-PFA"
+   ],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  },
+  {
+   "row": "INAUG",
+   "label_table": "tables/card_money_rows.tsv row INAUG",
+   "nvidia_side": "$1,000,000",
+   "nvidia_edges": [
+    "NV-CORP-inaugural"
+   ],
+   "anthropic_side": "$50,000",
+   "anthropic_edges": [
+    "AN-CORP-inaugural"
+   ],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  },
+  {
+   "row": "BALLROOM",
+   "label_table": "tables/card_money_rows.tsv row BALLROOM",
+   "nvidia_side": "$25,000,000",
+   "nvidia_edges": [
+    "NV-CORP-ballroom"
+   ],
+   "anthropic_side": "none / $0",
+   "anthropic_edges": [],
+   "from": "sum of the rows of tables/flow_edges.tsv named in nvidia_edges and anthropic_edges"
+  }
+ ],
+ "money_2_members": {
+  "from": "tables/member_money_both_sides.tsv (n_direct = Nvidia’s side: its PAC, its employees and lobbyists on its reports, to members’ own committees; a_direct the same for Anthropic’s side), computed by member_values() in scripts/build_cards.py",
+  "values": {
+   "members (rows)": 533,
+   "members with $50,000 or more from Anthropic’s side (a_direct >= 50000)": "58",
+   "members with $50,000 or more from Nvidia’s side (n_direct >= 50000)": "0",
+   "largest from Nvidia’s side (max n_direct)": "$36,438 to Jon Ossoff (member_key ossoff)",
+   "hawley: n_direct, a_direct": "$0, $8,000 (row member_key=hawley)",
+   "banks: n_direct, a_direct": "$1,500, $19,500 (row member_key=banks)",
+   "mast: n_direct, a_direct": "$1,500, $59,500 (row member_key=mast)",
+   "hawley: a_employees, a_lobbyists": "$7,000, $1,000",
+   "all members: sum of n_direct, a_direct": "$705,928, $7,836,826",
+   "Republicans: sum of n_direct, a_direct": "$320,507, $3,841,638",
+   "Democrats: sum of n_direct, a_direct": "$365,080, $3,990,178",
+   "Independents: sum of n_direct, a_direct": "$20,342, $5,010"
+  }
+ },
+ "printed": [
+  {
+   "card": "claims_1_count",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED The Times says",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "20",
+   "context": "ON NVIDIA · 69 CLAIMS CHECKED The Times says 20 times, in its own voice, that",
+   "from": "claim count from tables/claims_final.tsv: the counted set (column counted = y) (filled into tables/card_texts.tsv row lead_h1 column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "20",
+   "context": "about an act of Nvidia, Huang or its staff: 20 of the 69 claims checked.  7o",
+   "from": "claim count from tables/claims_final.tsv: the counted set (column counted = y) (filled into tables/card_texts.tsv row lead_sub column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "69",
+   "context": "act of Nvidia, Huang or its staff: 20 of the 69 claims checked.  7of 20 stand",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row lead_sub column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "7",
+   "context": "or its staff: 20 of the 69 claims checked.  7of 20 stand on a public record",
+   "from": "claim count from tables/claims_final.tsv: counted set that stands (verdict_key rec or named)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "20",
+   "context": "its staff: 20 of the 69 claims checked.  7of 20 stand on a public record or a",
+   "from": "claim count from tables/claims_final.tsv: the counted set (column counted = y)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "7",
+   "context": "0 stand on a public record or a named person 7 stand: 3 on the public record",
+   "from": "claim count from tables/claims_final.tsv: counted set that stands (verdict_key rec or named) (filled into tables/card_texts.tsv row lead_key_stand column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "3",
+   "context": "n a public record or a named person 7 stand: 3 on the public record, 4 on a",
+   "from": "claim count from tables/claims_final.tsv: counted set, verdict_key rec (on the public record) (filled into tables/card_texts.tsv row lead_key_stand column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "4",
+   "context": "amed person 7 stand: 3 on the public record, 4 on a named source 8 in part:",
+   "from": "claim count from tables/claims_final.tsv: counted set, verdict_key named (a named source, on the record) (filled into tables/card_texts.tsv row lead_key_stand column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "8",
+   "context": "3 on the public record, 4 on a named source 8 in part: 7 supported in part,",
+   "from": "claim count from tables/claims_final.tsv: counted set in part (verdict_key qual or role) (filled into tables/card_texts.tsv row lead_key_part column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "7",
+   "context": "ublic record, 4 on a named source 8 in part: 7 supported in part, 1 with the",
+   "from": "claim count from tables/claims_final.tsv: counted set, verdict_key qual (supported in part) (filled into tables/card_texts.tsv row lead_key_part column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "1",
+   "context": "named source 8 in part: 7 supported in part, 1 with the event documented but",
+   "from": "claim count from tables/claims_final.tsv: counted set, verdict_key role (event documented, Nvidia’s part not) (filled into tables/card_texts.tsv row lead_key_part column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "5",
+   "context": "h the event documented but not Nvidia’s part 5 thin: 1 on unnamed sources on",
+   "from": "claim count from tables/claims_final.tsv: counted set thin (verdict_key unnamed or nocheck) (filled into tables/card_texts.tsv row lead_key_thin column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "1",
+   "context": "ent documented but not Nvidia’s part 5 thin: 1 on unnamed sources only, 4 wi",
+   "from": "claim count from tables/claims_final.tsv: counted set, verdict_key unnamed (unnamed sources only) (filled into tables/card_texts.tsv row lead_key_thin column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "4",
+   "context": "ia’s part 5 thin: 1 on unnamed sources only, 4 with no source  Each reader a",
+   "from": "claim count from tables/claims_final.tsv: counted set, verdict_key nocheck (no source; cannot be checked) (filled into tables/card_texts.tsv row lead_key_thin column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "15",
+   "context": ", 4 with no source  Each reader alone counts 15 to 24 such sentences, and 29%",
+   "from": "count range (reader_min) from tables/claims_count_sensitivity.tsv, rows \"reader a alone\" to \"reader d alone\" (filled into tables/card_texts.tsv row lead_range column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "24",
+   "context": "th no source  Each reader alone counts 15 to 24 such sentences, and 29% to 36",
+   "from": "count range (reader_max) from tables/claims_count_sensitivity.tsv, rows \"reader a alone\" to \"reader d alone\" (filled into tables/card_texts.tsv row lead_range column text)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "29%",
+   "context": "er alone counts 15 to 24 such sentences, and 29% to 36% of them stand.  AMONG",
+   "from": "count range: lowest share that stands under one reader (tables/claims_count_sensitivity.tsv)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "36%",
+   "context": "e counts 15 to 24 such sentences, and 29% to 36% of them stand.  AMONG THE 7 T",
+   "from": "count range: highest share that stands under one reader (tables/claims_count_sensitivity.tsv)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "7",
+   "context": "es, and 29% to 36% of them stand.  AMONG THE 7 THAT STAND Nvidia paid nearly",
+   "from": "claim count: counted set that stands (verdict_key rec or named)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "$5 million",
+   "context": ".  AMONG THE 7 THAT STAND Nvidia paid nearly $5 million to about 30 lobbyists in 2025",
+   "from": "typed in tables/card_key_claims.tsv row C33 column says; tables/card_lead.tsv row stands column says; tables/claims_final.tsv row C33 column claim"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "30",
+   "context": "STAND Nvidia paid nearly $5 million to about 30 lobbyists in 2025. On the pub",
+   "from": "typed in tables/card_key_claims.tsv row C33 column says; tables/card_lead.tsv row stands column says"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "2025",
+   "context": "d nearly $5 million to about 30 lobbyists in 2025. On the public record. Matche",
+   "from": "a date, typed in tables/card_key_claims.tsv row C33 column says; tables/card_lead.tsv row stands column says"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "$4,970,000",
+   "context": ". On the public record. Matches the filings: $4,970,000, up from $640,000 in 2024. Nvi",
+   "from": "tables/flow_edges.tsv row NV-LOBBYING-2025 (filled into tables/card_lead.tsv row stands column second)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "$640,000",
+   "context": "rd. Matches the filings: $4,970,000, up from $640,000 in 2024. Nvidia pressed think",
+   "from": "tables/flow_edges.tsv row NV-LOBBYING-2024 (filled into tables/card_lead.tsv row stands column second)"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "2024",
+   "context": "the filings: $4,970,000, up from $640,000 in 2024. Nvidia pressed think-tank an",
+   "from": "a date, typed in tables/card_key_claims.tsv row C11 column record; tables/card_key_claims.tsv row C33 column record; tables/card_key_claims.tsv row C33 column says"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "13",
+   "context": ", Samuel Hammond, says so by name. AMONG THE 13 THAT DO NOT, OR ONLY IN PART",
+   "from": "claim count: counted set that does not stand, or only in part"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "17",
+   "context": "shaped A.I. Rules,” The New York Times, Dec. 17, 2026. Checks by scripts and A",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_1_count",
+   "number": "2026",
+   "context": "ed A.I. Rules,” The New York Times, Dec. 17, 2026. Checks by scripts and A.I. m",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED How the articl",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "69",
+   "context": "NVIDIA · 69 CLAIMS CHECKED How the article’s 69 claims hold up  Every stateme",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row tally_h1 column text)"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "8",
+   "context": ", saved pages and named people’s own words.  8 On the public record 17 A nam",
+   "from": "claim count from tables/claims_final.tsv: all claims, verdict_key rec (on the public record)"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "17",
+   "context": "people’s own words.  8 On the public record 17 A named source, on the record",
+   "from": "claim count from tables/claims_final.tsv: all claims, verdict_key named (a named source, on the record)"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "14",
+   "context": "blic record 17 A named source, on the record 14 Supported in part 15 Event do",
+   "from": "claim count from tables/claims_final.tsv: all claims, verdict_key qual (supported in part)"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "15",
+   "context": "d source, on the record 14 Supported in part 15 Event documented; Nvidia’s pa",
+   "from": "claim count from tables/claims_final.tsv: all claims, verdict_key role (event documented, Nvidia’s part not)"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "6",
+   "context": "rt 15 Event documented; Nvidia’s part is not 6 Unnamed sources only 9 No sou",
+   "from": "claim count from tables/claims_final.tsv: all claims, verdict_key unnamed (unnamed sources only)"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "9",
+   "context": "Nvidia’s part is not 6 Unnamed sources only 9 No source; cannot be checked",
+   "from": "claim count from tables/claims_final.tsv: all claims, verdict_key nocheck (no source; cannot be checked)"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "20",
+   "context": "ank, ITIF, that argued Nvidia’s case on the H20.  What is thin. That Nvidia h",
+   "from": "typed in tables/card_texts.tsv row tally_stands column text"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "17",
+   "context": "shaped A.I. Rules,” The New York Times, Dec. 17, 2026. Checks by scripts and A",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_2_standing",
+   "number": "2026",
+   "context": "ed A.I. Rules,” The New York Times, Dec. 17, 2026. Checks by scripts and A.I. m",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 1 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "1",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 1 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 1 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "$25 million",
+   "context": "n the article: No source given.  Nvidia gave $25 million to the ballroom project.  Sup",
+   "from": "typed in tables/claims_final.tsv row C15 column claim"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "20",
+   "context": "xt does not say lobbying grew.  Warned that H20 sales would be shut down, Hua",
+   "from": "claim count: counted set (column counted = y: three or more of four readers)"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "$5 million",
+   "context": "rticle: No source given.  Nvidia paid nearly $5 million last year to about 30 registe",
+   "from": "typed in tables/card_key_claims.tsv row C33 column says; tables/card_lead.tsv row stands column says; tables/claims_final.tsv row C33 column claim"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "30",
+   "context": "ia paid nearly $5 million last year to about 30 registered lobbyists, up from",
+   "from": "typed in tables/claims_final.tsv row C33 column claim"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "$640,000",
+   "context": "ar to about 30 registered lobbyists, up from $640,000 and five.  On the public reco",
+   "from": "typed in tables/claims_final.tsv row C33 column claim"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_01",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 2 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "2",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 2 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 2 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "2025",
+   "context": "acks joined Huang in the Oval Office in July 2025 to seek H20 sales; Trump late",
+   "from": "a date, typed in tables/claims_final.tsv row C46 column claim"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "20",
+   "context": "ang in the Oval Office in July 2025 to seek H20 sales; Trump later agreed.  S",
+   "from": "typed in tables/claims_final.tsv row C46 column claim"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "2025",
+   "context": "LEFT  Nicholas Brown was summoned in August 2025 and escorted out of the Comme",
+   "from": "a date, typed in tables/claims_final.tsv row C02 column claim"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "2025",
+   "context": "the only RAND staff member at the agency in 2025.  A named source, on the reco",
+   "from": "a date, typed in tables/claims_final.tsv row C04 column claim"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_02",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_03",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 3 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_03",
+   "number": "3",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 3 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_03",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 3 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_03",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_03",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_03",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_04",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 4 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_04",
+   "number": "4",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 4 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_04",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 4 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_04",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_04",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_04",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_05",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 5 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_05",
+   "number": "5",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 5 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_05",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 5 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_05",
+   "number": "2024",
+   "context": "LYSTS, CONTINUED  Nvidia retained Bullpen in 2024 and they compiled and circula",
+   "from": "a date, typed in tables/claims_final.tsv row C62 column claim"
+  },
+  {
+   "card": "claims_all_05",
+   "number": "2025",
+   "context": "the situation”  Hours after Hammond’s March 2025 article, Nvidia’s Meg King so",
+   "from": "a date, typed in tables/claims_final.tsv row C64 column claim"
+  },
+  {
+   "card": "claims_all_05",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_05",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_05",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_06",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 6 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_06",
+   "number": "6",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 6 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_06",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 6 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_06",
+   "number": "250",
+   "context": "Times analysis of archived posts.  More than 250 such accounts posted thousand",
+   "from": "typed in tables/card_key_claims.tsv row C56 column says; tables/claims_final.tsv row C56 column claim"
+  },
+  {
+   "card": "claims_all_06",
+   "number": "11",
+   "context": "harmacy middlemen, and many vanished on Nov. 11.  Event documented; Nvidia’s",
+   "from": "a date, typed in tables/claims_final.tsv row C57 column claim"
+  },
+  {
+   "card": "claims_all_06",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_06",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_06",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_07",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 7 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_07",
+   "number": "7",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 7 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_07",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 7 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_07",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_07",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_07",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_08",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 8 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_08",
+   "number": "8",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 8 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_08",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 8 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_08",
+   "number": "2026",
+   "context": "grew agitated and praised China during a May 2026 tour of Nvidia.  A named sour",
+   "from": "a date, typed in tables/claims_final.tsv row C69 column claim"
+  },
+  {
+   "card": "claims_all_08",
+   "number": "11",
+   "context": "entative Brian Mast, interview.  Mast led an 11-hour closed-door questioning",
+   "from": "typed in tables/claims_final.tsv row C70 column claim"
+  },
+  {
+   "card": "claims_all_08",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_08",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_08",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_09",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 9 / 12 Every c",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_09",
+   "number": "9",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 9 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_09",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 9 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_09",
+   "number": "2025",
+   "context": "quoted.  Lutnick told the Senate in January 2025 that China seeks to harm the",
+   "from": "a date, typed in tables/claims_final.tsv row C26 column claim"
+  },
+  {
+   "card": "claims_all_09",
+   "number": "20",
+   "context": "icle: No source given.  Commerce restricted H20 sales by letter a few days la",
+   "from": "typed in tables/claims_final.tsv row C30 column claim"
+  },
+  {
+   "card": "claims_all_09",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_09",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_09",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 10 / 12 Every",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "10",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 10 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 10 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "20",
+   "context": "NG THE WAY, CONTINUED  Nvidia estimated the H20 action would cost $5.5 billio",
+   "from": "typed in tables/claims_final.tsv row C31 column claim"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "$5.5 billion",
+   "context": "Nvidia estimated the H20 action would cost $5.5 billion in sales.  Supported in part·",
+   "from": "typed in tables/claims_final.tsv row C31 column claim"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "2025",
+   "context": "or data. Posts and press remarks.  At a May 2025 White House meeting Sacks sai",
+   "from": "a date, typed in tables/claims_final.tsv row C35 column claim"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_10",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 11 / 12 Every",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "11",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 11 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 11 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "2025",
+   "context": "LICY EVENTS ALONG THE WAY, CONTINUED  In May 2025 a deal was made to send the U",
+   "from": "a date, typed in tables/claims_final.tsv row C43 column claim"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "500,000",
+   "context": "025 a deal was made to send the U.A.E. up to 500,000 Nvidia chips a year.  Event d",
+   "from": "typed in tables/claims_final.tsv row C43 column claim"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "2025",
+   "context": "·In the article: No source given.  In summer 2025 Nvidia circulated misleading",
+   "from": "a date, typed in tables/claims_final.tsv row C45 column claim"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "2025",
+   "context": "e Office of Science and Technology Policy in 2025”  Standing: what a claim rest",
+   "from": "a date, typed in tables/claims_final.tsv row C49 column attribution_detail"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_11",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_all_12",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 12 / 12 Every",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_all_12",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 12 / 12 Every claim, its source",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_12",
+   "number": "12",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 12 / 12 Every claim, its source in th",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_all_12",
+   "number": "2025",
+   "context": "G THE WAY, CONTINUED  Lutnick said in summer 2025 that China should be sold eno",
+   "from": "a date, typed in tables/claims_final.tsv row C50 column claim"
+  },
+  {
+   "card": "claims_all_12",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_12",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_all_12",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 1 / 6 The arti",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "1",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 1 / 6 The article’s main claims",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "6",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 1 / 6 The article’s main claims, it",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "20",
+   "context": "icle: No source given.  The record. For the H20 chip, yes: the President said",
+   "from": "claim count: counted set (column counted = y: three or more of four readers)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "$5 million",
+   "context": "se.  LOBBYING AND ACCESS  Nvidia paid nearly $5 million to about 30 lobbyists in 2025",
+   "from": "typed in tables/card_key_claims.tsv row C33 column says; tables/card_lead.tsv row stands column says; tables/claims_final.tsv row C33 column claim"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "30",
+   "context": "CESS  Nvidia paid nearly $5 million to about 30 lobbyists in 2025, up from $6",
+   "from": "typed in tables/card_key_claims.tsv row C33 column says; tables/card_lead.tsv row stands column says"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "2025",
+   "context": "d nearly $5 million to about 30 lobbyists in 2025, up from $640,000 and five in",
+   "from": "a date, typed in tables/card_key_claims.tsv row C33 column says; tables/card_lead.tsv row stands column says"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "$640,000",
+   "context": "llion to about 30 lobbyists in 2025, up from $640,000 and five in 2024.  On the pub",
+   "from": "tables/flow_edges.tsv row NV-LOBBYING-2024 (filled into tables/card_lead.tsv row stands column second)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "2024",
+   "context": "byists in 2025, up from $640,000 and five in 2024.  On the public record·In the",
+   "from": "a date, typed in tables/card_key_claims.tsv row C33 column says"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "$4,970,000",
+   "context": "sclosures.  The record. Matches the filings: $4,970,000 and 31 lobbyists in 2025, $64",
+   "from": "tables/flow_edges.tsv row NV-LOBBYING-2025 (filled into tables/card_key_claims.tsv row C33 column record)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "31",
+   "context": "record. Matches the filings: $4,970,000 and 31 lobbyists in 2025, $640,000 i",
+   "from": "numbers.json values_from_other_tables.nvidia_2025_lobbyists (filled into tables/card_key_claims.tsv row C33 column record)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "2025",
+   "context": "the filings: $4,970,000 and 31 lobbyists in 2025, $640,000 in 2024. Anthropic w",
+   "from": "a date, typed in tables/card_key_claims.tsv row C33 column record; tables/card_key_claims.tsv row C33 column says; tables/card_lead.tsv row stands column says"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "$640,000",
+   "context": "ilings: $4,970,000 and 31 lobbyists in 2025, $640,000 in 2024. Anthropic went from",
+   "from": "tables/flow_edges.tsv row NV-LOBBYING-2024 (filled into tables/card_key_claims.tsv row C33 column record)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "2024",
+   "context": "70,000 and 31 lobbyists in 2025, $640,000 in 2024. Anthropic went from $720,000",
+   "from": "a date, typed in tables/card_key_claims.tsv row C11 column record; tables/card_key_claims.tsv row C33 column record; tables/card_key_claims.tsv row C33 column says"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "$720,000",
+   "context": "2025, $640,000 in 2024. Anthropic went from $720,000 to $3,130,000, and in 2026 ha",
+   "from": "tables/flow_edges.tsv row AN-LOBBYING-2024 (filled into tables/card_key_claims.tsv row C33 column record)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "$3,130,000",
+   "context": "000 in 2024. Anthropic went from $720,000 to $3,130,000, and in 2026 has reported more",
+   "from": "tables/flow_edges.tsv row AN-LOBBYING-2025 (filled into tables/card_key_claims.tsv row C33 column record)"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "2026",
+   "context": "pic went from $720,000 to $3,130,000, and in 2026 has reported more than Nvidia",
+   "from": "a date, typed in tables/card_key_claims.tsv row C33 column record"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "20",
+   "context": "President said Huang asked him to ease the H20 limits. Secretary Lutnick sai",
+   "from": "typed in tables/card_key_claims.tsv row C14 column record"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_01",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 2 / 6 The arti",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "2",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 2 / 6 The article’s main claims",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "6",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 2 / 6 The article’s main claims, it",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "$25 million",
+   "context": "NG AND ACCESS, CONTINUED  Nvidia contributed $25 million to the President’s ballroom p",
+   "from": "typed in tables/card_key_claims.tsv row C15 column says"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "$25 million",
+   "context": ": Nvidia confirms it, without an amount. The $25 million is reported only, by the Wash",
+   "from": "typed in tables/card_key_claims.tsv row C15 column record"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "$1,000,000",
+   "context": "hington Post from a donor list. On a filing: $1,000,000 from Nvidia to the 2025 inaug",
+   "from": "tables/flow_edges.tsv row NV-CORP-inaugural (filled into tables/card_key_claims.tsv row C15 column record)"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "2025",
+   "context": ". On a filing: $1,000,000 from Nvidia to the 2025 inaugural committee. Anthropi",
+   "from": "a date, typed in tables/card_key_claims.tsv row C15 column record"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "$50,000",
+   "context": "the 2025 inaugural committee. Anthropic gave $50,000.  OFFICIALS WHO LEFT  Nvidia",
+   "from": "tables/flow_edges.tsv row AN-CORP-inaugural (filled into tables/card_key_claims.tsv row C15 column record)"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_02",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 3 / 6 The arti",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "3",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 3 / 6 The article’s main claims",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "6",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 3 / 6 The article’s main claims, it",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "2023",
+   "context": "his boss. Nvidia does not deny engaging. In 2023 the Times reported word in Wa",
+   "from": "a date, typed in tables/card_key_claims.tsv row C11 column record"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "2023",
+   "context": "has had three Coefficient Giving grants from 2023 to 2026 (two for A.I. safety,",
+   "from": "a date, typed in tables/card_key_claims.tsv row C11 column record"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "2026",
+   "context": "three Coefficient Giving grants from 2023 to 2026 (two for A.I. safety, the las",
+   "from": "a date, typed in tables/card_key_claims.tsv row C11 column record"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "2024",
+   "context": "6 (two for A.I. safety, the last of those in 2024; one for energy permitting) a",
+   "from": "a date, typed in tables/card_key_claims.tsv row C11 column record"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_03",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 4 / 6 The arti",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "4",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 4 / 6 The article’s main claims",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "6",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 4 / 6 The article’s main claims, it",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "$10,000",
+   "context": "sts Nvidia among supporters giving more than $10,000 and argued in May 2025 agains",
+   "from": "typed in tables/card_key_claims.tsv row C12 column record"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "2025",
+   "context": "s giving more than $10,000 and argued in May 2025 against “effectively banning",
+   "from": "a date, typed in tables/card_key_claims.tsv row C12 column record"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "20",
+   "context": "anning Nvidia from exporting chips like the H20”. Nvidia is on four other thi",
+   "from": "typed in tables/card_key_claims.tsv row C12 column record"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_04",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_main_05",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 5 / 6 The arti",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_main_05",
+   "number": "5",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 5 / 6 The article’s main claims",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_05",
+   "number": "6",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 5 / 6 The article’s main claims, it",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_05",
+   "number": "250",
+   "context": "rd THE ONLINE CAMPAIGN, CONTINUED  More than 250 fake accounts posted thousand",
+   "from": "typed in tables/card_key_claims.tsv row C56 column says; tables/claims_final.tsv row C56 column claim"
+  },
+  {
+   "card": "claims_main_05",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_05",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_05",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "69",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 6 / 6 The arti",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv)"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "6",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 6 / 6 The article’s main claims",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "6",
+   "context": "THE TIMES ON NVIDIA · 69 CLAIMS CHECKED 6 / 6 The article’s main claims, it",
+   "from": "card number within its set (the page numbers its cards: \"N / total\")"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "2025",
+   "context": "wo of its A.I. fellows in Banks’s office, in 2025 and 2026. (The article does n",
+   "from": "a date, typed in tables/card_key_claims.tsv row C67 column record"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "2026",
+   "context": "A.I. fellows in Banks’s office, in 2025 and 2026. (The article does not name t",
+   "from": "a date, typed in tables/card_key_claims.tsv row C67 column record"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "1",
+   "context": "o any member of Congress. Filings since Jan. 1, 2025 show Hawley’s committees",
+   "from": "a date, typed in tables/card_key_claims.tsv row C22 column record"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "2025",
+   "context": "ny member of Congress. Filings since Jan. 1, 2025 show Hawley’s committees rece",
+   "from": "a date, typed in tables/card_key_claims.tsv row C22 column record"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "$0",
+   "context": "n. 1, 2025 show Hawley’s committees received $0 from Nvidia’s side and $8,000",
+   "from": "tables/member_money_both_sides.tsv, computed value hawley_n_direct (member_values in scripts/build_cards.py) (filled into tables/card_key_claims.tsv row C22 column record)"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "$8,000",
+   "context": "ommittees received $0 from Nvidia’s side and $8,000 from Anthropic’s ($7,000 from",
+   "from": "tables/member_money_both_sides.tsv, computed value hawley_a_direct (member_values in scripts/build_cards.py) (filled into tables/card_key_claims.tsv row C22 column record)"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "$7,000",
+   "context": "m Nvidia’s side and $8,000 from Anthropic’s ($7,000 from its employees, $1,000 fr",
+   "from": "tables/member_money_both_sides.tsv, computed value hawley_a_employees (member_values in scripts/build_cards.py) (filled into tables/card_key_claims.tsv row C22 column record)"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "$1,000",
+   "context": "from Anthropic’s ($7,000 from its employees, $1,000 from its lobbyists). In mid-D",
+   "from": "tables/member_money_both_sides.tsv, computed value hawley_a_lobbyists (member_values in scripts/build_cards.py) (filled into tables/card_key_claims.tsv row C22 column record)"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "2026",
+   "context": "$1,000 from its lobbyists). In mid-December 2026 he introduced a ban on A.I. c",
+   "from": "a date, typed in tables/card_key_claims.tsv row C22 column record"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "2025",
+   "context": "ource given.  The record. On policy, yes for 2025: licenses for the H20 in Augu",
+   "from": "a date, typed in tables/card_key_claims.tsv row C21 column record"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "20",
+   "context": ". On policy, yes for 2025: licenses for the H20 in August, the H200 allowed i",
+   "from": "typed in tables/card_key_claims.tsv row C21 column record"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "200",
+   "context": "r 2025: licenses for the H20 in August, the H200 allowed in December. On sales",
+   "from": "typed in tables/card_key_claims.tsv row C21 column record"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "17",
+   "context": "hat can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in th",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "2026",
+   "context": "can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the tab",
+   "from": "a date, typed in tables/card_texts.tsv row foot_sources column text; tables/card_texts.tsv row foot_sources_long column text"
+  },
+  {
+   "card": "claims_main_06",
+   "number": "69",
+   "context": "cked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Chec",
+   "from": "claim count from tables/claims_final.tsv: claims checked (rows of tables/claims_final.tsv) (filled into tables/card_texts.tsv row foot_sources column text)"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "1",
+   "context": "ar apart in money to politicians  Since Jan. 1, 2025. A side is the company,",
+   "from": "a date, typed in tables/card_texts.tsv row money_key column text"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "2025",
+   "context": "apart in money to politicians  Since Jan. 1, 2025. A side is the company, its P",
+   "from": "a date, typed in tables/card_key_claims.tsv row C22 column record; tables/card_texts.tsv row money2_h1 column text; tables/card_texts.tsv row money_key column text"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "2025",
+   "context": "nthropic’s side Registered lobbying, January 2025 to September 2026 $9,660,000",
+   "from": "a date, typed in tables/card_money_rows.tsv row LOBBY column label"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "2026",
+   "context": "gistered lobbying, January 2025 to September 2026 $9,660,000 $8,770,000 Gifts t",
+   "from": "a date, typed in tables/card_money_rows.tsv row LOBBY column label"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$9,660,000",
+   "context": "red lobbying, January 2025 to September 2026 $9,660,000 $8,770,000 Gifts to members o",
+   "from": "money card row LOBBY, nvidia's side: tables/flow_edges.tsv rows NV-LOBBYING-2025 + NV-LOBBYING-2026"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$8,770,000",
+   "context": "g, January 2025 to September 2026 $9,660,000 $8,770,000 Gifts to members of Congress",
+   "from": "money card row LOBBY, anthropic's side: tables/flow_edges.tsv rows AN-LOBBYING-2025 + AN-LOBBYING-2026"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$444,323",
+   "context": "bers of Congress by lobbyists on its reports $444,323 $541,502 The company PAC to m",
+   "from": "money card row LOBGIFT, nvidia's side: tables/flow_edges.tsv rows NV-LOB-members"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$541,502",
+   "context": "ongress by lobbyists on its reports $444,323 $541,502 The company PAC to members of",
+   "from": "money card row LOBGIFT, anthropic's side: tables/flow_edges.tsv rows AN-LOB-members"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$0",
+   "context": "1,502 The company PAC to members of Congress $0 $220,750 Employees to members",
+   "from": "money card row PAC, nvidia's side: tables/flow_edges.tsv rows NV-PAC-members"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$220,750",
+   "context": "02 The company PAC to members of Congress $0 $220,750 Employees to members of Congr",
+   "from": "money card row PAC, anthropic's side: tables/flow_edges.tsv rows AN-PAC-members"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$280,290",
+   "context": "$0 $220,750 Employees to members of Congress $280,290 $7,087,699 Employees to every",
+   "from": "money card row EMPMEM, nvidia's side: tables/flow_edges.tsv rows NV-EMP-members"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$7,087,699",
+   "context": "50 Employees to members of Congress $280,290 $7,087,699 Employees to everything feder",
+   "from": "money card row EMPMEM, anthropic's side: tables/flow_edges.tsv rows AN-EMP-members"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$2,494,090",
+   "context": "0 $7,087,699 Employees to everything federal $2,494,090 $17,496,687 The company’s own",
+   "from": "money card row EMPALL, nvidia's side: tables/flow_edges.tsv rows NV-EMP-ALL"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$17,496,687",
+   "context": "9 Employees to everything federal $2,494,090 $17,496,687 The company’s own gifts in st",
+   "from": "money card row EMPALL, anthropic's side: tables/flow_edges.tsv rows AN-EMP-ALL"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$6,730,863",
+   "context": "any’s own gifts in state politics none found $6,730,863 The company to Public First A",
+   "from": "money card row STATE, anthropic's side: tables/flow_edges.tsv rows AN-CORP-state"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$40,000,000",
+   "context": "he election of any candidate. none disclosed $40,000,000 The company to the 2025 inaug",
+   "from": "money card row CORP, anthropic's side: tables/flow_edges.tsv rows AN-CORP-PFA"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "2025",
+   "context": "one disclosed $40,000,000 The company to the 2025 inaugural committee $1,000,00",
+   "from": "a date, typed in tables/card_money_rows.tsv row INAUG column label"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$1,000,000",
+   "context": "The company to the 2025 inaugural committee $1,000,000 $50,000 White House ballroom,",
+   "from": "money card row INAUG, nvidia's side: tables/flow_edges.tsv rows NV-CORP-inaugural"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$50,000",
+   "context": "y to the 2025 inaugural committee $1,000,000 $50,000 White House ballroom, as repo",
+   "from": "money card row INAUG, anthropic's side: tables/flow_edges.tsv rows AN-CORP-inaugural"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "$25,000,000",
+   "context": "ported by the Washington Post (on no filing) $25,000,000 none found A person’s gift is",
+   "from": "money card row BALLROOM, nvidia's side: tables/flow_edges.tsv rows NV-CORP-ballroom"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "9",
+   "context": "Election Commission filings received to Dec. 9, 2026; state filings; the inau",
+   "from": "a date, typed in tables/card_texts.tsv row money2_sources column text; tables/card_texts.tsv row money_sources column text"
+  },
+  {
+   "card": "money_1_channels",
+   "number": "2026",
+   "context": "ction Commission filings received to Dec. 9, 2026; state filings; the inaugural",
+   "from": "a date, typed in tables/card_texts.tsv row money2_sources column text; tables/card_texts.tsv row money_sources column text"
+  },
+  {
+   "card": "money_2_members",
+   "number": "1",
+   "context": "ian: gifts to members of Congress since Jan. 1, 2025 58 of the 533 sitting me",
+   "from": "a date, typed in tables/card_texts.tsv row money2_h1 column text"
+  },
+  {
+   "card": "money_2_members",
+   "number": "2025",
+   "context": ": gifts to members of Congress since Jan. 1, 2025 58 of the 533 sitting members",
+   "from": "a date, typed in tables/card_texts.tsv row money2_h1 column text"
+  },
+  {
+   "card": "money_2_members",
+   "number": "58",
+   "context": "ts to members of Congress since Jan. 1, 2025 58 of the 533 sitting members re",
+   "from": "tables/member_money_both_sides.tsv, computed value a_ge_50000"
+  },
+  {
+   "card": "money_2_members",
+   "number": "533",
+   "context": "ers of Congress since Jan. 1, 2025 58 of the 533 sitting members received $50,",
+   "from": "rows of tables/member_money_both_sides.tsv (filled into tables/card_texts.tsv row money2_say column text)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$50,000",
+   "context": "2025 58 of the 533 sitting members received $50,000 or more from Anthropic’s side",
+   "from": "typed in tables/card_texts.tsv row money2_say column text"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$36,438",
+   "context": "vidia’s side, none did: its largest total is $36,438, to Jon Ossoff.  A side is the",
+   "from": "largest n_direct in tables/member_money_both_sides.tsv (filled into tables/card_texts.tsv row money2_say column text)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$0",
+   "context": "de Anthropic’s side Josh Hawley Senate, R-MO $0 $8,000 Jim Banks Senate, R-IN",
+   "from": "tables/member_money_both_sides.tsv, computed value hawley_n_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$8,000",
+   "context": "Anthropic’s side Josh Hawley Senate, R-MO $0 $8,000 Jim Banks Senate, R-IN $1,500",
+   "from": "tables/member_money_both_sides.tsv, computed value hawley_a_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$1,500",
+   "context": "enate, R-MO $0 $8,000 Jim Banks Senate, R-IN $1,500 $19,500 Brian J. Mast House,",
+   "from": "tables/member_money_both_sides.tsv, computed value banks_n_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$19,500",
+   "context": "R-MO $0 $8,000 Jim Banks Senate, R-IN $1,500 $19,500 Brian J. Mast House, R-FL $1,",
+   "from": "tables/member_money_both_sides.tsv, computed value banks_a_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$1,500",
+   "context": "-IN $1,500 $19,500 Brian J. Mast House, R-FL $1,500 $59,500 ALL 533 MEMBERS, TO T",
+   "from": "tables/member_money_both_sides.tsv, computed value mast_n_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$59,500",
+   "context": "500 $19,500 Brian J. Mast House, R-FL $1,500 $59,500 ALL 533 MEMBERS, TO THEIR OWN",
+   "from": "tables/member_money_both_sides.tsv, computed value mast_a_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "533",
+   "context": "Brian J. Mast House, R-FL $1,500 $59,500 ALL 533 MEMBERS, TO THEIR OWN COMMITT",
+   "from": "tables/member_money_both_sides.tsv: number of rows (sitting members)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$705,928",
+   "context": "MEMBERS, TO THEIR OWN COMMITTEES All members $705,928 $7,836,826 Republicans $320,5",
+   "from": "tables/member_money_both_sides.tsv, computed value sum_n_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$7,836,826",
+   "context": "TO THEIR OWN COMMITTEES All members $705,928 $7,836,826 Republicans $320,507 $3,841,6",
+   "from": "tables/member_money_both_sides.tsv, computed value sum_a_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$320,507",
+   "context": "All members $705,928 $7,836,826 Republicans $320,507 $3,841,638 Democrats $365,080",
+   "from": "tables/member_money_both_sides.tsv, computed value R_n_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$3,841,638",
+   "context": "ers $705,928 $7,836,826 Republicans $320,507 $3,841,638 Democrats $365,080 $3,990,178",
+   "from": "tables/member_money_both_sides.tsv, computed value R_a_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$365,080",
+   "context": "26 Republicans $320,507 $3,841,638 Democrats $365,080 $3,990,178 Independents $20,3",
+   "from": "tables/member_money_both_sides.tsv, computed value D_n_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$3,990,178",
+   "context": "icans $320,507 $3,841,638 Democrats $365,080 $3,990,178 Independents $20,342 $5,010 A",
+   "from": "tables/member_money_both_sides.tsv, computed value D_a_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$20,342",
+   "context": "8 Democrats $365,080 $3,990,178 Independents $20,342 $5,010 A person’s gift is tha",
+   "from": "tables/member_money_both_sides.tsv, computed value I_n_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "$5,010",
+   "context": "ats $365,080 $3,990,178 Independents $20,342 $5,010 A person’s gift is that perso",
+   "from": "tables/member_money_both_sides.tsv, computed value I_a_direct (member_values in scripts/build_cards.py)"
+  },
+  {
+   "card": "money_2_members",
+   "number": "9",
+   "context": "Election Commission filings received to Dec. 9, 2026; lobbyists’ own contribu",
+   "from": "a date, typed in tables/card_texts.tsv row money2_sources column text; tables/card_texts.tsv row money_sources column text"
+  },
+  {
+   "card": "money_2_members",
+   "number": "2026",
+   "context": "ction Commission filings received to Dec. 9, 2026; lobbyists’ own contribution",
+   "from": "a date, typed in tables/card_texts.tsv row money2_sources column text; tables/card_texts.tsv row money_sources column text"
+  },
+  {
+   "card": "money_2_members",
+   "number": "30",
+   "context": "lobbyists’ own contribution reports to June 30, 2026. Checks by scripts and A",
+   "from": "a date, typed in tables/card_texts.tsv row money2_sources column text"
+  },
+  {
+   "card": "money_2_members",
+   "number": "2026",
+   "context": "byists’ own contribution reports to June 30, 2026. Checks by scripts and A.I. m",
+   "from": "a date, typed in tables/card_texts.tsv row money2_sources column text"
+  }
+ ],
+ "untraced_count": 0
+}

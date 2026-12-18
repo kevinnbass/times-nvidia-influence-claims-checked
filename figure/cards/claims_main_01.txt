@@ -1,0 +1,26 @@
+THE TIMES ON NVIDIA · 69 CLAIMS CHECKED
+1 / 6
+The article’s main claims, its sources and the record
+THE CENTRAL CLAIM
+
+Nvidia’s lobbying “led to major shifts” in the administration’s export controls.
+
+Supported in part·In the article: No source given.
+
+The record. For the H20 chip, yes: the President said Huang asked him to ease the limits, and he did. For the suspended rule and the stalled regulations, the record gives the trade talks with China as the cause.
+
+LOBBYING AND ACCESS
+
+Nvidia paid nearly $5 million to about 30 lobbyists in 2025, up from $640,000 and five in 2024.
+
+On the public record·In the article: Linked lobbying disclosures.
+
+The record. Matches the filings: $4,970,000 and 31 lobbyists in 2025, $640,000 in 2024. Anthropic went from $720,000 to $3,130,000, and in 2026 has reported more than Nvidia.
+
+Huang appealed to the President directly, in the Oval Office and at Mar-a-Lago.
+
+Supported in part·In the article: No source given.
+
+The record. On the record: the President said Huang asked him to ease the H20 limits. Secretary Lutnick said he had promised to help Huang have “really easy access to the president”. The appeal at Mar-a-Lago itself rests on unnamed people.
+
+Standing: what a claim rests on: a public record, a named person, unnamed people, or nothing that can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Checks by scripts and A.I. models.

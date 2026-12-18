@@ -1,0 +1,37 @@
+key	text
+foot_principle	Standing: what a claim rests on: a public record, a named person, unnamed people, or nothing that can be checked.
+foot_sources	The New York Times, Dec. 17, 2026. All {{C:n}} claims are in the table. Checks by scripts and A.I. models.
+foot_sources_long	“How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules,” The New York Times, Dec. 17, 2026. Checks by scripts and A.I. models.
+lead_h1	The Times says {{C:set}} times, in its own voice, that Nvidia or Huang did something
+lead_say	stand on a *public record or a named person*
+lead_sec_stands	Among the {{C:set_stand}} that stand
+lead_sec_not	Among the {{C:set_rest}} that do not, or only in part
+tally_h1	How the article’s {{C:n}} claims hold up
+tally_sub	Every statement about what Nvidia, its allies or the administration did, set against filings, official documents, saved pages and named people’s own words.
+tally_stands_head	What stands.
+tally_stands	The lobbying bill, which matches the filings. Huang’s access to the President, which the President and his commerce secretary have described themselves. The meeting with one analyst, who says so by name. One of three firms, which confirms Nvidia was a client. Gifts to a think tank, ITIF, that argued Nvidia’s case on the H20.
+tally_thin_head	What is thin.
+tally_thin	That Nvidia had officials removed: “It is not clear whether Nvidia named Mr. Brown to anyone in the administration.” That the fake accounts were its campaign, which the article implies by placing them under “Covert Ops”; the group whose data it uses wrote: “Who is ultimately behind this campaign, we don’t know.” Two of the three firms.
+tally_central_head	The central claim,
+tally_central	that the lobbying “led to major shifts” in export policy, is supported in part: for one chip the President said Huang asked and he agreed; for the rest the record gives the trade talks with China as the cause.
+main_h1	The article’s main claims, its sources and the record
+all_h1	Every claim, its source in the article and its standing
+money_principle	A person’s gift is that person’s own money. A record of money does not show that it changed a vote.
+money_sources	Senate lobbying reports; lobbyists’ own contribution reports; Federal Election Commission filings received to Dec. 9, 2026; state filings; the inaugural committee’s filing. Checks by scripts and A.I. models.
+money_key	Since Jan. 1, 2025. A side is the company, its PAC, people who name it as their employer, and lobbyists named on its lobbying reports. Bars are drawn to each row’s larger figure.
+money1_h1	Alike in lobbying, far apart in money to politicians
+money2_h1	Politician by politician: gifts to members of Congress since Jan. 1, 2025
+money2_say	of the {{C:members}} sitting members received **$50,000 or more from *Anthropic’s side*.** From Nvidia’s side, none did: its largest total is {{C:top_n_usd}}, to {{C:top_n_name}}.
+money2_sec_quoted	The three members the article quotes against Nvidia
+money2_sec_all	All {{C:members}} members, to their own committees
+money2_all	All members
+money2_rep	Republicans
+money2_dem	Democrats
+lead_sub	Counted: sentences that at least three of four readers (A.I. models, working apart) took as the article’s own, naming no source and not hedged, about an act of Nvidia, Huang or its staff: {{C:set}} of the {{C:n}} claims checked.
+lead_key_stand	**{{C:set_stand}} stand:** {{C:set:rec}} on the public record, {{C:set:named}} on a named source
+lead_key_part	**{{C:set_part}} in part:** {{C:set:qual}} supported in part, {{C:set:role}} with the event documented but not Nvidia’s part
+lead_key_thin	**{{C:set_thin}} thin:** {{C:set:unnamed}} on unnamed sources only, {{C:set:nocheck}} with no source
+lead_range	Each reader alone counts {{S:reader_min}} to {{S:reader_max}} such sentences, and {{S:pct_min}}% to {{S:pct_max}}% of them stand.
+money2_key	A side is the company’s PAC, people who name the company as their employer, and lobbyists named on its lobbying reports. The bars of each block are drawn to one scale.
+money2_sources	Federal Election Commission filings received to Dec. 9, 2026; lobbyists’ own contribution reports to June 30, 2026. Checks by scripts and A.I. models.
+money2_ind	Independents

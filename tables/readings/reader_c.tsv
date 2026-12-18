@@ -1,0 +1,70 @@
+id	lines	my_reading	nvidia_act_asserted_any_source	deciding_words	table_link	table_attribution	table_standing
+C08	493-497	stated as fact	y	the company and its chief executive, …	stated as fact	the Times's own assertion with no source given	rec
+C14	525-527	stated as fact	y	Mr. Huang made direct appeals to …	stated as fact	the Times's own assertion with no source given	qual
+C15	527-528	stated as fact	y	Nvidia also contributed $25 million to …	implied by placement	the Times's own assertion with no source given	qual
+C17	553-554	attributed to a named source	y	Nvidia acknowledged that it had ramped …	stated as fact	the company's own statement	named
+C29	648-653	stated as fact	y	Mr. Lutnick encouraged Mr. Huang to …	stated as fact	the Times's own assertion with no source given	unnamed
+C32	661-663	stated as fact	y	Company executives had already concluded that …	stated as fact	the Times's own assertion with no source given	nocheck
+C33	664-666	stated as fact	y	The company began paying a total …	stated as fact	document or data	rec
+C46	796-798	stated as fact	y	That July, Mr. Sacks joined Mr. …	stated as fact	the Times's own assertion with no source given	qual
+C02	470-472, 488-489	Nvidia's part not stated	n	He was summoned ... and escorted …	implied by placement	unnamed people	unnamed
+C06	477-481	stated as fact	y	Nvidia was working to clear the …	stated as fact	the Times's own assertion with no source given	nocheck
+C03	481-483	Nvidia's part not stated	n	Mr. Brown was a RAND analyst	not applicable	the Times's own assertion with no source given	named
+C04	485-486	Nvidia's part not stated	n	according to the think tank’s records	implied by placement	document or data	named
+C05	491-492	Nvidia's part not stated	n	someone from outside the agency had …	implied by placement	unnamed people	unnamed
+C07	517-519	stated as fact	y	It pushed for the ouster of …	stated as fact	the Times's own assertion with no source given	nocheck
+C18	559-563	Nvidia's part not stated	n	at least a dozen top ... …	expressly disclaimed by the article	the Times's own assertion with no source given	role
+C19	563	Nvidia's part not stated	n	each departure helped the company; exits …	implied by placement	the Times's own assertion with no source given	nocheck
+C39	758-759	Nvidia's part not stated	n	Mr. Waltz lost his job after …	expressly disclaimed by the article	the Times's own assertion with no source given	role
+C40	760-765	Nvidia's part not stated	n	fired at the request of Laura …	expressly disclaimed by the article	named person on the record	role
+C41	766-769	Nvidia's part not stated	n	Mr. Trump himself withdrew the nomination …	implied by placement	the Times's own assertion with no source given	role
+C42	771-773	Nvidia's part not stated	n	a brain trust inside the Bureau …	implied by placement	the Times's own assertion with no source given	role
+C11	517	stated as fact	y	Nvidia pressured some think tank analysts …	stated as fact	named person on the record	named
+C12	517-518	stated as fact	y	and donated to others that promoted …	stated as fact	the Times's own assertion with no source given	qual
+C62	996-1001	attributed to unnamed sources	y	the company retained Bullpen ..., according …	stated as fact	unnamed people	unnamed
+C64	1006-1015	attributed to a named source	y	he said in an interview, his …	stated as fact	named person on the record	named
+C65	1021-1032	Nvidia's part not stated	n	a white paper circulated in Washington …	implied by placement	document or data	nocheck
+C66	1033-1035	Nvidia's part not stated	n	Mr. Sacks ... was echoing those …	implied by placement	named person on the record	named
+C10	503-506	stated as fact	y	Behind the scenes, Nvidia was orchestrating …	stated as fact	unnamed people	unnamed
+C13	520-522	stated as fact	y	Nvidia enlisted three aggressive Washington firms, …	stated as fact	unnamed people	qual
+C55	847-864	Nvidia's part not stated	n	“sock puppet” accounts deployed in an …	implied by placement	document or data	role
+C56	865-869	Nvidia's part not stated	n	according to an analysis by The …	implied by placement	another outlet or group	role
+C57	924-929	Nvidia's part not stated	n	These same social media accounts ... …	not applicable	another outlet or group	role
+C58	931-939	hedged by the article	n	It is not clear what role, …	expressly disclaimed by the article	the Times's own assertion with no source given	role
+C59	937-939	attributed to a named source	y	She announced in a separate post …	implied by placement	named person on the record	named
+C60	984-990	attributed to unnamed sources	y	Mr. Huang’s daughter was orchestrating a …	stated as fact	unnamed people	unnamed
+C61	993-995	stated as fact	y	Nvidia also worked with Dezenhall Resources	stated as fact	the Times's own assertion with no source given	nocheck
+C63	1004-1005	stated as fact	y	Some of Nvidia’s targets were the …	implied by placement	the Times's own assertion with no source given	role
+C22	580-584	attributed to a named source	n	“Money really does purchase influence ...” …	stated as fact	named person on the record	named
+C23	588-592	stated as fact	y	the campaign ... ultimately backfired ... …	stated as fact	the Times's own assertion with no source given	rec
+C25	596-598	attributed to a named source	n	“Our company has learned a lot,” …	not applicable	named person on the record	named
+C67	1037-1042	stated as fact	y	The company began to turn its …	stated as fact	the Times's own assertion with no source given	role
+C68	1047-1050	stated as fact	y	Mr. Huang, in a speech, criticized …	stated as fact	named person on the record	named
+C69	1056-1072	attributed to a named source	y	Mr. Huang grew agitated, Mr. Mast …	not applicable	named person on the record	named
+C70	1073-1077	Nvidia's part not stated	n	Mr. Mast ... led an 11-hour …	not applicable	the Times's own assertion with no source given	rec
+C01	448-449	stated as fact	y	An intense lobbying campaign by Nvidia …	stated as fact	the Times's own assertion with no source given	qual
+C16	546-548	stated as fact	y	Nvidia executives argued in response that …	not applicable	the Times's own assertion with no source given	named
+C20	564-568	stated as fact	y	until Nvidia and its allies intervened	stated as fact	the Times's own assertion with no source given	qual
+C21	569-571	stated as fact	y	Mr. Huang had won.	stated as fact	the Times's own assertion with no source given	qual
+C24	593-595	attributed to a named source	y	Nvidia itself now says strong export …	not applicable	the company's own statement	nocheck
+C26	611-619	Nvidia's part not stated	n	Lutnick told the lawmakers	not applicable	named person on the record	rec
+C27	616-618	Nvidia's part not stated	n	Lutnick went on to say that …	not applicable	named person on the record	named
+C28	627-632	Nvidia's part not stated	n	Feith ... “America First” chip plan	not applicable	the Times's own assertion with no source given	nocheck
+C30	654-656	Nvidia's part not stated	n	the agency sent Nvidia ... an …	not applicable	the Times's own assertion with no source given	rec
+C31	657-658	attributed to a named source	y	Nvidia estimated that the action would …	not applicable	document or data	qual
+C34	667-674	stated as fact	y	Mr. Huang and his allies began …	stated as fact	the company's own statement	named
+C38	701-713	hedged by the article	y	Mr. Sacks and Mr. Huang at …	implied by placement	document or data	named
+C35	714-723	Nvidia's part not stated	n	Mr. Sacks told his colleagues, two …	implied by placement	unnamed people	unnamed
+C36	719-720	Nvidia's part not stated	n	limits ... first imposed at the …	not applicable	the Times's own assertion with no source given	qual
+C37	724-735	Nvidia's part not stated	n	the officials believed that Mr. Sacks …	implied by placement	unnamed people	unnamed
+C43	775-777	stated as fact	y	Mr. Huang and Mr. Sacks traveled …	implied by placement	the Times's own assertion with no source given	role
+C44	777-778	Nvidia's part not stated	n	The deal opened the door to …	stated as fact	the Times's own assertion with no source given	nocheck
+C45	785-795	attributed to unnamed sources	y	Nvidia’s representatives were contacting members ... …	stated as fact	unnamed people	unnamed
+C47	799-803	Nvidia's part not stated	n	delayed or stopped ... according to …	implied by placement	unnamed people	role
+C48	804-806	Nvidia's part not stated	n	One measure would have required special …	implied by placement	the Times's own assertion with no source given	role
+C49	807-810	Nvidia's part not stated	n	said Lynne Parker	not applicable	named person on the record	named
+C50	812-816	Nvidia's part not stated	n	Mr. Lutnick said in a CNBC …	implied by placement	named person on the record	rec
+C51	817-825	Nvidia's part not stated	n	he wrote on X this month	not applicable	named person on the record	named
+C52	830-838	Nvidia's part not stated	n	The president also came to view …	not applicable	the Times's own assertion with no source given	rec
+C53	839-842	Nvidia's part not stated	n	Mr. Trump agreed to suspend a …	implied by placement	the Times's own assertion with no source given	qual
+C54	843	Nvidia's part not stated	n	For Nvidia, it was another victory. …	implied by placement	the Times's own assertion with no source given	role

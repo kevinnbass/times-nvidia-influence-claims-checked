@@ -1,0 +1,70 @@
+id	reader_a	reader_b	reader_c	reader_d	in_a	in_b	in_c	in_d	readers_in	counted	split
+C01	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_outcome_or_judgment	y	y	y	n	3	y	y
+C02	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C03	own/none/hedged	own/none/hedged	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C04	named/none/hedged	named/none/hedged	Nvidia's part not stated	a_named_person_or_body/an_act_of_others	n	n	n	n	0	n	n
+C05	unnamed/none	own/none	Nvidia's part not stated	unnamed_people/an_act_of_others	n	n	n	n	0	n	n
+C06	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C07	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C08	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C10	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C11	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C12	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C13	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C14	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C15	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C16	own/nvidia	own/nvidia	stated as fact	a_named_person_or_body/an_act_of_nvidia	y	y	y	n	3	y	y
+C17	named/nvidia	named/nvidia	attributed to a named source	a_named_person_or_body/an_act_of_nvidia	n	n	n	n	0	n	n
+C18	own/none/hedged	own/none/hedged	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C19	own/none/hedged	own/none/hedged	Nvidia's part not stated	the_article_itself/an_outcome_or_judgment	n	n	n	n	0	n	n
+C20	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_outcome_or_judgment/hedged	y	y	y	n	3	y	y
+C21	own/none	own/none	stated as fact	the_article_itself/an_outcome_or_judgment	n	n	y	n	1	n	y
+C22	named/none	named/none	attributed to a named source	a_named_person_or_body/an_outcome_or_judgment	n	n	n	n	0	n	n
+C23	own/none	own/none	stated as fact	the_article_itself/an_outcome_or_judgment	n	n	y	n	1	n	y
+C24	named/nvidia	named/nvidia	attributed to a named source	a_named_person_or_body/an_act_of_nvidia	n	n	n	n	0	n	n
+C25	named/nvidia	named/nvidia	attributed to a named source	a_named_person_or_body/an_act_of_nvidia	n	n	n	n	0	n	n
+C26	named/none	named/none	Nvidia's part not stated	a_named_person_or_body/an_act_of_others	n	n	n	n	0	n	n
+C27	named/none	named/none	Nvidia's part not stated	a_named_person_or_body/an_act_of_others	n	n	n	n	0	n	n
+C28	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C29	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C30	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C31	named/nvidia	named/nvidia	attributed to a named source	a_named_person_or_body/an_act_of_nvidia	n	n	n	n	0	n	n
+C32	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_aim_or_state_of_nvidia	y	y	y	n	3	y	y
+C33	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C34	own/nvidia	own/nvidia	stated as fact	a_named_person_or_body/an_act_of_nvidia	y	y	y	n	3	y	y
+C35	unnamed/none	unnamed/none	Nvidia's part not stated	unnamed_people/an_act_of_others	n	n	n	n	0	n	n
+C36	unnamed/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C37	own/none	own/none	Nvidia's part not stated	unnamed_people/an_act_of_others	n	n	n	n	0	n	n
+C38	own/nvidia	own/nvidia	hedged by the article	the_article_itself/an_outcome_or_judgment/hedged	y	y	n	n	2	n	y
+C39	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C40	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C41	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C42	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C43	own/none	own/none	stated as fact	the_article_itself/an_act_of_others	n	n	y	n	1	n	y
+C44	own/none	own/none	Nvidia's part not stated	the_article_itself/an_outcome_or_judgment	n	n	n	n	0	n	n
+C45	own/nvidia	own/nvidia	attributed to unnamed sources	unnamed_people/an_outcome_or_judgment	y	y	n	n	2	n	y
+C46	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_others	y	y	y	n	3	y	y
+C47	unnamed/none	unnamed/none	Nvidia's part not stated	unnamed_people/an_act_of_others	n	n	n	n	0	n	n
+C48	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C49	named/none	named/none	Nvidia's part not stated	a_named_person_or_body/an_outcome_or_judgment	n	n	n	n	0	n	n
+C50	named/none	named/none	Nvidia's part not stated	a_named_person_or_body/an_act_of_others	n	n	n	n	0	n	n
+C51	named/none	named/none	Nvidia's part not stated	a_named_person_or_body/an_act_of_others	n	n	n	n	0	n	n
+C52	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C53	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C54	own/none	own/none	Nvidia's part not stated	the_article_itself/an_outcome_or_judgment	n	n	n	n	0	n	n
+C55	own/none	own/none	Nvidia's part not stated	the_article_itself/an_outcome_or_judgment/hedged	n	n	n	n	0	n	n
+C56	named/none	named/none	Nvidia's part not stated	a_named_person_or_body/an_act_of_others	n	n	n	n	0	n	n
+C57	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C58	own/none/hedged	own/none/hedged	hedged by the article	the_article_itself/an_act_of_others/hedged	n	n	n	n	0	n	n
+C59	named/none/hedged	named/none/hedged	attributed to a named source	a_named_person_or_body/an_act_of_others	n	n	n	n	0	n	n
+C60	unnamed/nvidia	unnamed/nvidia	attributed to unnamed sources	unnamed_people/an_act_of_nvidia	n	n	n	n	0	n	n
+C61	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C62	unnamed/nvidia	unnamed/nvidia	attributed to unnamed sources	unnamed_people/an_act_of_nvidia	n	n	n	n	0	n	n
+C63	own/none	own/none	stated as fact	the_article_itself/an_act_of_nvidia	n	n	y	y	2	n	y
+C64	named/nvidia	named/nvidia	attributed to a named source	a_named_person_or_body/an_act_of_nvidia	n	n	n	n	0	n	n
+C65	own/none	own/none	Nvidia's part not stated	a_named_person_or_body/an_act_of_others	n	n	n	n	0	n	n
+C66	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n
+C67	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C68	own/nvidia	own/nvidia	stated as fact	the_article_itself/an_act_of_nvidia	y	y	y	y	4	y	n
+C69	named/nvidia	named/nvidia	attributed to a named source	a_named_person_or_body/an_act_of_nvidia	n	n	n	n	0	n	n
+C70	own/none	own/none	Nvidia's part not stated	the_article_itself/an_act_of_others	n	n	n	n	0	n	n

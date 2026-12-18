@@ -1,0 +1,25 @@
+THE TIMES ON NVIDIA · 69 CLAIMS CHECKED
+How the article’s 69 claims hold up
+
+Every statement about what Nvidia, its allies or the administration did, set against filings, official documents, saved pages and named people’s own words.
+
+8
+On the public record
+17
+A named source, on the record
+14
+Supported in part
+15
+Event documented; Nvidia’s part is not
+6
+Unnamed sources only
+9
+No source; cannot be checked
+
+What stands. The lobbying bill, which matches the filings. Huang’s access to the President, which the President and his commerce secretary have described themselves. The meeting with one analyst, who says so by name. One of three firms, which confirms Nvidia was a client. Gifts to a think tank, ITIF, that argued Nvidia’s case on the H20.
+
+What is thin. That Nvidia had officials removed: “It is not clear whether Nvidia named Mr. Brown to anyone in the administration.” That the fake accounts were its campaign, which the article implies by placing them under “Covert Ops”; the group whose data it uses wrote: “Who is ultimately behind this campaign, we don’t know.” Two of the three firms.
+
+The central claim, that the lobbying “led to major shifts” in export policy, is supported in part: for one chip the President said Huang asked and he agreed; for the rest the record gives the trade talks with China as the cause.
+
+Standing: what a claim rests on: a public record, a named person, unnamed people, or nothing that can be checked. “How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules,” The New York Times, Dec. 17, 2026. Checks by scripts and A.I. models.

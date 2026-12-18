@@ -1,0 +1,5 @@
+part	id	says	second_kind	second
+stands	C33	Nvidia paid nearly $5 million to about 30 lobbyists in 2025.	source	Matches the filings: {{E:NV-LOBBYING-2025}}, up from {{E:NV-LOBBYING-2024}} in 2024.
+stands	C11	Nvidia pressed think-tank analysts to soften their criticism.	source	One analyst, Samuel Hammond, says so by name.
+not	C13	Nvidia enlisted three Washington firms that did not disclose the work.	source	One of the three confirms Nvidia was a client.
+not	C06	Nvidia worked to clear the government of people it saw as roadblocks.	caveat	

@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>claims_main_05</title><style>
+@font-face{font-family:"Newsreader";src:url("../fonts/newsreader.woff2") format("woff2");font-weight:200 800;font-style:normal}
+@font-face{font-family:"Newsreader";src:url("../fonts/newsreader-i.woff2") format("woff2");font-weight:200 800;font-style:italic}
+@font-face{font-family:"Inter";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-style:normal}
+:root{--paper:#faf9f5;--ink:#141413;--ink2:#4a4843;--muted:#77736a;--line:#e1dcd0;--panel:#eeebe2;--accent:#c96442;--accent-text:#9a3e20}
+*{box-sizing:border-box} html,body{margin:0} body{background:#cfccc4;padding:40px 0}
+#pool{display:none}
+.card{width:1500px;margin:0 auto 40px;background:var(--paper);color:var(--ink);padding:54px 68px 46px;display:flex;flex-direction:column;
+  font:400 36px/1.36 Inter,sans-serif;overflow:hidden}
+.kick{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:35px;line-height:1;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--muted);padding-bottom:24px;border-bottom:2px solid var(--line);white-space:nowrap}
+.kick b{font-weight:700;color:var(--ink2);letter-spacing:.06em}
+h1{font:650 66px/1.07 Newsreader,serif;letter-spacing:-.012em;margin:28px 0 0;text-wrap:balance}
+.sub{font-size:37px;line-height:1.32;color:var(--ink2);margin:14px 0 0}
+p{margin:0;text-wrap:pretty}
+.foot{margin-top:auto;padding-top:20px;border-top:2px solid var(--line);font-size:35px;line-height:1.3;color:var(--muted);text-wrap:balance}
+.foot b{color:var(--ink2);font-weight:700}
+.sq{display:inline-block;width:.62em;height:.62em;border-radius:.08em;margin-right:.36em;vertical-align:.01em}
+.lab{font-weight:700;color:var(--ink2)}
+em{font-style:normal;color:var(--accent-text)}
+/* rows of the split cards */
+.grp{font-weight:700;font-size:35px;line-height:1.1;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin:26px 0 0}
+.row{padding:18px 0 20px;border-bottom:2px solid var(--line)}
+.rows>.row:last-child{border-bottom:none;padding-bottom:22px}
+.grp+.row{padding-top:13px}
+.says{font:600 44px/1.15 Newsreader,serif}
+.all .says{font:600 37px/1.26 Inter,sans-serif}
+.meta{margin-top:9px;font-size:35px;line-height:1.3;color:var(--ink2)}
+.st{font-weight:700;color:var(--ink);white-space:nowrap;margin-right:.5em}
+.cav{margin-top:7px;font:italic 500 38px/1.24 Newsreader,serif;color:var(--ink2)}
+.cav .lab{font:700 35px/1.3 Inter,sans-serif} .cav .rep{font:400 35px/1.3 Inter,sans-serif;color:var(--muted)}
+.rec{margin-top:7px}
+/* the count */
+.hero{display:flex;gap:44px;align-items:center;margin-top:40px}
+.num{border-left:10px solid var(--accent);padding:0 0 6px 36px;flex:0 0 auto;font:700 212px/.92 Newsreader,serif;letter-spacing:-.02em;white-space:nowrap}
+.num small{font-size:84px;font-weight:600;letter-spacing:0;margin-left:.12em}
+.say{flex:1 1 auto;font-size:44px;line-height:1.2;font-weight:700}
+.strip{display:flex;gap:7px;margin-top:24px} .strip i{flex:1 1 0;max-width:34px;aspect-ratio:1;border-radius:4px} .strip i.gap{flex:0 0 8px;background:none}
+.rule{margin-top:6px;font-size:35px;line-height:1.3;color:var(--muted)}
+.count .lrow{font-size:37px;padding:10px 0} .count .lrow .q{font-size:39px}
+.nb{white-space:nowrap}
+.dot{color:var(--muted);margin:0 .28em 0 -.2em}
+.key{margin-top:22px;font-size:36px;line-height:1.34} .key div{padding-left:1.02em;text-indent:-1.02em}
+.key b{font-weight:700}
+.sec{font-weight:700;font-size:35px;line-height:1.1;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:18px;padding-top:18px;border-top:2px solid var(--line)}
+.lrow{display:flex;padding:11px 0 11px;border-bottom:2px solid var(--line)} .lrow.last{border-bottom:none;padding-bottom:0}
+.lrow .sq{flex:0 0 auto;width:24px;height:24px;margin:13px 20px 0 0}
+.lrow b{font-weight:600} .lrow .q{font:italic 500 38px/1.22 Newsreader,serif;color:var(--ink2)} .lrow .s{color:var(--muted)}
+/* money, side by side */
+.mleg{margin-top:18px;font-size:37px;line-height:1.2} .mleg b{font-weight:700;margin-right:1.1em;white-space:nowrap}
+.mkey{margin-top:16px;font-size:35px;line-height:1.3;color:var(--ink2)}
+.mhead,.mrow{display:grid;grid-template-columns:590px minmax(0,1fr) minmax(0,1fr);column-gap:34px;align-items:center}
+.mhead{margin-top:20px;padding-bottom:10px;border-bottom:2px solid var(--line);font-weight:700;font-size:35px;line-height:1.1;letter-spacing:0;color:var(--ink);white-space:nowrap}
+.mhead span:nth-child(2)::before,.mhead span:nth-child(3)::before{content:'';display:inline-block;width:.62em;height:.62em;border-radius:.08em;margin-right:.36em}
+.mhead span:nth-child(2)::before{background:#3b4a5e} .mhead span:nth-child(3)::before{background:#c96442}
+.mrow{padding:8px 0;border-bottom:2px solid var(--line)} .mrow.last{border-bottom:none}
+.mrow .l{font-weight:600;font-size:35px;line-height:1.22} .mrow .l small{display:block;font-size:35px;font-weight:400;color:var(--muted)}
+.mrow .v{font-weight:700;font-size:39px;line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap} .mrow .v.none{font-weight:400;color:var(--muted)}
+.mrow .v small{font-size:35px;font-weight:400;color:var(--ink2)}
+.track{height:14px;margin-top:8px;background:var(--line);border-radius:2px} .track i{display:block;height:14px;border-radius:2px} .track i.hollow{background:var(--paper)!important;border:3px solid}
+/* all claims by standing */
+.units{margin-top:26px} .u{display:flex;align-items:center;padding:9px 0;border-bottom:2px solid var(--line);white-space:nowrap} .u:last-child{border-bottom:none}
+.u .n{flex:0 0 1.35em;margin-right:.3em;text-align:right;font:700 50px/1 Newsreader,serif} .u .l{flex:0 0 700px;font-weight:600} .u .sqs{display:flex;gap:6px} .u .sqs i{width:28px;height:28px;border-radius:3px}
+.para{margin-top:20px;font-size:38px;line-height:1.34} .para b{font-weight:700}
+</style></head><body><section class="card flow main" data-name="claims_main_05" data-natural="1593" style="height: 1593px;"><div class="kick"><span>The Times on Nvidia · 69 claims checked</span><b>5 / 6</b></div><h1>The article’s main claims, its sources and the record</h1><div class="rows"><div class="grp">The online campaign, continued</div><section class="row" data-group="The online campaign" data-id="C56"><p class="says">More than 250 fake accounts posted thousands of times about chip sales and A.I.</p><p class="meta"><span class="st"><i class="sq" style="background:#77736a"></i>Event documented; Nvidia’s part is not</span><span class="dot">·</span><span class="lab">In the article:</span> A watchdog group’s data, which the Times says it verified.</p><p class="rec"><span class="lab">The record.</span> The watchdog’s own report (Model Republic, a publication of The Midas Project) says the accounts were “taking Nvidia’s side” and that a formal investigation may be warranted. It also prints Nvidia’s denial and says: “Who is ultimately behind this campaign, we don’t know.” The article leaves out the denial and that sentence.</p></section><section class="row" data-group="The online campaign" data-id="C58"><p class="says"><span class="nb">Right-wing</span> influencers promoted Nvidia’s sales to China; few disclosed payment.</p><p class="meta"><span class="st"><i class="sq" style="background:#77736a"></i>Event documented; Nvidia’s part is not</span><span class="dot">·</span><span class="lab">In the article:</span> No source given.</p><p class="cav" data-full="&lt;span class=&quot;lab&quot;&gt;Its own caveat.&lt;/span&gt; “It is not clear what role, if any, Nvidia played in orchestrating these posts.”"><span class="lab">Its own caveat.</span> “It is not clear what role, if any, Nvidia played in orchestrating these posts.”</p><p class="rec"><span class="lab">The record.</span> The watchdog’s report on the influencers says there appears to be no single funder, but that many campaigns’ shared talking points suggest “a common backer”, and that the promoted articles that appear to be paid placements “side with Nvidia at particularly high rates”. It also says: “There’s no conclusive link between Nvidia and these campaigns.” The one sponsor named in any post was Build American AI, on a post about state A.I. rules, not chip sales.</p></section></div><div class="foot"><b>Standing: what a claim rests on: a public record, a named person, unnamed people, or nothing that can be checked.</b> The New York Times, Dec. 17, 2026. All 69 claims are in the table. Checks by scripts and A.I. models.</div></section></body></html>

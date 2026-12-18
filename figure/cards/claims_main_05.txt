@@ -1,0 +1,20 @@
+THE TIMES ON NVIDIA · 69 CLAIMS CHECKED
+5 / 6
+The article’s main claims, its sources and the record
+THE ONLINE CAMPAIGN, CONTINUED
+
+More than 250 fake accounts posted thousands of times about chip sales and A.I.
+
+Event documented; Nvidia’s part is not·In the article: A watchdog group’s data, which the Times says it verified.
+
+The record. The watchdog’s own report (Model Republic, a publication of The Midas Project) says the accounts were “taking Nvidia’s side” and that a formal investigation may be warranted. It also prints Nvidia’s denial and says: “Who is ultimately behind this campaign, we don’t know.” The article leaves out the denial and that sentence.
+
+Right-wing influencers promoted Nvidia’s sales to China; few disclosed payment.
+
+Event documented; Nvidia’s part is not·In the article: No source given.
+
+Its own caveat. “It is not clear what role, if any, Nvidia played in orchestrating these posts.”
+
+The record. The watchdog’s report on the influencers says there appears to be no single funder, but that many campaigns’ shared talking points suggest “a common backer”, and that the promoted articles that appear to be paid placements “side with Nvidia at particularly high rates”. It also says: “There’s no conclusive link between Nvidia and these campaigns.” The one sponsor named in any post was Build American AI, on a post about state A.I. rules, not chip sales.
+
+Standing: what a claim rests on: a public record, a named person, unnamed people, or nothing that can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Checks by scripts and A.I. models.

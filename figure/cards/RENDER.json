@@ -1,0 +1,281 @@
+[
+ {
+  "name": "claims_1_count",
+  "width": 3000,
+  "height": 3656,
+  "ratio": 1.2187,
+  "rows": [],
+  "problems": []
+ },
+ {
+  "name": "claims_2_standing",
+  "width": 3000,
+  "height": 3482,
+  "ratio": 1.1607,
+  "rows": [],
+  "problems": []
+ },
+ {
+  "name": "claims_main_01",
+  "width": 3000,
+  "height": 3312,
+  "ratio": 1.104,
+  "rows": [
+   "C01",
+   "C33",
+   "C14"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_main_02",
+  "width": 3000,
+  "height": 3430,
+  "ratio": 1.1433,
+  "rows": [
+   "C15",
+   "C06",
+   "C05"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_main_03",
+  "width": 3000,
+  "height": 3582,
+  "ratio": 1.194,
+  "rows": [
+   "C18",
+   "C11"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_main_04",
+  "width": 3000,
+  "height": 3400,
+  "ratio": 1.1333,
+  "rows": [
+   "C12",
+   "C13",
+   "C60"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_main_05",
+  "width": 3000,
+  "height": 3186,
+  "ratio": 1.062,
+  "rows": [
+   "C56",
+   "C58"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_main_06",
+  "width": 3000,
+  "height": 3404,
+  "ratio": 1.1347,
+  "rows": [
+   "C67",
+   "C22",
+   "C21"
+  ],
+  "problems": []
+ },
+ {
+  "name": "money_1_channels",
+  "width": 3000,
+  "height": 3548,
+  "ratio": 1.1827,
+  "rows": [],
+  "problems": []
+ },
+ {
+  "name": "money_2_members",
+  "width": 3000,
+  "height": 3444,
+  "ratio": 1.148,
+  "rows": [],
+  "problems": []
+ },
+ {
+  "name": "claims_all_01",
+  "width": 3000,
+  "height": 3534,
+  "ratio": 1.178,
+  "rows": [
+   "C08",
+   "C14",
+   "C15",
+   "C17",
+   "C29",
+   "C32",
+   "C33"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_02",
+  "width": 3000,
+  "height": 3618,
+  "ratio": 1.206,
+  "rows": [
+   "C46",
+   "C02",
+   "C06",
+   "C03",
+   "C04"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_03",
+  "width": 3000,
+  "height": 3542,
+  "ratio": 1.1807,
+  "rows": [
+   "C05",
+   "C07",
+   "C18",
+   "C19",
+   "C39"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_04",
+  "width": 3000,
+  "height": 3336,
+  "ratio": 1.112,
+  "rows": [
+   "C40",
+   "C41",
+   "C42",
+   "C11",
+   "C12"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_05",
+  "width": 3000,
+  "height": 3362,
+  "ratio": 1.1207,
+  "rows": [
+   "C62",
+   "C64",
+   "C65",
+   "C66",
+   "C10"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_06",
+  "width": 3000,
+  "height": 3634,
+  "ratio": 1.2113,
+  "rows": [
+   "C13",
+   "C55",
+   "C56",
+   "C57",
+   "C58"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_07",
+  "width": 3000,
+  "height": 3486,
+  "ratio": 1.162,
+  "rows": [
+   "C59",
+   "C60",
+   "C61",
+   "C63",
+   "C22",
+   "C23"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_08",
+  "width": 3000,
+  "height": 3652,
+  "ratio": 1.2173,
+  "rows": [
+   "C25",
+   "C67",
+   "C68",
+   "C69",
+   "C70",
+   "C01",
+   "C16"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_09",
+  "width": 3000,
+  "height": 3624,
+  "ratio": 1.208,
+  "rows": [
+   "C20",
+   "C21",
+   "C24",
+   "C26",
+   "C27",
+   "C28",
+   "C30"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_10",
+  "width": 3000,
+  "height": 3618,
+  "ratio": 1.206,
+  "rows": [
+   "C31",
+   "C34",
+   "C38",
+   "C35",
+   "C36",
+   "C37"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_11",
+  "width": 3000,
+  "height": 3340,
+  "ratio": 1.1133,
+  "rows": [
+   "C43",
+   "C44",
+   "C45",
+   "C47",
+   "C48",
+   "C49"
+  ],
+  "problems": []
+ },
+ {
+  "name": "claims_all_12",
+  "width": 3000,
+  "height": 3176,
+  "ratio": 1.0587,
+  "rows": [
+   "C50",
+   "C51",
+   "C52",
+   "C53",
+   "C54"
+  ],
+  "problems": []
+ }
+]

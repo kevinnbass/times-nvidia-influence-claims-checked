@@ -1,0 +1,22 @@
+THE TIMES ON NVIDIA · 69 CLAIMS CHECKED
+3 / 6
+The article’s main claims, its sources and the record
+OFFICIALS WHO LEFT, CONTINUED
+
+At least a dozen officials who backed export controls were fired or left.
+
+Event documented; Nvidia’s part is not·In the article: No source given. Three who left are named (Waltz, Feith, Brown), and Heid, whose nomination was withdrawn but who stayed at the National Security Council.
+
+Its own caveat. “Their exits came for a number of reasons, including some that were unrelated to Nvidia’s campaign.”
+
+The record. Some of the departures are documented; the article does not list twelve. Reuters ties the export bureau’s exits to a government-wide cut of career staff. Feith was fired the day the President met Laura Loomer. The Signal chat is the article’s own account of Waltz. No reason was given for Heid.
+
+THINK TANKS
+
+Nvidia pressured think-tank analysts to dial back criticism.
+
+A named source, on the record·In the article: One analyst, Samuel Hammond, by name.
+
+The record. Hammond says an Nvidia executive sought a meeting within hours of his article, and that they challenged him; he also told The Information that Nvidia emailed his boss. Nvidia does not deny engaging. In 2023 the Times reported word in Washington, from four people, that Nvidia “had questioned the research of Gregory C. Allen”, another analyst; Nvidia’s general counsel denied taking issue with his work. His think tank has had three Coefficient Giving grants from 2023 to 2026 (two for A.I. safety, the last of those in 2024; one for energy permitting) and lists Anthropic among dozens of corporate supporters.
+
+Standing: what a claim rests on: a public record, a named person, unnamed people, or nothing that can be checked. The New York Times, Dec. 17, 2026. All 69 claims are in the table. Checks by scripts and A.I. models.

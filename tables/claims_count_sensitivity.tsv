@@ -1,0 +1,10 @@
+basis	statements	stand_on_record_or_named_person	percent	ids_that_stand
+reader a alone	22	8	36	C08 C11 C12 C16 C33 C34 C38 C68
+reader b alone	22	8	36	C08 C11 C12 C16 C33 C34 C38 C68
+reader c alone	24	7	29	C08 C11 C12 C16 C33 C34 C68
+reader d alone	15	5	33	C08 C11 C12 C33 C68
+all four readers	14	5	36	C08 C11 C12 C33 C68
+THE RULE: three or more of four	20	7	35	C08 C11 C12 C16 C33 C34 C68
+any two or more	23	8	35	C08 C11 C12 C16 C33 C34 C38 C68
+without reader c: two or more of a, b, d	22	8	36	C08 C11 C12 C16 C33 C34 C38 C68
+any reader	26	8	31	C08 C11 C12 C16 C33 C34 C38 C68

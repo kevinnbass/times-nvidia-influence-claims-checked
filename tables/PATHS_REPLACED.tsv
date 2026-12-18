@@ -1,0 +1,212 @@
+replaced	by	address_found	in_files
+[home]	<home>	yes	scripts/as_run/build_claims.py
+[home]/.venvs/memes/bin/python	python3	yes	scripts/as_run/render_cards.py scripts/as_run/render_png.py
+[downloads]/nvidia-nytimes-figures	the folder of earlier figures	yes	tables/readings/brief_reader_d.md
+[this study]	<this study>	yes	scripts/as_run/build_claim_cards.py scripts/as_run/build_claims.py scripts/as_run/build_edges.py scripts/as_run/build_figures.py scripts/as_run/build_report.py scripts/as_run/build_state.py scripts/as_run/build_voice.py scripts/as_run/member_join.py scripts/as_run/pin_r329.py scripts/as_run/render_cards.py
+[this study]	this study’s working folder	yes	tables/readings/brief_reader_d.md tables/readings/brief_readers_a_b.md
+[this study]/helpers/h1_nvidia_money/pages/fec_api_C00960070_filings.json	https://api.open.fec.gov/v1/committee/C00960070/filings/?per_page=100&sort=-receipt_date	yes	tables/edges_extra.tsv tables/flow_edges.tsv
+[this study]/helpers/h2_lobbying/lobbying_by_year.tsv	checker H2	yes	tables/claims_final.tsv tables/claims_rulings.tsv tables/flow_edges.tsv
+[this study]/helpers/h2_lobbying/three_firms.tsv	checker H2	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[this study]/helpers/h8_states/pages/powersearch_post_ANTHROPIC_2025cycle.html	https://powersearch.sos.ca.gov/advanced.php (POST contrib_select=search contributor=ANTHROPIC state_list=ALL contrib_types=all date_select=cycle cycles[]=2025 search_btn=Search)	yes	tables/state_ca_search.tsv
+[this study]/helpers/h8_states/pages/powersearch_post_NVIDIA_2025cycle.html	https://powersearch.sos.ca.gov/advanced.php (POST contrib_select=search contributor=NVIDIA state_list=ALL contrib_types=all date_select=cycle cycles[]=2025 search_btn=Search)	yes	tables/state_ca_search.tsv
+[this study]/helpers/tasks/inputs_h11/rows.tsv	the list of statements given to the readers (id and article lines; not in this folder)	yes	tables/readings/brief_readers_a_b.md
+[this study]/inputs/horizon_roster_banks.tsv	Horizon’s fellows pages https://horizonpublicservice.org/fellow/harrison-durland/ and https://horizonpublicservice.org/fellow/william-sirotkin/ (as tabled by this study from https://horizonpublicservice.org/programs/meet-our-fellows/)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[this study]/inputs/ledger_tables/capitol-ledger-signals-chain.csv	Frontier Ledger release d00fd4739f08 (https://kevinnbass.github.io/frontier-ledger/), table capitol-ledger-signals-chain.csv	yes	tables/flow_edges.tsv
+[this study]/inputs/ledger_tables/capitol-ledger-signals-committees.csv	Frontier Ledger release d00fd4739f08 (https://kevinnbass.github.io/frontier-ledger/), table capitol-ledger-signals-committees.csv	yes	tables/flow_edges.tsv
+[this study]/inputs/ledger_tables/capitol-ledger-state-gifts.csv	Frontier Ledger release d00fd4739f08 (https://kevinnbass.github.io/frontier-ledger/), table capitol-ledger-state-gifts.csv	yes	tables/flow_edges.tsv
+[this study]/inputs/r329_freeze_1to7/out2/by_employer_category.tsv	the two-builder count R-329 of employees’ federal gifts, frozen 2026-12-18 (not public), table by_employer_category.tsv	yes	tables/flow_edges.tsv
+[this study]/inputs/r329_freeze_1to7/out2/lines.tsv	the two-builder count R-329 of employees’ federal gifts, frozen 2026-12-18 (not public), table lines.tsv	yes	tables/flow_edges.tsv
+[this study]/sources/nyt_20261217_nvidia_influence.txt	the article’s saved text (not in this folder)	yes	tables/readings/brief_readers_a_b.md
+[desk]	<desk>	yes	scripts/as_run/build_claim_cards.py scripts/as_run/member_join.py scripts/as_run/pin_r329.py
+[desk]	the desk’s files	yes	tables/readings/brief_readers_a_b.md
+[desk]/stories/r337_nyt_nvidia_claims_20261218/blind_2	your own folder	yes	tables/readings/brief_reader_d.md
+[desk]/stories/r337_nyt_nvidia_claims_20261218/check_1	the independent desk’s check	yes	tables/readings/brief_reader_d.md
+[nvidia project]/research	<nvidia project>/research	yes	scripts/as_run/build_claims.py scripts/as_run/build_edges.py scripts/as_run/build_report.py
+[nvidia project]/research/lobbying_bill_reports.csv	the nvidia project’s table of bills named on Senate lobbying reports, lobbying_bill_reports.csv (not public)	yes	tables/sources_final.tsv
+[nvidia project]/research/lobbying_filings.csv	the nvidia project’s table of Senate lobbying reports (LD-2), lobbying_filings.csv (not public)	yes	tables/flow_edges.tsv
+[nvidia project]/research/primary/adj-huawei-240/text.txt	https://www.businesstimes.com.sg/international/global/huawei-seeks-ai-chip-customers-middle-east-south-east-asia (saved page adj-huawei-240)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/adj-origdocs-10/text.txt	https://transcripts.un.org/en/asset/k17/k17s3dutob (saved page adj-origdocs-10)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/adj-whynow-72/text.txt	https://www.cnbc.com/2025/07/15/howard-lutnick-says-china-is-only-getting-nvidias-4th-best-ai-chip.html (saved page adj-whynow-72)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/adj-whynowc-50/text.txt	https://abc17news.com/politics/national-politics/cnn-us-politics/2026/11/15/lutnick-under-fire-how-trumps-commerce-secretary-cultivated-nvidias-ceo-while-chip-controls-slipped/ (saved page adj-whynowc-50)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/art-own-thezvi-1105-ai-193/text.txt:208	https://thezvi.substack.com/p/ai-193-progress-may-dramatically (saved page art-own-thezvi-1105-ai-193)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/art-pfa-80m-release/text.txt	https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation-cgpew (saved page art-pfa-80m-release)	yes	tables/edges_extra.tsv tables/flow_edges.tsv
+[nvidia project]/research/primary/cn-usdocs-wh-digest-2025/text.txt	https://www.govinfo.gov/content/pkg/DCPD-2025DIGEST/html/DCPD-2025DIGEST.htm (saved page cn-usdocs-wh-digest-2025)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/cn-usdocs-wh-digest-2025/text.txt:293-294	https://www.govinfo.gov/content/pkg/DCPD-2025DIGEST/html/DCPD-2025DIGEST.htm (saved page cn-usdocs-wh-digest-2025)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ea-ag-advocacy-41/text.txt	https://www.modelrepublic.org/articles/nvidia-koios-campaign-sockpuppet-accounts (saved page ea-ag-advocacy-41)	yes	tables/card_quotes.tsv tables/claims_final.tsv
+[nvidia project]/research/primary/ea-ln-labs-14/body.html	https://itif.org/our-supporters/ (saved page ea-ln-labs-14)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ea-ln-r5cos1-38/text.txt	https://finance.yahoo.com/technology/articles/jensen-huang-crisis-becomes-nvidia-100000682.html (saved page ea-ln-r5cos1-38)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ea-ln-r7c04-43/text.txt	https://www.warren.senate.gov/wp-content/uploads/media/doc/Nvidia%20Response%20to%20Senator%20Warren%20and%20Representative%20Min%20on%20Ballroom%20Donations.pdf (saved page ea-ln-r7c04-43)	yes	tables/claims_final.tsv tables/claims_rulings.tsv tables/edges_extra.tsv tables/flow_edges.tsv
+[nvidia project]/research/primary/ea-ln-r7k04-7/text.txt:18828-18831	https://influencer-campaign-explorer.com/data/all.json (saved page ea-ln-r7k04-7)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/eco-sov-mideast-0016/text.txt	https://www.everycrsreport.com/files/2026-01-20_RS21852_245954ea651fa04ded109a107e2b2640021f32f2.pdf#page=15 (saved page eco-sov-mideast-0016)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/fed-m-102/text.txt	https://www.inquirer.com/news/nation-world/jensen-huang-nvidia-testimony-scandal-china-20261202.html (saved page fed-m-102)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/fed-m-221/text.txt	https://www.foxbusiness.com/politics/nvidia-ceo-says-trumps-ai-plan-fundamentally-change-us-position-years-come (saved page fed-m-221)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/fed-p-hammond-009/text.txt	https://www.city-journal.org/article/artificial-intelligence-china-deepseek-nvidia-broadcom-openai (saved page fed-p-hammond-009)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/fed-p-schneider-017/text.txt:65	https://www.chinatalk.media/p/about-that-ai-middle-east-deal (saved page fed-p-schneider-017)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/man-8fe865a2b656/text.txt	https://www.nytimes.com/2026/11/14/technology/jensen-h (saved page man-8fe865a2b656)	yes	tables/card_quotes.tsv tables/claims_final.tsv
+[nvidia project]/research/primary/man-ms-gap-whitehouse-wp-ballroom-20261015-d4ae7b/text.txt	https://www.washingtonpost.com/investigations/2026/10/15/secret-documents-reveal-donors-behind-330-million-trumps-ballroom/ (saved page man-ms-gap-whitehouse-wp-ballroom-20261015-d4ae7b)	yes	tables/claims_final.tsv tables/claims_rulings.tsv tables/edges_extra.tsv tables/flow_edges.tsv
+[nvidia project]/research/primary/man-ms-sec-10k-fy2025/text.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm (saved page man-ms-sec-10k-fy2025)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/mp-h-25a6e4fe0f/text.txt	https://www.yahoo.com/news/billionaire-backed-network-ai-advisers-090000786.html (saved page mp-h-25a6e4fe0f)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ms-admin-npr-revenue-share-f206db/text.txt	https://www.knpr.org/npr/2025-08-11/trump-says-nvidia-will-hand-the-u-s-15-of-its-h20-chip-sales-to-china (saved page ms-admin-npr-revenue-share-f206db)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ms-deals-communications-refused-8aae11/text.txt	https://www.communicationstoday.co.in/megaspeed-emerges-as-southeast-asias-largest-buyer-of-nvidia-ai-chips/ (saved page ms-deals-communications-refused-8aae11)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/ms-g17-x5-govinfo-93830b/text.txt:4073-4079	https://www.govinfo.gov/content/pkg/CHRG-119shrg61929/pdf/CHRG-119shrg61929.pdf (saved page ms-g17-x5-govinfo-93830b)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/ms-g17-x5-govinfo-93830b/text.txt:4073-4082	https://www.govinfo.gov/content/pkg/CHRG-119shrg61929/pdf/CHRG-119shrg61929.pdf (saved page ms-g17-x5-govinfo-93830b)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/ms-gap-erc-bloomberg-h20-ab1d55/text.txt	https://www.latimes.com/business/story/2025-07-15/nvidia-amd-to-resume-ai-chip-sales-to-china-after-u-s-reversal (saved page ms-gap-erc-bloomberg-h20-ab1d55)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ms-gf-huang-219/text.txt	https://kesq.com/news/national-politics/cnn-us-politics/2026/11/16/lutnick-under-fire-how-trumps-commerce-secretary-cultivated-nvidias-ceo-while-chip-controls-slipped/ (saved page ms-gf-huang-219)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ms-gf-huang-361/text.txt	https://fortune.com/article/nvidia-ceo-jensen-huang-ai-chip-diversion-china-blackwell-diffusion-rule/ (saved page ms-gf-huang-361)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/ms-gf-huang-391/text.txt	https://www.cbsnews.com/news/trump-hosts-liv-golf-fundraiser-as-stocks-sink-over-tariffs/ (saved page ms-gf-huang-391)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ms-gf-sn18-111c1/text.txt	https://singjupost.com/all-in-podcast-w-howard-lutnick-on-hitting-6-gdp-growth-transcript/ (saved page ms-gf-sn18-111c1)	yes	tables/card_quotes.tsv tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/ms-gf-suppliers-134/body.html	https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm (saved page ms-gf-suppliers-134)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/ms-gf-whitehouse-88/text.txt	https://www.wxxinews.org/npr-news/2025-04-09/trump-administration-backs-off-nvidia-h20-chip-crackdown-after-mar-a-lago-dinner (saved page ms-gf-whitehouse-88)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/ms-xd-itif-chip-away/text.txt	https://itif.org/publications/2025/05/05/export-controls-chip-away-us-ai-leadership/ (saved page ms-xd-itif-chip-away)	yes	tables/card_quotes.tsv tables/claims_final.tsv tables/claims_rulings.tsv
+[nvidia project]/research/primary/tb-ln-claims-43/text.txt	https://www.modelrepublic.org/articles/nvidia-urban-legend-influencer-campaigns (saved page tb-ln-claims-43)	yes	tables/card_quotes.tsv tables/claims_final.tsv
+[nvidia project]/research/primary/tb-r4c-r5b12b-5/text.txt:17	https://techstatecraft.org/ (saved page tb-r4c-r5b12b-5)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/tb-r4c-r6h17-56/text.txt	https://www.foxnews.com/politics/meet-ex-biden-appointee-who-could-be-major-force-against-trumps-ai-agenda-doomsayer.amp (saved page tb-r4c-r6h17-56)	yes	tables/claims_final.tsv
+[nvidia project]/research/primary/tb-r4c-r6h17b-38/text.txt	https://www.chinastrategy.org/2023/10/05/how-the-big-chip-makers-are-pushing-back-on-bidens-china-agenda/ (saved page tb-r4c-r6h17b-38)	yes	tables/card_quotes.tsv tables/claims_final.tsv
+[data]	<data>	yes	scripts/as_run/build_claims.py
+[congress project]	<congress project>	yes	scripts/as_run/build_claims.py scripts/as_run/build_edges.py scripts/as_run/build_report.py scripts/as_run/member_join.py
+[congress project]/research/money-trace-20261126/fec-efile-bulk/20250807.zip!1910509.fec	FEC file 1910509	yes	tables/edges_extra.tsv tables/flow_edges.tsv
+[congress project]/research/money-trace-20261126/special/house-china-huang-20261201/nvidia-side/lanes/hc-nv-all/tables/pac_other_frozen.tsv	the symmetric replay of gifts to the 533 sitting members (Dec. 4, 2026; not public), table pac_other_frozen.tsv	yes	tables/flow_edges.tsv
+[congress project]/research/money-trace-20261126/special/house-china-huang-20261201/nvidia-side/lanes/hc-nv-all/tables/windows_all.tsv	the symmetric replay of gifts to the 533 sitting members (Dec. 4, 2026; not public), table windows_all.tsv	yes	tables/flow_edges.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/bis-pr-20250513.txt	https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens	yes	tables/claims_final.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/fr-2025-00636.txt	https://www.federalregister.gov/documents/full_text/text/2025/01/15/2025-00636.txt	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/fr-2025-19001.txt	https://www.federalregister.gov/documents/full_text/text/2025/09/30/2025-19001.txt	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/fr-2025-19846.txt	https://www.federalregister.gov/documents/full_text/text/2025/11/12/2025-19846.txt	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/nv-blog-20250714.txt	https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/nvda-10q-20250727.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/nvda-10q-20251026.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm	yes	tables/card_quotes.tsv tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/nvda-8k-20220831.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/nvda-8k-20250415.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/scc-naive-20261201.txt	https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+[congress project]/website/sources/edition-chips-20261217/pages/truth-20251208.txt	https://truthsocial.com/api/v1/statuses/115686072737425841	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+; supervisor [message ids]	; two messages of the desk	yes	tables/gaps_state.tsv
+[owner], 2026-12-18 21:43Z	the owner, 2026-12-18 21:43Z	yes	tables/gaps_state.tsv
+[owner]’s	the owner’s	yes	tables/gaps_state.tsv
+OFFICIAL_RECORD.md	the nvidia project’s official-record notes (not public)	no	tables/claims_final.tsv
+OFFICIAL_RECORD.md:677	the nvidia project’s official-record notes (line 677) (not public)	no	tables/claims_final.tsv
+chips record bis-pr-20250513.txt	https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens	yes	tables/claims_final.tsv
+chips record fr-2025-00636.txt	https://www.federalregister.gov/documents/full_text/text/2025/01/15/2025-00636.txt	yes	tables/claims_final.tsv
+chips record fr-2025-19001.txt	https://www.federalregister.gov/documents/full_text/text/2025/09/30/2025-19001.txt	yes	tables/claims_final.tsv
+chips record fr-2025-19846.txt	https://www.federalregister.gov/documents/full_text/text/2025/11/12/2025-19846.txt	yes	tables/claims_final.tsv
+chips record nv-blog-20250714.txt	https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/	yes	tables/claims_final.tsv
+chips record nvda-10q-20250727.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm	yes	tables/claims_final.tsv
+chips record nvda-10q-20251026.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm	yes	tables/claims_final.tsv
+chips record nvda-8k-20220831.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm	yes	tables/claims_final.tsv
+chips record nvda-8k-20250415.txt	https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm	yes	tables/claims_final.tsv
+chips record scc-naive-20261201.txt	https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china	yes	tables/claims_final.tsv
+chips record truth-20251208.txt	https://truthsocial.com/api/v1/statuses/115686072737425841	yes	tables/claims_final.tsv
+figure/cards_superseded_20261218/	the withdrawn round-4 cards (not in this folder)	yes	tables/gaps_state.tsv
+helper H1	checker H1	yes	tables/claims_rulings.tsv
+helper H12	checker H12	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
+helper H15	checker H15	yes	tables/edges_from_checks.tsv tables/gaps_state.tsv
+helper H16	checker H16	yes	tables/gaps_state.tsv
+helper H2	checker H2	yes	tables/claims_rulings.tsv
+helper H3	checker H3	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
+helper H4	checker H4	yes	tables/sources_final.tsv
+helper H6	checker H6	yes	tables/gaps_state.tsv
+helper H8	checker H8	yes	tables/gaps_state.tsv
+helper H8, pages/index.tsv	checker H8’s page index	yes	tables/state_ca_search.tsv
+helper H9	checker H9	yes	tables/gaps_state.tsv
+helper page cnbc1203.txt	https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html	yes	tables/claims_final.tsv
+helper page cnbc1210.txt	https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html	yes	tables/claims_final.tsv
+helper page ecd_bis.txt	https://exportcompliancedaily.com/article/2025/03/03/led-by-project-2025-contributors-bis-resumes-certain-licenses-but-shaken-by-turnover-2502280006	yes	tables/claims_final.tsv
+helper page fedscoop_parker.txt	https://fedscoop.com/lynne-parker-dean-ball-exit-white-house-following-publication-ai-plan/	yes	tables/claims_final.tsv
+helper page hawley.txt	https://www.newstribune.com/news/2026/dec/15/hawley-proposes-ban-on-ai-chip-exports-to-china/	yes	tables/claims_final.tsv
+helper page lutnick_transcript.txt	https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/	yes	tables/claims_final.tsv
+helper page nbc_loomer.txt	https://www.nbcnews.com/politics/trump-administration/far-right-activist-laura-loomer-told-trump-fire-national-security-team-rcna199518	yes	tables/claims_final.tsv
+helper page npr_lutnick.txt	https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia	yes	tables/claims_final.tsv
+helper page punch133046.txt	https://punchbowl.news/?p=133046	yes	tables/claims_final.tsv
+helper page srn_heid.txt	https://srnnews.com/trump-withdraws-nomination-of-china-hawk-for-key-post-in-us-sino-tech-battle/	yes	tables/claims_final.tsv
+helper page toms_bis.txt	https://www.tomshardware.com/tech-industry/us-export-control-agency-has-lost-nearly-a-fifth-of-its-licensing-staff	yes	tables/claims_final.tsv
+helper page wex_horizon.txt	https://www.washingtonexaminer.com/?p=3874805	yes	tables/claims_final.tsv tables/sources_final.tsv
+helper page wh_china_deal.txt	https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/	yes	tables/claims_final.tsv
+helper page yahoo_bis.txt	https://www.yahoo.com/news/trump-administration-asks-top-china-221600834.html	yes	tables/claims_final.tsv
+helpers/h10_final/result.md	checker H10	yes	tables/claims_rulings.tsv
+helpers/h12_open	checker H12	yes	tables/gaps_state.tsv
+helpers/h12_open/result.md	checker H12	yes	tables/claims_rulings.tsv
+helpers/h13_content/result.md	checker H13	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
+helpers/h14_look/result.md	checker H14	yes	tables/gaps_state.tsv
+helpers/h15_filings/result.md	checker H15	yes	tables/edges_from_checks.tsv tables/gaps_state.tsv
+helpers/h16_round6/result.md	checker H16	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
+helpers/h17_release/result.md	checker H17	yes	tables/gaps_state.tsv
+helpers/h17_release/tools/trim_article_text.py	checker H17	yes	tables/gaps_state.tsv
+helpers/h1_nvidia_money	checker H1	yes	tables/gaps_state.tsv
+helpers/h1_nvidia_money/huang_family_and_executives.tsv	checker H1	yes	tables/gaps_state.tsv
+helpers/h1_nvidia_money/pages/fec_api_C00960070_filings.json	checker H1	yes	tables/gaps_state.tsv
+helpers/h3_claims/lda_chipbills.txt	checker H3	yes	tables/claims_final.tsv
+helpers/h5_audit/result.md	checker H5	yes	tables/gaps_state.tsv
+helpers/h6_advocates/result.md	checker H6	yes	tables/gaps_state.tsv
+helpers/h7_recheck/result.md	checker H7	yes	tables/gaps_state.tsv
+helpers/h8_states	checker H8	yes	tables/gaps_state.tsv
+helpers/h8_states/pages	checker H8	yes	tables/gaps_state.tsv
+helpers/h8_states/state_coverage.tsv	checker H8	yes	tables/gaps_state.tsv
+helpers/h9_cards/result.md	checker H9	yes	tables/gaps_state.tsv
+inputs/horizon_roster_banks.tsv	Horizon’s fellows pages https://horizonpublicservice.org/fellow/harrison-durland/ and https://horizonpublicservice.org/fellow/william-sirotkin/ (as tabled by this study from https://horizonpublicservice.org/programs/meet-our-fellows/)	yes	tables/sources_final.tsv
+inputs/ledger_tables/capitol-ledger-contributions.csv	Frontier Ledger release d00fd4739f08 (https://kevinnbass.github.io/frontier-ledger/), table capitol-ledger-contributions.csv	yes	tables/sources_final.tsv
+inputs/ledger_tables/capitol-ledger-policy-funding.csv	Frontier Ledger release d00fd4739f08 (https://kevinnbass.github.io/frontier-ledger/), table capitol-ledger-policy-funding.csv	yes	tables/gaps_state.tsv
+inputs/r329_freeze_1to7	the two-builder count R-329 of employees’ federal gifts, frozen 2026-12-18 (not public)	yes	tables/gaps_state.tsv
+inputs/readings/reader_a	tables/readings/reader_a	yes	tables/gaps_state.tsv
+inputs/readings/reader_c.tsv	tables/readings/reader_c.tsv	yes	tables/gaps_state.tsv
+megaspeed_dossier/timeline.csv	the nvidia project’s Megaspeed timeline (not public)	no	tables/claims_final.tsv
+megaspeed_dossier/timeline.csv:100	the nvidia project’s Megaspeed timeline (row 100) (not public)	no	tables/claims_final.tsv
+pages/cnbc1203.txt	https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html	yes	tables/claims_final.tsv
+pages/cnbc1210.txt	https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html	yes	tables/claims_final.tsv
+pages/ecd_bis.txt	https://exportcompliancedaily.com/article/2025/03/03/led-by-project-2025-contributors-bis-resumes-certain-licenses-but-shaken-by-turnover-2502280006	yes	tables/claims_final.tsv
+pages/fedscoop_parker.txt	https://fedscoop.com/lynne-parker-dean-ball-exit-white-house-following-publication-ai-plan/	yes	tables/claims_final.tsv
+pages/hawley.txt	https://www.newstribune.com/news/2026/dec/15/hawley-proposes-ban-on-ai-chip-exports-to-china/	yes	tables/claims_final.tsv
+pages/lutnick_transcript.txt	https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/	yes	tables/claims_final.tsv
+pages/lutnick_transcript.txt:757	https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/	yes	tables/claims_rulings.tsv
+pages/nbc_loomer.txt	https://www.nbcnews.com/politics/trump-administration/far-right-activist-laura-loomer-told-trump-fire-national-security-team-rcna199518	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+pages/npr_lutnick.txt	https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia	yes	tables/claims_final.tsv
+pages/punch133046.txt	https://punchbowl.news/?p=133046	yes	tables/claims_final.tsv
+pages/srn_heid.txt	https://srnnews.com/trump-withdraws-nomination-of-china-hawk-for-key-post-in-us-sino-tech-battle/	yes	tables/claims_final.tsv
+pages/toms_bis.txt	https://www.tomshardware.com/tech-industry/us-export-control-agency-has-lost-nearly-a-fifth-of-its-licensing-staff	yes	tables/claims_final.tsv
+pages/wex_horizon.txt	https://www.washingtonexaminer.com/?p=3874805	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+pages/wh_china_deal.txt	https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+pages/yahoo_bis.txt	https://www.yahoo.com/news/trump-administration-asks-top-china-221600834.html	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+report/report.src.html	the study’s report page (report.src.html; not in this folder)	yes	tables/gaps_state.tsv
+report/state_sentence.txt	the study’s report page (state_sentence.txt; not in this folder)	yes	tables/gaps_state.tsv
+saved page adj-huawei-240	saved page adj-huawei-240 (https://www.businesstimes.com.sg/international/global/huawei-seeks-ai-chip-customers-middle-east-south-east-asia)	yes	tables/claims_final.tsv
+saved page adj-origdocs-10	saved page adj-origdocs-10 (https://transcripts.un.org/en/asset/k17/k17s3dutob)	yes	tables/claims_final.tsv
+saved page adj-whynow-72	saved page adj-whynow-72 (https://www.cnbc.com/2025/07/15/howard-lutnick-says-china-is-only-getting-nvidias-4th-best-ai-chip.html)	yes	tables/claims_final.tsv
+saved page adj-whynowc-50	saved page adj-whynowc-50 (https://abc17news.com/politics/national-politics/cnn-us-politics/2026/11/15/lutnick-under-fire-how-trumps-commerce-secretary-cultivated-nvidias-ceo-while-chip-controls-slipped/)	yes	tables/claims_final.tsv
+saved page art-own-thezvi-1105-ai-193	saved page art-own-thezvi-1105-ai-193 (https://thezvi.substack.com/p/ai-193-progress-may-dramatically)	yes	tables/claims_final.tsv
+saved page cn-usdocs-wh-digest-2025	saved page cn-usdocs-wh-digest-2025 (https://www.govinfo.gov/content/pkg/DCPD-2025DIGEST/html/DCPD-2025DIGEST.htm)	yes	tables/claims_final.tsv
+saved page ea-ag-advocacy-15	saved page ea-ag-advocacy-15 (https://modelrepublic.substack.com/about)	yes	tables/sources_final.tsv
+saved page ea-ag-advocacy-41	saved page ea-ag-advocacy-41 (https://www.modelrepublic.org/articles/nvidia-koios-campaign-sockpuppet-accounts)	yes	tables/claims_final.tsv
+saved page ea-ag-quoted-1	saved page ea-ag-quoted-1 (https://www.csis.org/about/financial-information/donors/corporations)	yes	tables/sources_final.tsv
+saved page ea-ln-labs-14	saved page ea-ln-labs-14 (https://itif.org/our-supporters/)	yes	tables/claims_final.tsv
+saved page ea-ln-r5cos1-38	saved page ea-ln-r5cos1-38 (https://finance.yahoo.com/technology/articles/jensen-huang-crisis-becomes-nvidia-100000682.html)	yes	tables/claims_final.tsv
+saved page ea-ln-r7c04-43	saved page ea-ln-r7c04-43 (https://www.warren.senate.gov/wp-content/uploads/media/doc/Nvidia%20Response%20to%20Senator%20Warren%20and%20Representative%20Min%20on%20Ballroom%20Donations.pdf)	yes	tables/claims_final.tsv
+saved page ea-ln-r7k04-7	saved page ea-ln-r7k04-7 (https://influencer-campaign-explorer.com/data/all.json)	yes	tables/claims_final.tsv
+saved page eco-sov-mideast-0016	saved page eco-sov-mideast-0016 (https://www.everycrsreport.com/files/2026-01-20_RS21852_245954ea651fa04ded109a107e2b2640021f32f2.pdf#page=15)	yes	tables/claims_final.tsv
+saved page fed-m-102	saved page fed-m-102 (https://www.inquirer.com/news/nation-world/jensen-huang-nvidia-testimony-scandal-china-20261202.html)	yes	tables/claims_final.tsv
+saved page fed-m-221	saved page fed-m-221 (https://www.foxbusiness.com/politics/nvidia-ceo-says-trumps-ai-plan-fundamentally-change-us-position-years-come)	yes	tables/claims_final.tsv
+saved page fed-p-hammond-009	saved page fed-p-hammond-009 (https://www.city-journal.org/article/artificial-intelligence-china-deepseek-nvidia-broadcom-openai)	yes	tables/claims_final.tsv
+saved page fed-p-schneider-017	saved page fed-p-schneider-017 (https://www.chinatalk.media/p/about-that-ai-middle-east-deal)	yes	tables/claims_final.tsv tables/claims_rulings.tsv
+saved page man-8fe865a2b656	saved page man-8fe865a2b656 (https://www.nytimes.com/2026/11/14/technology/jensen-h)	yes	tables/claims_final.tsv
+saved page man-ms-gap-whitehouse-wp-ballroom-20261015-d4ae7b	saved page man-ms-gap-whitehouse-wp-ballroom-20261015-d4ae7b (https://www.washingtonpost.com/investigations/2026/10/15/secret-documents-reveal-donors-behind-330-million-trumps-ballroom/)	yes	tables/claims_final.tsv
+saved page man-ms-sec-10k-fy2025	saved page man-ms-sec-10k-fy2025 (https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm)	yes	tables/claims_final.tsv
+saved page mp-h-25a6e4fe0f	saved page mp-h-25a6e4fe0f (https://www.yahoo.com/news/billionaire-backed-network-ai-advisers-090000786.html)	yes	tables/claims_final.tsv tables/sources_final.tsv
+saved page ms-admin-npr-revenue-share-f206db	saved page ms-admin-npr-revenue-share-f206db (https://www.knpr.org/npr/2025-08-11/trump-says-nvidia-will-hand-the-u-s-15-of-its-h20-chip-sales-to-china)	yes	tables/claims_final.tsv
+saved page ms-deals-communications-refused-8aae11	saved page ms-deals-communications-refused-8aae11 (https://www.communicationstoday.co.in/megaspeed-emerges-as-southeast-asias-largest-buyer-of-nvidia-ai-chips/)	yes	tables/claims_final.tsv
+saved page ms-g17-x5-govinfo-93830b	saved page ms-g17-x5-govinfo-93830b (https://www.govinfo.gov/content/pkg/CHRG-119shrg61929/pdf/CHRG-119shrg61929.pdf)	yes	tables/claims_final.tsv tables/gaps_state.tsv
+saved page ms-gap-erc-bloomberg-h20-ab1d55	saved page ms-gap-erc-bloomberg-h20-ab1d55 (https://www.latimes.com/business/story/2025-07-15/nvidia-amd-to-resume-ai-chip-sales-to-china-after-u-s-reversal)	yes	tables/claims_final.tsv
+saved page ms-gf-huang-219	saved page ms-gf-huang-219 (https://kesq.com/news/national-politics/cnn-us-politics/2026/11/16/lutnick-under-fire-how-trumps-commerce-secretary-cultivated-nvidias-ceo-while-chip-controls-slipped/)	yes	tables/claims_final.tsv
+saved page ms-gf-huang-361	saved page ms-gf-huang-361 (https://fortune.com/article/nvidia-ceo-jensen-huang-ai-chip-diversion-china-blackwell-diffusion-rule/)	yes	tables/claims_final.tsv
+saved page ms-gf-huang-391	saved page ms-gf-huang-391 (https://www.cbsnews.com/news/trump-hosts-liv-golf-fundraiser-as-stocks-sink-over-tariffs/)	yes	tables/claims_final.tsv
+saved page ms-gf-sn18-111c1	saved page ms-gf-sn18-111c1 (https://singjupost.com/all-in-podcast-w-howard-lutnick-on-hitting-6-gdp-growth-transcript/)	yes	tables/claims_final.tsv
+saved page ms-gf-suppliers-134	saved page ms-gf-suppliers-134 (https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm)	yes	tables/claims_final.tsv
+saved page ms-gf-whitehouse-88	saved page ms-gf-whitehouse-88 (https://www.wxxinews.org/npr-news/2025-04-09/trump-administration-backs-off-nvidia-h20-chip-crackdown-after-mar-a-lago-dinner)	yes	tables/claims_final.tsv
+saved page ms-xd-itif-chip-away	saved page ms-xd-itif-chip-away (https://itif.org/publications/2025/05/05/export-controls-chip-away-us-ai-leadership/)	yes	tables/claims_final.tsv
+saved page tb-ln-claims-43	saved page tb-ln-claims-43 (https://www.modelrepublic.org/articles/nvidia-urban-legend-influencer-campaigns)	yes	tables/claims_final.tsv tables/gaps_state.tsv
+saved page tb-r2-callers-39	saved page tb-r2-callers-39 (https://www.thefai.org/about-us)	yes	tables/sources_final.tsv
+saved page tb-r4c-r5b12b-5	saved page tb-r4c-r5b12b-5 (https://techstatecraft.org/)	yes	tables/claims_final.tsv tables/sources_final.tsv
+saved page tb-r4c-r6h17-56	saved page tb-r4c-r6h17-56 (https://www.foxnews.com/politics/meet-ex-biden-appointee-who-could-be-major-force-against-trumps-ai-agenda-doomsayer.amp)	yes	tables/claims_final.tsv
+saved page tb-r4c-r6h17b-38	saved page tb-r4c-r6h17b-38 (https://www.chinastrategy.org/2023/10/05/how-the-big-chip-makers-are-pushing-back-on-bidens-china-agenda/)	yes	tables/claims_final.tsv tables/gaps_state.tsv
+scripts/build_claim_cards.py	scripts/as_run/build_claim_cards.py	yes	tables/gaps_state.tsv
+scripts/build_edges.py	scripts/as_run/build_edges.py	yes	tables/gaps_state.tsv
+scripts/build_figures.py	scripts/as_run/build_figures.py	yes	tables/gaps_state.tsv
+scripts/build_state.py	scripts/as_run/build_state.py	yes	tables/gaps_state.tsv
+scripts/build_voice.py	scripts/as_run/build_voice.py	yes	tables/gaps_state.tsv
+see FOR_[OWNER] in the last message	see the note for the owner in the last message	yes	tables/gaps_state.tsv
+x_payouts check_1 (CHECK.md)	the independent desk’s check	yes	tables/gaps_state.tsv
