@@ -98,6 +98,8 @@ streaming and Meta were not read.
 
 ## Changes since the first publication
 
+- Dec. 18, 2026 (later): `tables/station_documents.tsv` added: each station's invoice or order behind Public First
+  Action's TV buys for the three members, with its address at the FCC. No figure changed.
 - Dec. 18, 2026: the three figures with the advertising drawn in were added (`members_all`, `flow_all`,
   `members_flow_all`). `flow_all` also states under each side's heading what the company paid for lobbying, and its
   node of the lobbyists' own gifts reads "Gifts by the lobbyists on ... lobbying reports": a reader had taken those
@@ -145,7 +147,9 @@ A seventh class, "contradicted by the record", exists in the tables; no claim is
   and where it comes from. `tables/spending_committees.tsv` (the seven committees: receipts by source, shares, ads),
   `tables/spending_politicians.tsv` (52 politicians: gifts from each side; ads for, against, and against their
   opponents, counted and not counted; Public First Action's TV buys), `tables/spending_issue_ads.tsv` and
-  `tables/issue_ad_creatives.tsv` (those TV buys and the two videos), `tables/spending_inputs.tsv` (the typed inputs),
+  `tables/issue_ad_creatives.tsv` (those TV buys and the two videos), `tables/station_documents.tsv` (one row for
+  every station invoice, order and Google entry behind them, 67 rows: the station, the label as filed, the amount,
+  whether it is counted and why, and the document's address at the FCC), `tables/spending_inputs.tsv` (the typed inputs),
   `tables/flow_edges_spending.tsv` (the five flows of advertising the flow chart draws).
 - `tables/committees_formal.tsv`: 146 committees that file independent expenditures and received money from a
   source of either side, each read at its own FEC reports: receipts, each source's share, whether it passes the rule.

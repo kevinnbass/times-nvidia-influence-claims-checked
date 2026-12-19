@@ -1,4 +1,4 @@
 member_key	tv_invoiced_usd	tv_ordered_no_invoice_usd	tv_total_usd	google_low_usd	google_high_usd	station_label	flight	source
-hawley	581560.00	381805.00	963365.00	65000.00	80000.00	MO- Hawley	2026-07-11 to 2026-07-24	stations’ FCC public files and Google’s political-ads list, as tabled in checker H19 (each row there has its document)
-mast	4575.00	1850.00	6425.00	20000.00	25000.00	FL-21 (estimate 9237)	2026-08-19 to 2026-09-01	stations’ FCC public files and Google’s political-ads list, as tabled in checker H19 (each row there has its document)
-banks	9450.00	242035.00	251485.00	0.00	0.00	IN-Banks (estimate 9723)	2026-09-30 to 2026-10-27 (WFFT 10-07 to 10-27)	stations’ FCC public files and Google’s political-ads list, as tabled in checker H19 (each row there has its document)
+hawley	581560.00	381805.00	963365.00	65000.00	80000.00	MO- Hawley	2026-07-11 to 2026-07-24	stations’ political files at the FCC and Google’s political-ads list; each document is a row of tables/station_documents.tsv
+mast	4575.00	1850.00	6425.00	20000.00	25000.00	FL-21 (estimate 9237)	2026-08-19 to 2026-09-01	stations’ political files at the FCC and Google’s political-ads list; each document is a row of tables/station_documents.tsv
+banks	9450.00	242035.00	251485.00	0.00	0.00	IN-Banks (estimate 9723)	2026-09-30 to 2026-10-27 (WFFT 10-07 to 10-27)	stations’ political files at the FCC and Google’s political-ads list; each document is a row of tables/station_documents.tsv

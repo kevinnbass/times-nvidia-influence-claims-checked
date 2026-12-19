@@ -108,7 +108,7 @@ helper H12	checker H12	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
 helper H15	checker H15	yes	tables/edges_from_checks.tsv tables/gaps_state.tsv
 helper H16	checker H16	yes	tables/gaps_state.tsv
 helper H18	checker H18	yes	tables/gaps_state.tsv
-helper H19	checker H19	yes	tables/gaps_state.tsv
+helper H19	checker H19	yes	tables/gaps_state.tsv tables/station_documents.tsv
 helper H2	checker H2	yes	tables/claims_rulings.tsv
 helper H20	checker H20	yes	tables/gaps_state.tsv
 helper H22	checker H22	yes	tables/gaps_state.tsv
@@ -144,7 +144,6 @@ helpers/h16_round6/result.md	checker H16	yes	tables/claims_rulings.tsv tables/ga
 helpers/h17_release/result.md	checker H17	yes	tables/gaps_state.tsv
 helpers/h17_release/tools/trim_article_text.py	checker H17	yes	tables/gaps_state.tsv
 helpers/h19_announced	checker H19	yes	tables/issue_ad_creatives.tsv tables/spending_inputs.tsv
-helpers/h19_announced/ran_ads_hawley_mast_banks.tsv	checker H19	yes	tables/spending_issue_ads.tsv
 helpers/h1_nvidia_money	checker H1	yes	tables/gaps_state.tsv
 helpers/h1_nvidia_money/huang_family_and_executives.tsv	checker H1	yes	tables/gaps_state.tsv
 helpers/h1_nvidia_money/pages/fec_api_C00960070_filings.json	checker H1	yes	tables/gaps_state.tsv

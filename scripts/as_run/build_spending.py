@@ -111,7 +111,7 @@ def main():
     assert iss['hawley']['tv_invoiced_usd'] == rec['invoice'] and iss['hawley']['tv_ordered_no_invoice_usd'] == rec['order_without_invoice'], 'Hawley: the helper’s table and the study’s record differ'
     issue_rows = [dict(member_key=k, tv_invoiced_usd=f"{d['tv_invoiced_usd']:.2f}", tv_ordered_no_invoice_usd=f"{d['tv_ordered_no_invoice_usd']:.2f}",
                        tv_total_usd=f"{d['tv_invoiced_usd'] + d['tv_ordered_no_invoice_usd']:.2f}", google_low_usd=f"{d['google_low_usd']:.2f}", google_high_usd=f"{d['google_high_usd']:.2f}",
-                       station_label=d['label'], flight=d['flight'], source='stations’ FCC public files and Google’s political-ads list, as tabled in helpers/h19_announced/ran_ads_hawley_mast_banks.tsv (each row there has its document)')
+                       station_label=d['label'], flight=d['flight'], source='stations’ political files at the FCC and Google’s political-ads list; each document is a row of tables/station_documents.tsv')
                   for k, d in iss.items()]
     # the words of the two videos quoted on the cards: Hawley's from the Congress study's record, Mast's typed with its source
     creatives = []
@@ -123,6 +123,51 @@ def main():
             m = re.search(r'video (\S+), titled (.+?), uploaded (\d{4}-\d\d-\d\d), (\d+) seconds', r['note'])
             creatives.append(dict(member_key=r['key'], advertiser='Public First Action', video_id=m.group(1), title=m.group(2), posted=m.group(3), seconds=m.group(4), words=r['value'],
                                   where_in_video='on screen', paid_for_words='', address=f'https://www.youtube.com/watch?v={m.group(1)}', source=r['source']))
+    # ---- one row a document: every station invoice, order and Google entry behind the three members' figures
+    docs = []
+    for r in con.execute("select advertiser_as_filed, product_as_filed, medium, market, outlet, doc_kind, flight_start, flight_end, gross_usd, low_usd, high_usd, counted_as, why, address "
+                         "from issue_ad_placements where member_key='hawley' order by case counted_as when 'invoice' then 0 when 'order_without_invoice' then 1 when 'digital_range' then 2 "
+                         "when 'order_superseded_by_invoice' then 3 else 4 end, market, outlet, flight_start"):
+        adv, prod, med, market, outlet, kind, f0, f1, g, lo_, hi_, cas, why, addr = r
+        docs.append(dict(member_key='hawley', advertiser_as_filed=adv or '', label_as_filed=prod or '', medium=('broadcast TV' if med == 'tv' else 'Google video'), market=market or '', station=outlet or '',
+                         document=kind or '', flight_start=f0 or '', flight_end=f1 or '', gross_usd=('' if g is None else f'{D(str(g)):.2f}'),
+                         range_low_usd=('' if lo_ is None else f'{D(str(lo_)):.2f}'), range_high_usd=('' if hi_ is None else f'{D(str(hi_)):.2f}'), counted_as=cas,
+                         why=re.sub(r'\s+', ' ', why or ''), address=addr or '', read_by='the Congress study’s record of issue advertising (its table issue_ad_placements; not public)'))
+    for r in tsv(P / 'helpers/h19_announced/ran_ads_hawley_mast_banks.tsv'):
+        if r['member_key'] == 'hawley':
+            continue
+        f0, f1 = re.match(r'(\d{4}-\d\d-\d\d) to (\d{4}-\d\d-\d\d)', r['flight']).groups()
+        url = re.search(r'https://\S+?\.pdf', r['source'])
+        if 'TV' in r['medium']:
+            m = re.match(r'broadcast TV, (.+?) \((\w+)(?: ([\w ]+))?\)$', r['medium'])
+            market, station = (m.group(3) or m.group(1)), m.group(2)
+            core, est = r['product_label'].split(' (')[0], re.search(r'estimate (\d+)', r['product_label']).group(1)
+            saved = re.search(r'saved (\S+\.txt)', r['source']).group(1)
+            text = Path(saved).read_text(encoding='utf-8', errors='replace')
+            assert est in text, (station, 'estimate number not in the station’s document')
+            if core in text:
+                label = f'{core} (estimate {est})'
+            else:                                # the document carries a generic product label; it is tied to the buy by its estimate number
+                label = re.search(r'Product:\s+(.+?)(?:\s{2,}|$)', text, re.M).group(1).strip() + f' (estimate {est})'
+            invoiced = r['kind'].lower().startswith('invoice')
+            docs.append(dict(member_key=r['member_key'], advertiser_as_filed=r['advertiser'], label_as_filed=label, medium='broadcast TV', market=market, station=station,
+                             document='invoice' if invoiced else 'order', flight_start=f0, flight_end=f1, gross_usd=f"{D(r['gross_usd']):.2f}", range_low_usd='', range_high_usd='',
+                             counted_as='invoice' if invoiced else 'order_without_invoice', why=r['kind'], address=url.group(0),
+                             read_by='helper H19 of this study, at the Congress study’s saved copy of the station’s file'))
+        else:
+            lo_, hi_ = r['gross_usd'].split('-')
+            vid = re.search(r'video (\w+)', r['product_label']).group(1)
+            docs.append(dict(member_key=r['member_key'], advertiser_as_filed=r['advertiser'], label_as_filed=re.sub(r'\s+', ' ', r['product_label']), medium='Google video', market=r['medium'].split(', ', 1)[1],
+                             station='Google Ads Transparency Center', document='digital', flight_start=f0, flight_end=f1, gross_usd='', range_low_usd=f'{D(lo_):.2f}', range_high_usd=f'{D(hi_):.2f}',
+                             counted_as='digital_range', why=r['kind'], address=f'https://www.youtube.com/watch?v={vid} (the video; the spend range is from Google’s list of political ads)',
+                             read_by='helper H19 of this study, at the Congress study’s saved copy of Google’s list'))
+    for k, d in iss.items():                     # the rows add up to the three members' figures, or the build stops
+        mine = [x for x in docs if x['member_key'] == k]
+        assert sum((D(x['gross_usd']) for x in mine if x['counted_as'] == 'invoice'), Z) == d['tv_invoiced_usd'], (k, 'invoices')
+        assert sum((D(x['gross_usd']) for x in mine if x['counted_as'] == 'order_without_invoice'), Z) == d['tv_ordered_no_invoice_usd'], (k, 'orders')
+        assert sum((D(x['range_low_usd']) for x in mine if x['counted_as'] == 'digital_range'), Z) == d['google_low_usd'], (k, 'google low')
+        assert sum((D(x['range_high_usd']) for x in mine if x['counted_as'] == 'digital_range'), Z) == d['google_high_usd'], (k, 'google high')
+    assert {x['member_key'] for x in docs} == set(iss)
     out = []
     names = {'hawley', 'banks', 'mast'}
     for m in members:                       # every member with a gift or among the three the article quotes is a candidate row
@@ -231,7 +276,7 @@ def main():
     for r in out[:14]:
         print(f"  {r['name'][:24]:24s} {r['role'][:22]:22s} gifts A {D(r['gifts_anthropic_side_usd']):>10,.0f} N {D(r['gifts_nvidia_side_usd']):>8,.0f}  ads for {D(r['ads_for_counted_usd']):>12,.0f} against {D(r['ads_against_counted_usd']):>10,.0f} opp {D(r['ads_against_opponents_counted_usd']):>10,.0f} issue {D(r['issue_ad_station_invoices_usd']) + D(r['issue_ad_station_orders_without_invoice_usd']):>9,.0f}")
     if '--write' in sys.argv:
-        for name, rows in (('spending_committees', com), ('spending_politicians', out), ('spending_numbers', num), ('spending_issue_ads', issue_rows), ('issue_ad_creatives', creatives), ('flow_edges_spending', flow)):
+        for name, rows in (('spending_committees', com), ('spending_politicians', out), ('spending_numbers', num), ('spending_issue_ads', issue_rows), ('issue_ad_creatives', creatives), ('flow_edges_spending', flow), ('station_documents', docs)):
             with open(P / f'tables/{name}.tsv', 'w', newline='', encoding='utf-8') as f:
                 w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), delimiter='\t', lineterminator='\n')
                 w.writeheader()
