@@ -1,0 +1,45 @@
+key	value	what	source
+ads_for_counted_total	28223574.10	independent expenditures FOR candidates by the committees that pass the rule with Public First Action counted, from each committee’s first receipt from it on, in the races of the 533 seats	sum of column ads_for_counted_usd, tables/spending_politicians.tsv
+ads_against_counted_total	4912541.59	the same, AGAINST candidates	sum of column ads_against_counted_usd
+ads_for_before_first_receipt	710000.00	ads FOR candidates by the passing committees dated before the committee’s first receipt from Public First Action: left out of the count	the passing committees’ ads_for_usd in tables/spending_committees.tsv less ads_for_counted_total
+ads_against_before_first_receipt	205549.41	the same, AGAINST candidates	the passing committees’ ads_against_usd less ads_against_counted_total
+committees_passing_with	5	committees of the seven with half or more of receipts from Public First Action, Public First and lines naming Anthropic together	tables/spending_committees.tsv
+committees_passing_without	1	committees of the seven with half or more of receipts on lines naming Anthropic alone	tables/spending_committees.tsv
+candidates_with_counted_ads_for	16	candidates with counted ads for them	tables/spending_politicians.tsv
+hawley_public_first_action_tv_invoiced_usd	581560.00	advertising Public First Action bought under the name of hawley (MO- Hawley; 2026-07-11 to 2026-07-24): station invoices	tables/spending_issue_ads.tsv
+hawley_public_first_action_tv_ordered_no_invoice_usd	381805.00	advertising Public First Action bought under the name of hawley (MO- Hawley; 2026-07-11 to 2026-07-24): station orders with no invoice in the files read	tables/spending_issue_ads.tsv
+hawley_public_first_action_tv_total_usd	963365.00	advertising Public First Action bought under the name of hawley (MO- Hawley; 2026-07-11 to 2026-07-24): invoices and orders together	tables/spending_issue_ads.tsv
+hawley_public_first_action_google_low_usd	65000.00	advertising Public First Action bought under the name of hawley (MO- Hawley; 2026-07-11 to 2026-07-24): Google, low end of the range	tables/spending_issue_ads.tsv
+hawley_public_first_action_google_high_usd	80000.00	advertising Public First Action bought under the name of hawley (MO- Hawley; 2026-07-11 to 2026-07-24): Google, high end of the range	tables/spending_issue_ads.tsv
+mast_public_first_action_tv_invoiced_usd	4575.00	advertising Public First Action bought under the name of mast (FL-21 (estimate 9237); 2026-08-19 to 2026-09-01): station invoices	tables/spending_issue_ads.tsv
+mast_public_first_action_tv_ordered_no_invoice_usd	1850.00	advertising Public First Action bought under the name of mast (FL-21 (estimate 9237); 2026-08-19 to 2026-09-01): station orders with no invoice in the files read	tables/spending_issue_ads.tsv
+mast_public_first_action_tv_total_usd	6425.00	advertising Public First Action bought under the name of mast (FL-21 (estimate 9237); 2026-08-19 to 2026-09-01): invoices and orders together	tables/spending_issue_ads.tsv
+mast_public_first_action_google_low_usd	20000.00	advertising Public First Action bought under the name of mast (FL-21 (estimate 9237); 2026-08-19 to 2026-09-01): Google, low end of the range	tables/spending_issue_ads.tsv
+mast_public_first_action_google_high_usd	25000.00	advertising Public First Action bought under the name of mast (FL-21 (estimate 9237); 2026-08-19 to 2026-09-01): Google, high end of the range	tables/spending_issue_ads.tsv
+banks_public_first_action_tv_invoiced_usd	9450.00	advertising Public First Action bought under the name of banks (IN-Banks (estimate 9723); 2026-09-30 to 2026-10-27 (WFFT 10-07 to 10-27)): station invoices	tables/spending_issue_ads.tsv
+banks_public_first_action_tv_ordered_no_invoice_usd	242035.00	advertising Public First Action bought under the name of banks (IN-Banks (estimate 9723); 2026-09-30 to 2026-10-27 (WFFT 10-07 to 10-27)): station orders with no invoice in the files read	tables/spending_issue_ads.tsv
+banks_public_first_action_tv_total_usd	251485.00	advertising Public First Action bought under the name of banks (IN-Banks (estimate 9723); 2026-09-30 to 2026-10-27 (WFFT 10-07 to 10-27)): invoices and orders together	tables/spending_issue_ads.tsv
+banks_public_first_action_google_low_usd	0.00	advertising Public First Action bought under the name of banks (IN-Banks (estimate 9723); 2026-09-30 to 2026-10-27 (WFFT 10-07 to 10-27)): Google, low end of the range	tables/spending_issue_ads.tsv
+banks_public_first_action_google_high_usd	0.00	advertising Public First Action bought under the name of banks (IN-Banks (estimate 9723); 2026-09-30 to 2026-10-27 (WFFT 10-07 to 10-27)): Google, high end of the range	tables/spending_issue_ads.tsv
+mast_gifts_anthropic_side	59500.00	gifts since Jan. 1, 2025 to the member’s own committees from Anthropic’s side	tables/member_money_both_sides.tsv, column a_direct
+mast_gifts_nvidia_side	1500.00	the same from Nvidia’s side	tables/member_money_both_sides.tsv, column n_direct
+banks_gifts_anthropic_side	19500.00	gifts since Jan. 1, 2025 to the member’s own committees from Anthropic’s side	tables/member_money_both_sides.tsv, column a_direct
+banks_gifts_nvidia_side	1500.00	the same from Nvidia’s side	tables/member_money_both_sides.tsv, column n_direct
+hawley_gifts_anthropic_side	8000.00	gifts since Jan. 1, 2025 to the member’s own committees from Anthropic’s side	tables/member_money_both_sides.tsv, column a_direct
+hawley_gifts_nvidia_side	0.00	the same from Nvidia’s side	tables/member_money_both_sides.tsv, column n_direct
+pfa-20260717-project	15000000	Public First Action, release of July 17, 2026: a $15 million project	https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project (saved page art-pfa-conservative (https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project), read by the lead)
+pfa-20260717-ads	7000000	"the same release: ""more than $7 million in advertising"" featuring Sen. Josh Hawley, Sen. Tom Cotton, Rep. Byron Donalds and Sen. Ashley Moody together; the release gives no figure per member"	the same
+dream_nyc_share_named_anthropic_pct	27.92	DREAM NYC: share of net receipts on lines naming Anthropic as employer	tables/committees_formal.tsv, column a_share_side_without_pfa
+project_218_share_named_anthropic_pct	3.58	PROJECT 218: share of net receipts on lines naming Anthropic as employer	tables/committees_formal.tsv, column a_share_side_without_pfa
+nvidia_side_committees_passing	0	committees with half or more of net receipts from Nvidia’s side (of those with $1,000 or more of receipts)	tables/committees_formal.tsv, column n_share_side
+committees_read	146	committees read at the filings that run ads and received money from a source of either side	tables/committees_formal.tsv
+wiener_ads_against_opponents	2470839.67	ads against other candidates of the same race by the committee that ran ads for WIENER, Scott	tables/spending_politicians.tsv, column ads_against_opponents_counted_usd
+rutinel_ads_against_opponents	1000000.00	ads against other candidates of the same race by the committee that ran ads for RUTINEL, MANNY	tables/spending_politicians.tsv, column ads_against_opponents_counted_usd
+abundant_future_from_public_first_action	3500000.00	Public First Action to Abundant Future	tables/spending_committees.tsv
+candidates_in_table	52	politicians in the table	tables/spending_politicians.tsv
+ads_for_members_counted	3949913.76	counted ads for the 5 sitting members among the candidates	tables/flow_edges_spending.tsv, row ADS-FOR-MEMBERS
+ads_for_candidates_not_members_counted	24273660.34	counted ads for the 11 candidates who are not sitting members	tables/flow_edges_spending.tsv, row ADS-FOR-CANDS
+public_first_action_own_tv_three_members	1221275.00	TV time Public First Action ordered under the names or district of the three members, invoices and orders together	tables/spending_issue_ads.tsv, column tv_total_usd
+public_first_action_own_tv_three_members_invoiced	595585.00	of it billed by station invoice	tables/spending_issue_ads.tsv, column tv_invoiced_usd
+public_first_action_own_tv_three_members_ordered_no_invoice	625690.00	of it on station orders with no invoice in the files read	tables/spending_issue_ads.tsv, column tv_ordered_no_invoice_usd
+public_first_to_two_committees	4599000.00	Public First (C00930503) to Jobs and Democracy PAC and Defending Our Values PAC	tables/spending_inputs.tsv, kind through_public_first

@@ -33,7 +33,18 @@ the cards are cut from.
   and scripts still name it.
 - `members_flow.png` (and `.svg`): the same two drawings as one wide picture, `members` on the left and `flow` on the
   right.
-- `SHA256SUMS_pictures.txt`: the sha256 of the 25 pictures.
+- `members_all.png`, `flow_all.png`, `members_flow_all.png` (and `.svg`): the same figures with the advertising drawn
+  in (added Dec. 18, 2026; see "Ads beside the gifts" below). In `members_all` each politician's bar carries, beside
+  the gifts and in their own tones, the ads for the candidate reported to the FEC by committees that got half or more
+  of their money from Public First Action, and Public First Action's own TV buys (billed by invoice solid; ordered with
+  no invoice found, hatched); candidates who are not members have a block of their own, and ads against a candidate
+  stand apart. In `flow_all` the same money runs as gray ribbons: Anthropic's announced $40 million, Public First
+  Action, the seven committees it gave to, and their ads, into boxes headed "Advertising: no politician received it".
+- `SHA256SUMS_pictures.txt`: the sha256 of the 28 pictures.
+
+The cards are three series, each numbered within itself: the overview (`claims_1_count`, `claims_2_standing`), the
+sixteen main claims (`claims_main_01` to `_06`), and all 69 claims (`claims_all_01` to `_12`); `money_1_channels` and
+`money_2_members` are the two money cards.
 
 ## The count, and its rule
 
@@ -52,6 +63,52 @@ them saw none of this study's tables. Reader c, the independent desk's first che
 the study (its 27 rows), so the count is also given without it. The four readings (their answers in full; the passages they copied
 shortened to six words) and the two briefs the readers were given are in `tables/readings/`; each statement's four readings and votes are in `tables/claims_voice.tsv`; the count
 under each reader and other rules is in `tables/claims_count_sensitivity.tsv`.
+
+## Ads beside the gifts, and the rule (first version, Dec. 18, 2026)
+
+A gift to a politician's committee is on that committee's report. An ad is not: it is the spending of the group
+that bought it, and no politician received it. The figures `members_all` and `flow_all` set ads beside the gifts
+without adding the two into one number.
+
+The rule: a committee's independent expenditures (ads, mail, texts, canvassing; here "ads") are counted beside the
+gifts when half or more of its receipts come from one side's sources, and only from its first receipt from Public
+First Action on. Three kinds of source are kept apart and the share is given with and without the first: Public First
+Action; another committee of the same table (Public First); people who name the company as their employer.
+
+Public First Action is a nonprofit that names no donors and says it has raised over $80 million. Anthropic announced
+$40 million to it and says that money cannot be used to influence the election of any candidate. Its spokesperson
+told Mission Local (Oct. 14, 2026) that none of the $3.5 million it gave to the committee that supported Scott Wiener
+came from Anthropic. The filings do not show whose money a given payment of Public First Action was, and nothing here
+says that anyone at either company chose an ad, a candidate or a member.
+
+What the rule does (`tables/spending_committees.tsv`): of the seven committees Public First Action gave to, five get
+half or more of their receipts from it, from Public First and from people who name Anthropic, and four of those ran
+ads: $28,223,574 for candidates and $4,912,542 against, from each committee's first receipt from it on. Without Public
+First Action only Public First passes, and it ran none: every ad counted rests on Public First Action's money. Of 146
+committees read at their own FEC reports (`tables/committees_formal.tsv`), none gets half of its receipts from
+Nvidia's side.
+
+A third kind of spending is on no FEC report: TV time Public First Action bought itself under a member's name or
+district. For the three members the article quotes against Nvidia the study read the stations' political files at
+the FCC and Google's list of political ads (`tables/spending_issue_ads.tsv`, `tables/issue_ad_creatives.tsv`): Hawley
+$581,560 billed by invoice and $381,805 more ordered; Banks $9,450 and $242,035; Mast $4,575 and $1,850. Time ordered
+with no invoice in the files may not all have run. The stations' files give labels ("MO- Hawley", "IN-Banks",
+"FL-21"), not the ads' words; what the Indiana ad said is not known. Other members, other markets, cable, radio,
+streaming and Meta were not read.
+
+## Changes since the first publication
+
+- Dec. 18, 2026: the three figures with the advertising drawn in were added (`members_all`, `flow_all`,
+  `members_flow_all`). `flow_all` also states under each side's heading what the company paid for lobbying, and its
+  node of the lobbyists' own gifts reads "Gifts by the lobbyists on ... lobbying reports": a reader had taken those
+  gifts ($444,323 on Nvidia's side) for the lobbying bill.
+- Dec. 18, 2026: a correction. Two committees the count had classed as hybrid PACs were candidates' own committees
+  when the gifts were made (`tables/committee_kind_corrections.tsv`). `tables/flow_edges.tsv` and the figures with
+  the ads carry it: $14,125 (Anthropic's side) and $449 (Nvidia's) moved from "other super PACs" to "candidates not
+  in Congress"; no total of either side changes. The gifts-only flow chart (`flow.png`, and inside
+  `members_flow.png`) is as first published and still prints the four earlier figures: $769,457 and $2,566,259 to
+  candidates, $132,391 and $2,140,577 to other super PACs. The corrected ones are $769,906, $2,580,384, $131,942 and
+  $2,126,452. `scripts/as_run/build_figures.py` and `build_edges.py` are the corrected scripts.
 
 ## What "standing" means
 
@@ -75,7 +132,8 @@ A seventh class, "contradicted by the record", exists in the tables; no claim is
   article sources it, its own caveat, the reply in the article, what the record shows and where, the standing, and
   whether it is counted. `tables/claims_rulings.tsv`: every ruling that changed a row, and why.
 - `tables/card_key_claims.tsv`, `card_lead.tsv`, `card_texts.tsv`, `card_money_rows.tsv`: every word of the cards.
-  `tables/card_quotes.tsv`: the quotations on the cards from pages other than the article.
+  `tables/card_quotes.tsv`: the quotations on the cards from pages other than the article, and the station labels and
+  video words named in the section on ads, each with its source.
 - `tables/flow_edges.tsv`: every dollar flow drawn, with what it counts, its dates, the filing date it runs through,
   and its source. `tables/edges_extra.tsv`: the inaugural committee, the ballroom and Nvidia's PAC.
   `tables/edges_from_checks.tsv`: a double count found by a checker and taken out.
@@ -83,6 +141,17 @@ A seventh class, "contradicted by the record", exists in the tables; no claim is
 - `tables/sources_final.tsv`: the people and groups the article relies on, and what the record shows of their funders.
 - `tables/state_ca_search.tsv`: California's own search of state gifts.
 - `tables/gaps_state.tsv`: every finding of the checks and what was done with it.
+- `tables/spending_numbers.tsv`: every number of the ads-beside-gifts figures, one row a number, with what it counts
+  and where it comes from. `tables/spending_committees.tsv` (the seven committees: receipts by source, shares, ads),
+  `tables/spending_politicians.tsv` (52 politicians: gifts from each side; ads for, against, and against their
+  opponents, counted and not counted; Public First Action's TV buys), `tables/spending_issue_ads.tsv` and
+  `tables/issue_ad_creatives.tsv` (those TV buys and the two videos), `tables/spending_inputs.tsv` (the typed inputs),
+  `tables/flow_edges_spending.tsv` (the five flows of advertising the flow chart draws).
+- `tables/committees_formal.tsv`: 146 committees that file independent expenditures and received money from a
+  source of either side, each read at its own FEC reports: receipts, each source's share, whether it passes the rule.
+  `tables/committee_ads_by_candidate.tsv`: their independent expenditures by candidate.
+  `tables/politician_money_all.tsv`: gifts and ads for every politician those tables name.
+  `tables/committee_kind_corrections.tsv`: the two committees that were candidates' own when the gifts were made.
 - `quotations.tsv`: every quotation on the 22 cards, with whose words it is and where it stands.
 - `passages.tsv`: for each of the 69 claims, the article's quoted words and its caveat.
 - `numbers.json`: every number printed on the 22 cards and the table and row it comes from.
@@ -100,6 +169,10 @@ figures at their primary filings (all six equal). One more check was made by an 
 count rests on the four readings above. The scripts stop when a quotation is not found in its source or a number
 cannot be filled from a table. Each finding and what was done with it is a row of `tables/gaps_state.tsv`.
 
+The tables behind the ads were checked by a checker that did not build them, and equal to the cent a count of the
+seven committees that another desk made from the FEC's raw filings; the drawings with the ads were checked against
+the tables by another checker (every figure equal; bars and ribbons to scale).
+
 The money figures run through Federal Election Commission filings received to Dec. 9, 2026, and lobbyists' own
 contribution reports to June 30, 2026.
 
@@ -107,6 +180,9 @@ contribution reports to June 30, 2026.
 
 - Which member each lobbyist's gift belongs to, and whether the lobbyist was named for the company that quarter: the
   decisions of the replay of gifts to members that the study reads, not made again here.
+- What the Indiana ad labelled "IN-Banks" said; whether TV time ordered with no invoice in the files ran; the TV buys
+  for the other members Public First Action's July 2026 release names, which were not read
+  (`tables/gaps_state.tsv` G84 to G86).
 - Filings after Dec. 9, 2026; lobbyists' gifts for July to December 2026; Nvidia's PAC's year-end report
   (`tables/gaps_state.tsv` G35).
 - Rows of `tables/gaps_state.tsv` that are not closed: G30 (the Frontier Ledger does not hold Anthropic's $50,000 to
@@ -141,6 +217,10 @@ From this folder, with Python 3, and with playwright (Chromium) and Pillow for t
 
 `build_cards.py` stops when a card row names no claim, a number has no value, or a quotation on a card is not in
 `quotations.tsv`. The renderer also writes reduced views into `looks/cards_views/`.
+
+The figures (`flow`, `members` and their versions with the ads) are drawn by `scripts/as_run/build_figures.py` from
+`tables/flow_edges.tsv`, `tables/flow_edges_spending.tsv`, `tables/member_money_both_sides.tsv` and
+`tables/spending_*.tsv`.
 
 `scripts/as_run/` holds the study's other scripts as they were run, for reading. They read stores that are not in
 this folder (the article's saved text, saved pages, the frozen count, the replay, the Frontier Ledger tables), and

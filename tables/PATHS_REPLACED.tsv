@@ -2,7 +2,7 @@ replaced	by	address_found	in_files
 [home]	<home>	yes	scripts/as_run/build_claims.py
 [home]/.venvs/memes/bin/python	python3	yes	scripts/as_run/render_cards.py scripts/as_run/render_png.py
 [downloads]/nvidia-nytimes-figures	the folder of earlier figures	yes	tables/readings/brief_reader_d.md
-[this study]	<this study>	yes	scripts/as_run/build_claim_cards.py scripts/as_run/build_claims.py scripts/as_run/build_edges.py scripts/as_run/build_figures.py scripts/as_run/build_report.py scripts/as_run/build_state.py scripts/as_run/build_voice.py scripts/as_run/member_join.py scripts/as_run/pin_r329.py scripts/as_run/render_cards.py
+[this study]	<this study>	yes	scripts/as_run/build_claim_cards.py scripts/as_run/build_claims.py scripts/as_run/build_edges.py scripts/as_run/build_figures.py scripts/as_run/build_report.py scripts/as_run/build_spending.py scripts/as_run/build_state.py scripts/as_run/build_voice.py scripts/as_run/member_join.py scripts/as_run/pin_r329.py scripts/as_run/render_cards.py
 [this study]	this study’s working folder	yes	tables/readings/brief_reader_d.md tables/readings/brief_readers_a_b.md
 [this study]/helpers/h1_nvidia_money/pages/fec_api_C00960070_filings.json	https://api.open.fec.gov/v1/committee/C00960070/filings/?per_page=100&sort=-receipt_date	yes	tables/edges_extra.tsv tables/flow_edges.tsv
 [this study]/helpers/h2_lobbying/lobbying_by_year.tsv	checker H2	yes	tables/claims_final.tsv tables/claims_rulings.tsv tables/flow_edges.tsv
@@ -17,6 +17,7 @@ replaced	by	address_found	in_files
 [this study]/inputs/r329_freeze_1to7/out2/by_employer_category.tsv	the two-builder count R-329 of employees’ federal gifts, frozen 2026-12-18 (not public), table by_employer_category.tsv	yes	tables/flow_edges.tsv
 [this study]/inputs/r329_freeze_1to7/out2/lines.tsv	the two-builder count R-329 of employees’ federal gifts, frozen 2026-12-18 (not public), table lines.tsv	yes	tables/flow_edges.tsv
 [this study]/sources/nyt_20261217_nvidia_influence.txt	the article’s saved text (not in this folder)	yes	tables/readings/brief_readers_a_b.md
+[this study]/tables/issue_ad_creatives.tsv	tables/issue_ad_creatives.tsv	yes	tables/card_quotes.tsv
 [desk]	<desk>	yes	scripts/as_run/build_claim_cards.py scripts/as_run/member_join.py scripts/as_run/pin_r329.py
 [desk]	the desk’s files	yes	tables/readings/brief_readers_a_b.md
 [desk]/stories/r337_nyt_nvidia_claims_20261218/blind_2	your own folder	yes	tables/readings/brief_reader_d.md
@@ -63,8 +64,11 @@ replaced	by	address_found	in_files
 [nvidia project]/research/primary/tb-r4c-r6h17-56/text.txt	https://www.foxnews.com/politics/meet-ex-biden-appointee-who-could-be-major-force-against-trumps-ai-agenda-doomsayer.amp (saved page tb-r4c-r6h17-56)	yes	tables/claims_final.tsv
 [nvidia project]/research/primary/tb-r4c-r6h17b-38/text.txt	https://www.chinastrategy.org/2023/10/05/how-the-big-chip-makers-are-pushing-back-on-bidens-china-agenda/ (saved page tb-r4c-r6h17b-38)	yes	tables/card_quotes.tsv tables/claims_final.tsv
 [data]	<data>	yes	scripts/as_run/build_claims.py
-[congress project]	<congress project>	yes	scripts/as_run/build_claims.py scripts/as_run/build_edges.py scripts/as_run/build_report.py scripts/as_run/member_join.py
+[congress project]	<congress project>	yes	scripts/as_run/build_claims.py scripts/as_run/build_edges.py scripts/as_run/build_report.py scripts/as_run/build_spending.py scripts/as_run/member_join.py
 [congress project]/research/money-trace-20261126/fec-efile-bulk/20250807.zip!1910509.fec	FEC file 1910509	yes	tables/edges_extra.tsv tables/flow_edges.tsv
+[congress project]/research/money-trace-20261126/lanes/hawley-check/pages/fcc-doc-kmbc-tv-01-03.txt	the Congress study’s saved copy of a station’s political file, fcc-doc-kmbc-tv-01-03.txt (not public; its address at the FCC stands beside it)	yes	tables/card_quotes.tsv
+[congress project]/research/money-trace-20261126/lanes/sweep-issue-ads/pages/fcc/19ae8e08-8cc5-488e-bb11-1622bd2e3347.txt	https://files.fcc.gov/download/19ae8e08-8cc5-488e-bb11-1622bd2e3347.pdf (a station’s political file at the FCC)	yes	tables/card_quotes.tsv
+[congress project]/research/money-trace-20261126/lanes/sweep-issue-ads/pages/fcc/f5caebd0-5e84-4ccb-9757-0c474d0aa119.txt	https://files.fcc.gov/download/f5caebd0-5e84-4ccb-9757-0c474d0aa119.pdf (a station’s political file at the FCC)	yes	tables/card_quotes.tsv
 [congress project]/research/money-trace-20261126/special/house-china-huang-20261201/nvidia-side/lanes/hc-nv-all/tables/pac_other_frozen.tsv	the symmetric replay of gifts to the 533 sitting members (Dec. 4, 2026; not public), table pac_other_frozen.tsv	yes	tables/flow_edges.tsv
 [congress project]/research/money-trace-20261126/special/house-china-huang-20261201/nvidia-side/lanes/hc-nv-all/tables/windows_all.tsv	the symmetric replay of gifts to the 533 sitting members (Dec. 4, 2026; not public), table windows_all.tsv	yes	tables/flow_edges.tsv
 [congress project]/website/sources/edition-chips-20261217/pages/bis-pr-20250513.txt	https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens	yes	tables/claims_final.tsv
@@ -80,6 +84,10 @@ replaced	by	address_found	in_files
 [congress project]/website/sources/edition-chips-20261217/pages/truth-20251208.txt	https://truthsocial.com/api/v1/statuses/115686072737425841	yes	tables/claims_final.tsv tables/claims_rulings.tsv
 ; supervisor [message ids]	; two messages of the desk	yes	tables/gaps_state.tsv
 [owner], 2026-12-18 21:43Z	the owner, 2026-12-18 21:43Z	yes	tables/gaps_state.tsv
+[owner], 2026-12-18T23:39:12Z	the owner, 2026-12-18T23:39:12Z	yes	tables/gaps_state.tsv
+[owner], 2026-12-18T23:39:33Z	the owner, 2026-12-18T23:39:33Z	yes	tables/gaps_state.tsv
+[owner], 2026-12-18T23:41:08Z	the owner, 2026-12-18T23:41:08Z	yes	tables/gaps_state.tsv
+[owner], 2026-12-18T23:42:49Z	the owner, 2026-12-18T23:42:49Z	yes	tables/gaps_state.tsv
 [owner]’s	the owner’s	yes	tables/gaps_state.tsv
 OFFICIAL_RECORD.md	the nvidia project’s official-record notes (not public)	no	tables/claims_final.tsv
 OFFICIAL_RECORD.md:677	the nvidia project’s official-record notes (line 677) (not public)	no	tables/claims_final.tsv
@@ -99,7 +107,11 @@ helper H1	checker H1	yes	tables/claims_rulings.tsv
 helper H12	checker H12	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
 helper H15	checker H15	yes	tables/edges_from_checks.tsv tables/gaps_state.tsv
 helper H16	checker H16	yes	tables/gaps_state.tsv
+helper H18	checker H18	yes	tables/gaps_state.tsv
+helper H19	checker H19	yes	tables/gaps_state.tsv
 helper H2	checker H2	yes	tables/claims_rulings.tsv
+helper H20	checker H20	yes	tables/gaps_state.tsv
+helper H22	checker H22	yes	tables/gaps_state.tsv
 helper H3	checker H3	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
 helper H4	checker H4	yes	tables/sources_final.tsv
 helper H6	checker H6	yes	tables/gaps_state.tsv
@@ -125,13 +137,18 @@ helpers/h12_open	checker H12	yes	tables/gaps_state.tsv
 helpers/h12_open/result.md	checker H12	yes	tables/claims_rulings.tsv
 helpers/h13_content/result.md	checker H13	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
 helpers/h14_look/result.md	checker H14	yes	tables/gaps_state.tsv
+helpers/h15_filings	checker H15	yes	tables/spending_inputs.tsv
 helpers/h15_filings/result.md	checker H15	yes	tables/edges_from_checks.tsv tables/gaps_state.tsv
+helpers/h16_round6	checker H16	yes	tables/spending_inputs.tsv
 helpers/h16_round6/result.md	checker H16	yes	tables/claims_rulings.tsv tables/gaps_state.tsv
 helpers/h17_release/result.md	checker H17	yes	tables/gaps_state.tsv
 helpers/h17_release/tools/trim_article_text.py	checker H17	yes	tables/gaps_state.tsv
+helpers/h19_announced	checker H19	yes	tables/issue_ad_creatives.tsv tables/spending_inputs.tsv
+helpers/h19_announced/ran_ads_hawley_mast_banks.tsv	checker H19	yes	tables/spending_issue_ads.tsv
 helpers/h1_nvidia_money	checker H1	yes	tables/gaps_state.tsv
 helpers/h1_nvidia_money/huang_family_and_executives.tsv	checker H1	yes	tables/gaps_state.tsv
 helpers/h1_nvidia_money/pages/fec_api_C00960070_filings.json	checker H1	yes	tables/gaps_state.tsv
+helpers/h20_spending	checker H20	yes	tables/issue_ad_creatives.tsv tables/spending_inputs.tsv
 helpers/h3_claims/lda_chipbills.txt	checker H3	yes	tables/claims_final.tsv
 helpers/h5_audit/result.md	checker H5	yes	tables/gaps_state.tsv
 helpers/h6_advocates/result.md	checker H6	yes	tables/gaps_state.tsv
@@ -144,6 +161,7 @@ inputs/horizon_roster_banks.tsv	Horizon’s fellows pages https://horizonpublics
 inputs/ledger_tables/capitol-ledger-contributions.csv	Frontier Ledger release d00fd4739f08 (https://kevinnbass.github.io/frontier-ledger/), table capitol-ledger-contributions.csv	yes	tables/sources_final.tsv
 inputs/ledger_tables/capitol-ledger-policy-funding.csv	Frontier Ledger release d00fd4739f08 (https://kevinnbass.github.io/frontier-ledger/), table capitol-ledger-policy-funding.csv	yes	tables/gaps_state.tsv
 inputs/r329_freeze_1to7	the two-builder count R-329 of employees’ federal gifts, frozen 2026-12-18 (not public)	yes	tables/gaps_state.tsv
+inputs/r329_freeze_1to7/out2/lines.tsv	the two-builder count R-329 of employees’ federal gifts, frozen 2026-12-18 (not public), table lines.tsv	yes	tables/spending_inputs.tsv
 inputs/readings/reader_a	tables/readings/reader_a	yes	tables/gaps_state.tsv
 inputs/readings/reader_c.tsv	tables/readings/reader_c.tsv	yes	tables/gaps_state.tsv
 megaspeed_dossier/timeline.csv	the nvidia project’s Megaspeed timeline (not public)	no	tables/claims_final.tsv
@@ -170,6 +188,7 @@ saved page adj-origdocs-10	saved page adj-origdocs-10 (https://transcripts.un.or
 saved page adj-whynow-72	saved page adj-whynow-72 (https://www.cnbc.com/2025/07/15/howard-lutnick-says-china-is-only-getting-nvidias-4th-best-ai-chip.html)	yes	tables/claims_final.tsv
 saved page adj-whynowc-50	saved page adj-whynowc-50 (https://abc17news.com/politics/national-politics/cnn-us-politics/2026/11/15/lutnick-under-fire-how-trumps-commerce-secretary-cultivated-nvidias-ceo-while-chip-controls-slipped/)	yes	tables/claims_final.tsv
 saved page art-own-thezvi-1105-ai-193	saved page art-own-thezvi-1105-ai-193 (https://thezvi.substack.com/p/ai-193-progress-may-dramatically)	yes	tables/claims_final.tsv
+saved page art-pfa-conservative	saved page art-pfa-conservative (https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project)	yes	tables/spending_inputs.tsv tables/spending_numbers.tsv
 saved page cn-usdocs-wh-digest-2025	saved page cn-usdocs-wh-digest-2025 (https://www.govinfo.gov/content/pkg/DCPD-2025DIGEST/html/DCPD-2025DIGEST.htm)	yes	tables/claims_final.tsv
 saved page ea-ag-advocacy-15	saved page ea-ag-advocacy-15 (https://modelrepublic.substack.com/about)	yes	tables/sources_final.tsv
 saved page ea-ag-advocacy-41	saved page ea-ag-advocacy-41 (https://www.modelrepublic.org/articles/nvidia-koios-campaign-sockpuppet-accounts)	yes	tables/claims_final.tsv
