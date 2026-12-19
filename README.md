@@ -98,19 +98,19 @@ streaming and Meta were not read.
 
 ## Changes since the first publication
 
-- Dec. 18, 2026 (later): `tables/station_documents.tsv` added: each station's invoice or order behind Public First
-  Action's TV buys for the three members, with its address at the FCC. No figure changed.
 - Dec. 18, 2026: the three figures with the advertising drawn in were added (`members_all`, `flow_all`,
-  `members_flow_all`). `flow_all` also states under each side's heading what the company paid for lobbying, and its
-  node of the lobbyists' own gifts reads "Gifts by the lobbyists on ... lobbying reports": a reader had taken those
-  gifts ($444,323 on Nvidia's side) for the lobbying bill.
+  `members_flow_all`), and `tables/station_documents.tsv`: each station's invoice or order behind Public First
+  Action's TV buys for the three members, with its address at the FCC.
 - Dec. 18, 2026: a correction. Two committees the count had classed as hybrid PACs were candidates' own committees
-  when the gifts were made (`tables/committee_kind_corrections.tsv`). `tables/flow_edges.tsv` and the figures with
-  the ads carry it: $14,125 (Anthropic's side) and $449 (Nvidia's) moved from "other super PACs" to "candidates not
-  in Congress"; no total of either side changes. The gifts-only flow chart (`flow.png`, and inside
-  `members_flow.png`) is as first published and still prints the four earlier figures: $769,457 and $2,566,259 to
-  candidates, $132,391 and $2,140,577 to other super PACs. The corrected ones are $769,906, $2,580,384, $131,942 and
-  $2,126,452. `scripts/as_run/build_figures.py` and `build_edges.py` are the corrected scripts.
+  when the gifts were made (`tables/committee_kind_corrections.tsv`): $14,125 (Anthropic's side) and $449 (Nvidia's)
+  moved from "other super PACs" to "candidates not in Congress"; no total of either side changes. The flow chart
+  (`flow.png`, and inside `members_flow.png`) was redrawn with it: to candidates $769,906 and $2,580,384 (first
+  drawn as $769,457 and $2,566,259); to other super PACs $131,942 and $2,126,452 (first $132,391 and $2,140,577);
+  the box of super PACs on Anthropic's side $5,486,352 (first $5,500,477).
+- Dec. 18, 2026: the flow chart, in both versions, states under each side's heading what the company paid for
+  lobbying, and its node of the lobbyists' own gifts reads "Gifts by the lobbyists on ... lobbying reports". A
+  reader had taken those gifts ($444,323 on Nvidia's side) for the lobbying bill.
+- The first drawings are in the repository's history (commit e0cb778).
 
 ## What "standing" means
 

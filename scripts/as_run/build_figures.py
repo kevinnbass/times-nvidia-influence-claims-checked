@@ -54,7 +54,7 @@ def tip(i, extra=''):
 
 # ------------------------------------------------------------------ figure B: the flow chart
 PFA_GRAY = '#77736a'
-LOBBY_LINE_ON_GIFTS_ONLY_FLOW = False      # True: the gifts-only flow chart also states each company's lobbying bill and names the lobbyists' node "Gifts by the lobbyists" (waits for the owner's yes)
+LOBBY_LINE_ON_GIFTS_ONLY_FLOW = True       # the gifts-only flow chart also states each company's lobbying bill and names the lobbyists' node "Gifts by the lobbyists" (the owner's yes, 2026-12-19T01:54Z)
 
 
 def flow_svg(allv=False):
@@ -66,7 +66,7 @@ def flow_svg(allv=False):
     if allv:
         XRI, XRO = 1400, 1640
     LOB = allv or LOBBY_LINE_ON_GIFTS_ONLY_FLOW
-    TOP = 228 if LOB else 196
+    TOP = (228 if allv else 244) if LOB else 196      # the gifts-only flow's lobbyists' label has one line more
 
     def hh(v):
         v = D(v)
@@ -311,12 +311,12 @@ def flow_svg(allv=False):
     lob_n = E['NV-LOB-members']['counts'].split(' by ')[-1]
     lob_a = E['AN-LOB-members']['counts'].split(' by ')[-1]
     if LOB:
-        label('NV_LOB', 'L', ['Gifts by the lobbyists on', 'Nvidia’s lobbying reports'], [f'their own money; {lob_n},', 'nearly all at outside firms'])
+        label('NV_LOB', 'L', ['Gifts by the lobbyists on', 'Nvidia’s lobbying reports'], [f'their own money; {lob_n},', 'nearly all at outside firms'] + ([] if allv else ['with other clients']))
     else:
         label('NV_LOB', 'L', ['Lobbyists named on', 'Nvidia’s lobbying reports'], [f'{lob_n}, nearly all at outside', 'firms with other clients'])
     label('NV_EMP', 'L', ['People who name Nvidia', 'as their employer'], [f'{names_n:,} names; their own money', f'all federal giving {usd(en["usd"])}'])
     if LOB:
-        label('AN_LOB', 'R', ['Gifts by the lobbyists on', 'Anthropic’s lobbying reports'], [f'their own money; {lob_a},', 'nearly all at outside firms'])
+        label('AN_LOB', 'R', ['Gifts by the lobbyists on', 'Anthropic’s lobbying reports'], [f'their own money; {lob_a},', 'nearly all at outside firms'] + ([] if allv else ['with other clients']))
     else:
         label('AN_LOB', 'R', ['Lobbyists named on', 'Anthropic’s lobbying reports'], [f'{lob_a}, nearly all at outside', 'firms with other clients'])
     label('AN_EMP', 'R', ['People who name Anthropic', 'as their employer'], [f'{names_a:,} names; their own money', f'all federal giving {usd(ea["usd"])}'])
