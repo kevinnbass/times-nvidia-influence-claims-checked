@@ -237,6 +237,17 @@ def main():
         N(f'{key}_ads_against_opponents', byname[cand]['ads_against_opponents_counted_usd'], f'ads against other candidates of the same race by the committee that ran ads for {cand}', 'tables/spending_politicians.tsv, column ads_against_opponents_counted_usd')
     N('abundant_future_from_public_first_action', next(c['from_public_first_action_usd'] for c in com if c['committee_id'] == 'C00922229'), 'Public First Action to Abundant Future', 'tables/spending_committees.tsv')
     N('candidates_in_table', len(out), 'politicians in the table', 'tables/spending_politicians.tsv')
+    name_of = {r['candidate_as_filed']: r['name'] for r in out}
+    cname = {c['committee_id']: c['committee'] for c in com}
+    by_com = []
+    for r in csvr(LED / 'capitol-ledger-signals-races.csv'):
+        if r['committee_id'] not in passing:
+            continue
+        cnt, alld = D(r['on_or_after_first_gift_usd'] or 0), D(r['amount_usd'] or 0)
+        by_com.append(dict(committee_id=r['committee_id'], committee=cname[r['committee_id']], race=r['race'], race_label=re.sub(r'^H-', 'House ', re.sub(r'^S-', 'Senate ', r['race'])),
+                           candidate=name_of[r['candidate']], candidate_as_filed=r['candidate'], side=r['side'], counted_usd=f'{cnt:.2f}', before_first_receipt_usd=f'{alld - cnt:.2f}',
+                           first_date=r['first'], last_date=r['last']))
+    assert sum((D(x['counted_usd']) for x in by_com if x['side'] == 'for'), Z) == tot_for and sum((D(x['counted_usd']) for x in by_com if x['side'] == 'against'), Z) == tot_against, 'ads by committee do not add up to the totals'
     mem_for = sum((D(r['ads_for_counted_usd']) for r in out if r['member_key']), Z)
     n_mem = sum(1 for r in out if r['member_key'] and D(r['ads_for_counted_usd']) > 0)
     n_cand = sum(1 for r in out if not r['member_key'] and D(r['ads_for_counted_usd']) > 0)
@@ -276,7 +287,7 @@ def main():
     for r in out[:14]:
         print(f"  {r['name'][:24]:24s} {r['role'][:22]:22s} gifts A {D(r['gifts_anthropic_side_usd']):>10,.0f} N {D(r['gifts_nvidia_side_usd']):>8,.0f}  ads for {D(r['ads_for_counted_usd']):>12,.0f} against {D(r['ads_against_counted_usd']):>10,.0f} opp {D(r['ads_against_opponents_counted_usd']):>10,.0f} issue {D(r['issue_ad_station_invoices_usd']) + D(r['issue_ad_station_orders_without_invoice_usd']):>9,.0f}")
     if '--write' in sys.argv:
-        for name, rows in (('spending_committees', com), ('spending_politicians', out), ('spending_numbers', num), ('spending_issue_ads', issue_rows), ('issue_ad_creatives', creatives), ('flow_edges_spending', flow), ('station_documents', docs)):
+        for name, rows in (('spending_committees', com), ('spending_politicians', out), ('spending_numbers', num), ('spending_issue_ads', issue_rows), ('issue_ad_creatives', creatives), ('flow_edges_spending', flow), ('station_documents', docs), ('spending_ads_by_committee', by_com)):
             with open(P / f'tables/{name}.tsv', 'w', newline='', encoding='utf-8') as f:
                 w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), delimiter='\t', lineterminator='\n')
                 w.writeheader()

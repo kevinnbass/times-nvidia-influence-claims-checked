@@ -1,0 +1,365 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="members_ads" viewBox="0 0 3680 1490" width="3680" height="1490" font-family='Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' role="img" aria-label="Gifts to members of Congress from each side, beside who paid for which ad">
+<rect width="3680" height="1490" fill="#faf9f5"/>
+<text x="900.0" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#141413">THE GIFTS · longest bar $218,939</text>
+<text x="2780.0" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#141413">THE ADS · longest bar $15,034,048</text>
+<svg xmlns="http://www.w3.org/2000/svg" id="members" viewBox="0 0 1800 1436" x="0" y="54" width="1800" height="1436" font-family='Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' role="img" aria-label="Gifts to members of Congress from each side">
+<rect width="1800" height="1436" fill="#faf9f5"/>
+<text x="900" y="44" text-anchor="middle" font-size="36" font-family="Newsreader, Georgia, serif" font-weight="650" fill="#141413">Politician by politician: gifts to members’ own committees since Jan. 1, 2025</text>
+<text x="900" y="74" text-anchor="middle" font-size="17" fill="#4a4843">Both sides counted by the same rules. One scale in both directions. The figure at each bar’s end is that side’s total for the member.</text>
+<rect x="190" y="95" width="16" height="16" rx="3" fill="#3b4a5e"/><text x="213" y="108" font-size="15.5" fill="#141413">Nvidia: employees</text>
+<rect x="382.2" y="95" width="16" height="16" rx="3" fill="#93a0b3"/><text x="405.2" y="108" font-size="15.5" fill="#141413">Nvidia: lobbyists on its reports</text>
+<rect x="703.4" y="95" width="16" height="16" rx="3" fill="#c96442"/><text x="726.4" y="108" font-size="15.5" fill="#141413">Anthropic: employees</text>
+<rect x="921.4" y="95" width="16" height="16" rx="3" fill="#8a3518"/><text x="944.4" y="108" font-size="15.5" fill="#141413">Anthropic: its PAC</text>
+<rect x="1122.2" y="95" width="16" height="16" rx="3" fill="#e3ac96"/><text x="1145.2" y="108" font-size="15.5" fill="#141413">Anthropic: lobbyists on its reports</text>
+<text x="1469.2" y="108" font-size="15.5" fill="#4a4843">(Nvidia’s PAC has given $0)</text>
+<text x="750" y="146" text-anchor="end" font-size="17" font-weight="700" fill="#141413">← from Nvidia’s side</text>
+<text x="1050" y="146" font-size="17" font-weight="700" fill="#141413">from Anthropic’s side →</text>
+<text x="900" y="182" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">The three members the article quotes against Nvidia</text>
+<text x="900" y="220.0" text-anchor="middle" font-size="15.5" fill="#141413">Josh Hawley (R-MO)</text>
+<text x="744.0" y="220.0" text-anchor="end" font-size="15" fill="#141413">$0</text>
+<rect x="1050.0" y="206.0" width="20.5" height="18" rx="2" fill="#c96442" data-tip="Josh Hawley: $7,000.00 from Anthropic employees"><title>Josh Hawley: $7,000.00 from Anthropic employees</title></rect>
+<rect x="1072.5" y="206.0" width="2.9" height="18" rx="2" fill="#e3ac96" data-tip="Josh Hawley: $1,000.00 from Anthropic named lobbyists"><title>Josh Hawley: $1,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1083.4" y="220.0" font-size="15" fill="#141413">$8,000</text>
+<text x="900" y="250.0" text-anchor="middle" font-size="15.5" fill="#141413">Jim Banks (R-IN)</text>
+<rect x="745.6" y="236.0" width="4.4" height="18" rx="2" fill="#93a0b3" data-tip="Jim Banks: $1,500.00 from Nvidia named lobbyists"><title>Jim Banks: $1,500.00 from Nvidia named lobbyists</title></rect>
+<text x="737.6" y="250.0" text-anchor="end" font-size="15" fill="#141413">$1,500</text>
+<rect x="1050.0" y="236.0" width="30.7" height="18" rx="2" fill="#c96442" data-tip="Jim Banks: $10,500.00 from Anthropic employees"><title>Jim Banks: $10,500.00 from Anthropic employees</title></rect>
+<rect x="1082.7" y="236.0" width="7.3" height="18" rx="2" fill="#8a3518" data-tip="Jim Banks: $2,500.00 from Anthropic PAC"><title>Jim Banks: $2,500.00 from Anthropic PAC</title></rect>
+<rect x="1092.0" y="236.0" width="19.0" height="18" rx="2" fill="#e3ac96" data-tip="Jim Banks: $6,500.00 from Anthropic named lobbyists"><title>Jim Banks: $6,500.00 from Anthropic named lobbyists</title></rect>
+<text x="1119.0" y="250.0" font-size="15" fill="#141413">$19,500</text>
+<text x="900" y="280.0" text-anchor="middle" font-size="15.5" fill="#141413">Brian J. Mast (R-FL)</text>
+<rect x="745.6" y="266.0" width="4.4" height="18" rx="2" fill="#93a0b3" data-tip="Brian J. Mast: $1,500.00 from Nvidia named lobbyists"><title>Brian J. Mast: $1,500.00 from Nvidia named lobbyists</title></rect>
+<text x="737.6" y="280.0" text-anchor="end" font-size="15" fill="#141413">$1,500</text>
+<rect x="1050.0" y="266.0" width="166.6" height="18" rx="2" fill="#c96442" data-tip="Brian J. Mast: $57,000.00 from Anthropic employees"><title>Brian J. Mast: $57,000.00 from Anthropic employees</title></rect>
+<rect x="1218.6" y="266.0" width="7.3" height="18" rx="2" fill="#8a3518" data-tip="Brian J. Mast: $2,500.00 from Anthropic PAC"><title>Brian J. Mast: $2,500.00 from Anthropic PAC</title></rect>
+<text x="1233.9" y="280.0" font-size="15" fill="#141413">$59,500</text>
+<text x="900" y="324" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">The 20 members who received the most from Anthropic’s side</text>
+<text x="900" y="362.0" text-anchor="middle" font-size="15.5" fill="#141413">Jon Ossoff (D-GA)</text>
+<rect x="647.9" y="348.0" width="102.1" height="18" rx="2" fill="#3b4a5e" data-tip="Jon Ossoff: $34,937.90 from Nvidia employees"><title>Jon Ossoff: $34,937.90 from Nvidia employees</title></rect>
+<rect x="641.5" y="348.0" width="4.4" height="18" rx="2" fill="#93a0b3" data-tip="Jon Ossoff: $1,500.00 from Nvidia named lobbyists"><title>Jon Ossoff: $1,500.00 from Nvidia named lobbyists</title></rect>
+<text x="633.5" y="362.0" text-anchor="end" font-size="15" fill="#141413">$36,438</text>
+<rect x="1050.0" y="348.0" width="640.0" height="18" rx="2" fill="#c96442" data-tip="Jon Ossoff: $218,939.00 from Anthropic employees"><title>Jon Ossoff: $218,939.00 from Anthropic employees</title></rect>
+<text x="1698.0" y="362.0" font-size="15" fill="#141413">$218,939</text>
+<text x="900" y="392.0" text-anchor="middle" font-size="15.5" fill="#141413">Pete Ricketts (R-NE)</text>
+<rect x="744.2" y="378.0" width="5.8" height="18" rx="2" fill="#93a0b3" data-tip="Pete Ricketts: $2,000.00 from Nvidia named lobbyists"><title>Pete Ricketts: $2,000.00 from Nvidia named lobbyists</title></rect>
+<text x="736.2" y="392.0" text-anchor="end" font-size="15" fill="#141413">$2,000</text>
+<rect x="1050.0" y="378.0" width="586.1" height="18" rx="2" fill="#c96442" data-tip="Pete Ricketts: $200,500.00 from Anthropic employees"><title>Pete Ricketts: $200,500.00 from Anthropic employees</title></rect>
+<rect x="1638.1" y="378.0" width="5.8" height="18" rx="2" fill="#8a3518" data-tip="Pete Ricketts: $2,000.00 from Anthropic PAC"><title>Pete Ricketts: $2,000.00 from Anthropic PAC</title></rect>
+<rect x="1645.9" y="378.0" width="2.9" height="18" rx="2" fill="#e3ac96" data-tip="Pete Ricketts: $1,000.00 from Anthropic named lobbyists"><title>Pete Ricketts: $1,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1656.9" y="392.0" font-size="15" fill="#141413">$203,500</text>
+<text x="900" y="422.0" text-anchor="middle" font-size="15.5" fill="#141413">Brett Guthrie (R-KY)</text>
+<rect x="742.7" y="408.0" width="7.3" height="18" rx="2" fill="#93a0b3" data-tip="Brett Guthrie: $2,500.00 from Nvidia named lobbyists"><title>Brett Guthrie: $2,500.00 from Nvidia named lobbyists</title></rect>
+<text x="734.7" y="422.0" text-anchor="end" font-size="15" fill="#141413">$2,500</text>
+<rect x="1050.0" y="408.0" width="373.9" height="18" rx="2" fill="#c96442" data-tip="Brett Guthrie: $127,913.22 from Anthropic employees"><title>Brett Guthrie: $127,913.22 from Anthropic employees</title></rect>
+<rect x="1425.9" y="408.0" width="10.2" height="18" rx="2" fill="#8a3518" data-tip="Brett Guthrie: $3,500.00 from Anthropic PAC"><title>Brett Guthrie: $3,500.00 from Anthropic PAC</title></rect>
+<rect x="1438.1" y="408.0" width="23.4" height="18" rx="2" fill="#e3ac96" data-tip="Brett Guthrie: $8,000.00 from Anthropic named lobbyists"><title>Brett Guthrie: $8,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1469.5" y="422.0" font-size="15" fill="#141413">$139,413</text>
+<text x="900" y="452.0" text-anchor="middle" font-size="15.5" fill="#141413">Mark R. Warner (D-VA)</text>
+<rect x="737.5" y="438.0" width="12.5" height="18" rx="2" fill="#3b4a5e" data-tip="Mark R. Warner: $4,285.00 from Nvidia employees"><title>Mark R. Warner: $4,285.00 from Nvidia employees</title></rect>
+<rect x="720.3" y="438.0" width="15.2" height="18" rx="2" fill="#93a0b3" data-tip="Mark R. Warner: $5,199.00 from Nvidia named lobbyists"><title>Mark R. Warner: $5,199.00 from Nvidia named lobbyists</title></rect>
+<text x="712.3" y="452.0" text-anchor="end" font-size="15" fill="#141413">$9,484</text>
+<rect x="1050.0" y="438.0" width="389.1" height="18" rx="2" fill="#c96442" data-tip="Mark R. Warner: $133,100.00 from Anthropic employees"><title>Mark R. Warner: $133,100.00 from Anthropic employees</title></rect>
+<rect x="1441.1" y="438.0" width="7.3" height="18" rx="2" fill="#8a3518" data-tip="Mark R. Warner: $2,500.00 from Anthropic PAC"><title>Mark R. Warner: $2,500.00 from Anthropic PAC</title></rect>
+<rect x="1450.4" y="438.0" width="5.8" height="18" rx="2" fill="#e3ac96" data-tip="Mark R. Warner: $2,000.00 from Anthropic named lobbyists"><title>Mark R. Warner: $2,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1464.2" y="452.0" font-size="15" fill="#141413">$137,600</text>
+<text x="900" y="482.0" text-anchor="middle" font-size="15.5" fill="#141413">Tom Cotton (R-AR)</text>
+<rect x="748.5" y="468.0" width="1.5" height="18" rx="2" fill="#3b4a5e" data-tip="Tom Cotton: $38.00 from Nvidia employees"><title>Tom Cotton: $38.00 from Nvidia employees</title></rect>
+<rect x="704.1" y="468.0" width="42.4" height="18" rx="2" fill="#93a0b3" data-tip="Tom Cotton: $14,500.00 from Nvidia named lobbyists"><title>Tom Cotton: $14,500.00 from Nvidia named lobbyists</title></rect>
+<text x="696.1" y="482.0" text-anchor="end" font-size="15" fill="#141413">$14,538</text>
+<rect x="1050.0" y="468.0" width="309.9" height="18" rx="2" fill="#c96442" data-tip="Tom Cotton: $106,000.00 from Anthropic employees"><title>Tom Cotton: $106,000.00 from Anthropic employees</title></rect>
+<rect x="1361.9" y="468.0" width="7.3" height="18" rx="2" fill="#8a3518" data-tip="Tom Cotton: $2,500.00 from Anthropic PAC"><title>Tom Cotton: $2,500.00 from Anthropic PAC</title></rect>
+<rect x="1371.2" y="468.0" width="33.6" height="18" rx="2" fill="#e3ac96" data-tip="Tom Cotton: $11,500.00 from Anthropic named lobbyists"><title>Tom Cotton: $11,500.00 from Anthropic named lobbyists</title></rect>
+<text x="1412.8" y="482.0" font-size="15" fill="#141413">$120,000</text>
+<text x="900" y="512.0" text-anchor="middle" font-size="15.5" fill="#141413">Roger F. Wicker (R-MS)</text>
+<rect x="715.7" y="498.0" width="34.3" height="18" rx="2" fill="#93a0b3" data-tip="Roger F. Wicker: $11,750.00 from Nvidia named lobbyists"><title>Roger F. Wicker: $11,750.00 from Nvidia named lobbyists</title></rect>
+<text x="707.7" y="512.0" text-anchor="end" font-size="15" fill="#141413">$11,750</text>
+<rect x="1050.0" y="498.0" width="327.4" height="18" rx="2" fill="#c96442" data-tip="Roger F. Wicker: $112,000.00 from Anthropic employees"><title>Roger F. Wicker: $112,000.00 from Anthropic employees</title></rect>
+<rect x="1379.4" y="498.0" width="2.9" height="18" rx="2" fill="#e3ac96" data-tip="Roger F. Wicker: $1,000.00 from Anthropic named lobbyists"><title>Roger F. Wicker: $1,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1390.3" y="512.0" font-size="15" fill="#141413">$113,000</text>
+<text x="900" y="542.0" text-anchor="middle" font-size="15.5" fill="#141413">Jay Obernolte (R-CA)</text>
+<text x="744.0" y="542.0" text-anchor="end" font-size="15" fill="#141413">$0</text>
+<rect x="1050.0" y="528.0" width="311.0" height="18" rx="2" fill="#c96442" data-tip="Jay Obernolte: $106,400.74 from Anthropic employees"><title>Jay Obernolte: $106,400.74 from Anthropic employees</title></rect>
+<rect x="1363.0" y="528.0" width="10.2" height="18" rx="2" fill="#8a3518" data-tip="Jay Obernolte: $3,500.00 from Anthropic PAC"><title>Jay Obernolte: $3,500.00 from Anthropic PAC</title></rect>
+<rect x="1375.3" y="528.0" width="8.8" height="18" rx="2" fill="#e3ac96" data-tip="Jay Obernolte: $3,000.00 from Anthropic named lobbyists"><title>Jay Obernolte: $3,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1392.0" y="542.0" font-size="15" fill="#141413">$112,901</text>
+<text x="900" y="572.0" text-anchor="middle" font-size="15.5" fill="#141413">Shelley Moore Capito (R-WV)</text>
+<text x="744.0" y="572.0" text-anchor="end" font-size="15" fill="#141413">$0</text>
+<rect x="1050.0" y="558.0" width="304.0" height="18" rx="2" fill="#c96442" data-tip="Shelley Moore Capito: $104,000.00 from Anthropic employees"><title>Shelley Moore Capito: $104,000.00 from Anthropic employees</title></rect>
+<rect x="1356.0" y="558.0" width="10.2" height="18" rx="2" fill="#8a3518" data-tip="Shelley Moore Capito: $3,500.00 from Anthropic PAC"><title>Shelley Moore Capito: $3,500.00 from Anthropic PAC</title></rect>
+<rect x="1368.2" y="558.0" width="11.7" height="18" rx="2" fill="#e3ac96" data-tip="Shelley Moore Capito: $4,000.00 from Anthropic named lobbyists"><title>Shelley Moore Capito: $4,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1387.9" y="572.0" font-size="15" fill="#141413">$111,500</text>
+<text x="900" y="602.0" text-anchor="middle" font-size="15.5" fill="#141413">Richard Blumenthal (D-CT)</text>
+<text x="744.0" y="602.0" text-anchor="end" font-size="15" fill="#141413">$0</text>
+<rect x="1050.0" y="588.0" width="312.8" height="18" rx="2" fill="#c96442" data-tip="Richard Blumenthal: $107,000.00 from Anthropic employees"><title>Richard Blumenthal: $107,000.00 from Anthropic employees</title></rect>
+<rect x="1364.8" y="588.0" width="10.2" height="18" rx="2" fill="#8a3518" data-tip="Richard Blumenthal: $3,500.00 from Anthropic PAC"><title>Richard Blumenthal: $3,500.00 from Anthropic PAC</title></rect>
+<text x="1383.0" y="602.0" font-size="15" fill="#141413">$110,500</text>
+<text x="900" y="632.0" text-anchor="middle" font-size="15.5" fill="#141413">John Thune (R-SD)</text>
+<rect x="739.8" y="618.0" width="10.2" height="18" rx="2" fill="#93a0b3" data-tip="John Thune: $3,500.00 from Nvidia named lobbyists"><title>John Thune: $3,500.00 from Nvidia named lobbyists</title></rect>
+<text x="731.8" y="632.0" text-anchor="end" font-size="15" fill="#141413">$3,500</text>
+<rect x="1050.0" y="618.0" width="315.7" height="18" rx="2" fill="#c96442" data-tip="John Thune: $108,000.00 from Anthropic employees"><title>John Thune: $108,000.00 from Anthropic employees</title></rect>
+<rect x="1367.7" y="618.0" width="5.8" height="18" rx="2" fill="#e3ac96" data-tip="John Thune: $2,000.00 from Anthropic named lobbyists"><title>John Thune: $2,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1381.6" y="632.0" font-size="15" fill="#141413">$110,000</text>
+<text x="900" y="662.0" text-anchor="middle" font-size="15.5" fill="#141413">Mike Rounds (R-SD)</text>
+<rect x="729.5" y="648.0" width="20.5" height="18" rx="2" fill="#93a0b3" data-tip="Mike Rounds: $7,000.00 from Nvidia named lobbyists"><title>Mike Rounds: $7,000.00 from Nvidia named lobbyists</title></rect>
+<text x="721.5" y="662.0" text-anchor="end" font-size="15" fill="#141413">$7,000</text>
+<rect x="1050.0" y="648.0" width="301.4" height="18" rx="2" fill="#c96442" data-tip="Mike Rounds: $103,100.00 from Anthropic employees"><title>Mike Rounds: $103,100.00 from Anthropic employees</title></rect>
+<rect x="1353.4" y="648.0" width="4.4" height="18" rx="2" fill="#8a3518" data-tip="Mike Rounds: $1,500.00 from Anthropic PAC"><title>Mike Rounds: $1,500.00 from Anthropic PAC</title></rect>
+<rect x="1359.8" y="648.0" width="13.2" height="18" rx="2" fill="#e3ac96" data-tip="Mike Rounds: $4,500.00 from Anthropic named lobbyists"><title>Mike Rounds: $4,500.00 from Anthropic named lobbyists</title></rect>
+<text x="1380.9" y="662.0" font-size="15" fill="#141413">$109,100</text>
+<text x="900" y="692.0" text-anchor="middle" font-size="15.5" fill="#141413">Adam B. Schiff (D-CA)</text>
+<rect x="735.6" y="678.0" width="14.4" height="18" rx="2" fill="#3b4a5e" data-tip="Adam B. Schiff: $4,931.50 from Nvidia employees"><title>Adam B. Schiff: $4,931.50 from Nvidia employees</title></rect>
+<rect x="730.7" y="678.0" width="2.9" height="18" rx="2" fill="#93a0b3" data-tip="Adam B. Schiff: $1,000.00 from Nvidia named lobbyists"><title>Adam B. Schiff: $1,000.00 from Nvidia named lobbyists</title></rect>
+<text x="722.7" y="692.0" text-anchor="end" font-size="15" fill="#141413">$5,932</text>
+<rect x="1050.0" y="678.0" width="290.9" height="18" rx="2" fill="#c96442" data-tip="Adam B. Schiff: $99,500.00 from Anthropic employees"><title>Adam B. Schiff: $99,500.00 from Anthropic employees</title></rect>
+<rect x="1342.9" y="678.0" width="10.2" height="18" rx="2" fill="#8a3518" data-tip="Adam B. Schiff: $3,500.00 from Anthropic PAC"><title>Adam B. Schiff: $3,500.00 from Anthropic PAC</title></rect>
+<text x="1361.1" y="692.0" font-size="15" fill="#141413">$103,000</text>
+<text x="900" y="722.0" text-anchor="middle" font-size="15.5" fill="#141413">David McCormick (R-PA)</text>
+<text x="744.0" y="722.0" text-anchor="end" font-size="15" fill="#141413">$0</text>
+<rect x="1050.0" y="708.0" width="266.0" height="18" rx="2" fill="#c96442" data-tip="David McCormick: $91,000.00 from Anthropic employees"><title>David McCormick: $91,000.00 from Anthropic employees</title></rect>
+<rect x="1318.0" y="708.0" width="5.8" height="18" rx="2" fill="#8a3518" data-tip="David McCormick: $2,000.00 from Anthropic PAC"><title>David McCormick: $2,000.00 from Anthropic PAC</title></rect>
+<rect x="1325.9" y="708.0" width="14.6" height="18" rx="2" fill="#e3ac96" data-tip="David McCormick: $5,000.00 from Anthropic named lobbyists"><title>David McCormick: $5,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1348.5" y="722.0" font-size="15" fill="#141413">$98,000</text>
+<text x="900" y="752.0" text-anchor="middle" font-size="15.5" fill="#141413">John W. Hickenlooper (D-CO)</text>
+<rect x="735.0" y="738.0" width="15.0" height="18" rx="2" fill="#3b4a5e" data-tip="John W. Hickenlooper: $5,132.50 from Nvidia employees"><title>John W. Hickenlooper: $5,132.50 from Nvidia employees</title></rect>
+<rect x="725.7" y="738.0" width="7.3" height="18" rx="2" fill="#93a0b3" data-tip="John W. Hickenlooper: $2,500.00 from Nvidia named lobbyists"><title>John W. Hickenlooper: $2,500.00 from Nvidia named lobbyists</title></rect>
+<text x="717.7" y="752.0" text-anchor="end" font-size="15" fill="#141413">$7,632</text>
+<rect x="1050.0" y="738.0" width="266.0" height="18" rx="2" fill="#c96442" data-tip="John W. Hickenlooper: $91,000.00 from Anthropic employees"><title>John W. Hickenlooper: $91,000.00 from Anthropic employees</title></rect>
+<rect x="1318.0" y="738.0" width="2.9" height="18" rx="2" fill="#e3ac96" data-tip="John W. Hickenlooper: $1,000.00 from Anthropic named lobbyists"><title>John W. Hickenlooper: $1,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1328.9" y="752.0" font-size="15" fill="#141413">$92,000</text>
+<text x="900" y="782.0" text-anchor="middle" font-size="15.5" fill="#141413">Ben Ray Luján (D-NM)</text>
+<rect x="725.9" y="768.0" width="24.1" height="18" rx="2" fill="#93a0b3" data-tip="Ben Ray Luján: $8,250.00 from Nvidia named lobbyists"><title>Ben Ray Luján: $8,250.00 from Nvidia named lobbyists</title></rect>
+<text x="717.9" y="782.0" text-anchor="end" font-size="15" fill="#141413">$8,250</text>
+<rect x="1050.0" y="768.0" width="247.0" height="18" rx="2" fill="#c96442" data-tip="Ben Ray Luján: $84,500.00 from Anthropic employees"><title>Ben Ray Luján: $84,500.00 from Anthropic employees</title></rect>
+<rect x="1299.0" y="768.0" width="10.2" height="18" rx="2" fill="#8a3518" data-tip="Ben Ray Luján: $3,500.00 from Anthropic PAC"><title>Ben Ray Luján: $3,500.00 from Anthropic PAC</title></rect>
+<rect x="1311.2" y="768.0" width="10.2" height="18" rx="2" fill="#e3ac96" data-tip="Ben Ray Luján: $3,500.00 from Anthropic named lobbyists"><title>Ben Ray Luján: $3,500.00 from Anthropic named lobbyists</title></rect>
+<text x="1329.5" y="782.0" font-size="15" fill="#141413">$91,500</text>
+<text x="900" y="812.0" text-anchor="middle" font-size="15.5" fill="#141413">Ted Budd (R-NC)</text>
+<rect x="738.3" y="798.0" width="11.7" height="18" rx="2" fill="#93a0b3" data-tip="Ted Budd: $4,000.00 from Nvidia named lobbyists"><title>Ted Budd: $4,000.00 from Nvidia named lobbyists</title></rect>
+<text x="730.3" y="812.0" text-anchor="end" font-size="15" fill="#141413">$4,000</text>
+<rect x="1050.0" y="798.0" width="251.4" height="18" rx="2" fill="#c96442" data-tip="Ted Budd: $86,000.00 from Anthropic employees"><title>Ted Budd: $86,000.00 from Anthropic employees</title></rect>
+<rect x="1303.4" y="798.0" width="7.3" height="18" rx="2" fill="#8a3518" data-tip="Ted Budd: $2,500.00 from Anthropic PAC"><title>Ted Budd: $2,500.00 from Anthropic PAC</title></rect>
+<rect x="1312.7" y="798.0" width="1.5" height="18" rx="2" fill="#e3ac96" data-tip="Ted Budd: $500.00 from Anthropic named lobbyists"><title>Ted Budd: $500.00 from Anthropic named lobbyists</title></rect>
+<text x="1322.2" y="812.0" font-size="15" fill="#141413">$89,000</text>
+<text x="900" y="842.0" text-anchor="middle" font-size="15.5" fill="#141413">Ted Lieu (D-CA)</text>
+<text x="744.0" y="842.0" text-anchor="end" font-size="15" fill="#141413">$0</text>
+<rect x="1050.0" y="828.0" width="245.5" height="18" rx="2" fill="#c96442" data-tip="Ted Lieu: $84,000.00 from Anthropic employees"><title>Ted Lieu: $84,000.00 from Anthropic employees</title></rect>
+<rect x="1297.5" y="828.0" width="10.2" height="18" rx="2" fill="#8a3518" data-tip="Ted Lieu: $3,500.00 from Anthropic PAC"><title>Ted Lieu: $3,500.00 from Anthropic PAC</title></rect>
+<rect x="1309.8" y="828.0" width="4.4" height="18" rx="2" fill="#e3ac96" data-tip="Ted Lieu: $1,500.00 from Anthropic named lobbyists"><title>Ted Lieu: $1,500.00 from Anthropic named lobbyists</title></rect>
+<text x="1322.2" y="842.0" font-size="15" fill="#141413">$89,000</text>
+<text x="900" y="872.0" text-anchor="middle" font-size="15.5" fill="#141413">Frank Pallone, Jr. (D-NJ)</text>
+<rect x="744.9" y="858.0" width="5.1" height="18" rx="2" fill="#93a0b3" data-tip="Frank Pallone, Jr.: $1,750.00 from Nvidia named lobbyists"><title>Frank Pallone, Jr.: $1,750.00 from Nvidia named lobbyists</title></rect>
+<text x="736.9" y="872.0" text-anchor="end" font-size="15" fill="#141413">$1,750</text>
+<rect x="1050.0" y="858.0" width="199.7" height="18" rx="2" fill="#c96442" data-tip="Frank Pallone, Jr.: $68,300.00 from Anthropic employees"><title>Frank Pallone, Jr.: $68,300.00 from Anthropic employees</title></rect>
+<rect x="1251.7" y="858.0" width="7.3" height="18" rx="2" fill="#8a3518" data-tip="Frank Pallone, Jr.: $2,500.00 from Anthropic PAC"><title>Frank Pallone, Jr.: $2,500.00 from Anthropic PAC</title></rect>
+<rect x="1261.0" y="858.0" width="52.6" height="18" rx="2" fill="#e3ac96" data-tip="Frank Pallone, Jr.: $18,000.00 from Anthropic named lobbyists"><title>Frank Pallone, Jr.: $18,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1321.6" y="872.0" font-size="15" fill="#141413">$88,800</text>
+<text x="900" y="902.0" text-anchor="middle" font-size="15.5" fill="#141413">Chris Van Hollen (D-MD)</text>
+<rect x="748.5" y="888.0" width="1.5" height="18" rx="2" fill="#3b4a5e" data-tip="Chris Van Hollen: $232.69 from Nvidia employees"><title>Chris Van Hollen: $232.69 from Nvidia employees</title></rect>
+<text x="740.5" y="902.0" text-anchor="end" font-size="15" fill="#141413">$233</text>
+<rect x="1050.0" y="888.0" width="245.5" height="18" rx="2" fill="#c96442" data-tip="Chris Van Hollen: $84,000.00 from Anthropic employees"><title>Chris Van Hollen: $84,000.00 from Anthropic employees</title></rect>
+<text x="1303.5" y="902.0" font-size="15" fill="#141413">$84,000</text>
+<text x="900" y="932.0" text-anchor="middle" font-size="15.5" fill="#141413">Katie Boyd Britt (R-AL)</text>
+<rect x="744.2" y="918.0" width="5.8" height="18" rx="2" fill="#93a0b3" data-tip="Katie Boyd Britt: $2,000.00 from Nvidia named lobbyists"><title>Katie Boyd Britt: $2,000.00 from Nvidia named lobbyists</title></rect>
+<text x="736.2" y="932.0" text-anchor="end" font-size="15" fill="#141413">$2,000</text>
+<rect x="1050.0" y="918.0" width="210.5" height="18" rx="2" fill="#c96442" data-tip="Katie Boyd Britt: $72,000.00 from Anthropic employees"><title>Katie Boyd Britt: $72,000.00 from Anthropic employees</title></rect>
+<rect x="1262.5" y="918.0" width="10.2" height="18" rx="2" fill="#8a3518" data-tip="Katie Boyd Britt: $3,500.00 from Anthropic PAC"><title>Katie Boyd Britt: $3,500.00 from Anthropic PAC</title></rect>
+<rect x="1274.7" y="918.0" width="20.5" height="18" rx="2" fill="#e3ac96" data-tip="Katie Boyd Britt: $7,000.00 from Anthropic named lobbyists"><title>Katie Boyd Britt: $7,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1303.2" y="932.0" font-size="15" fill="#141413">$82,500</text>
+<text x="900" y="976" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">The 10 members who received the most from Nvidia’s side</text>
+<text x="900" y="1014.0" text-anchor="middle" font-size="15.5" fill="#141413">Jon Ossoff (D-GA)</text>
+<rect x="647.9" y="1000.0" width="102.1" height="18" rx="2" fill="#3b4a5e" data-tip="Jon Ossoff: $34,937.90 from Nvidia employees"><title>Jon Ossoff: $34,937.90 from Nvidia employees</title></rect>
+<rect x="641.5" y="1000.0" width="4.4" height="18" rx="2" fill="#93a0b3" data-tip="Jon Ossoff: $1,500.00 from Nvidia named lobbyists"><title>Jon Ossoff: $1,500.00 from Nvidia named lobbyists</title></rect>
+<text x="633.5" y="1014.0" text-anchor="end" font-size="15" fill="#141413">$36,438</text>
+<rect x="1050.0" y="1000.0" width="640.0" height="18" rx="2" fill="#c96442" data-tip="Jon Ossoff: $218,939.00 from Anthropic employees"><title>Jon Ossoff: $218,939.00 from Anthropic employees</title></rect>
+<text x="1698.0" y="1014.0" font-size="15" fill="#141413">$218,939</text>
+<text x="900" y="1044.0" text-anchor="middle" font-size="15.5" fill="#141413">Alexandria Ocasio-Cortez (D-NY)</text>
+<rect x="671.5" y="1030.0" width="78.5" height="18" rx="2" fill="#3b4a5e" data-tip="Alexandria Ocasio-Cortez: $26,869.00 from Nvidia employees"><title>Alexandria Ocasio-Cortez: $26,869.00 from Nvidia employees</title></rect>
+<text x="663.5" y="1044.0" text-anchor="end" font-size="15" fill="#141413">$26,869</text>
+<rect x="1050.0" y="1030.0" width="10.9" height="18" rx="2" fill="#c96442" data-tip="Alexandria Ocasio-Cortez: $3,737.00 from Anthropic employees"><title>Alexandria Ocasio-Cortez: $3,737.00 from Anthropic employees</title></rect>
+<text x="1068.9" y="1044.0" font-size="15" fill="#141413">$3,737</text>
+<text x="900" y="1074.0" text-anchor="middle" font-size="15.5" fill="#141413">Ro Khanna (D-CA)</text>
+<rect x="683.1" y="1060.0" width="66.9" height="18" rx="2" fill="#3b4a5e" data-tip="Ro Khanna: $22,901.00 from Nvidia employees"><title>Ro Khanna: $22,901.00 from Nvidia employees</title></rect>
+<text x="675.1" y="1074.0" text-anchor="end" font-size="15" fill="#141413">$22,901</text>
+<rect x="1050.0" y="1060.0" width="132.4" height="18" rx="2" fill="#c96442" data-tip="Ro Khanna: $45,300.00 from Anthropic employees"><title>Ro Khanna: $45,300.00 from Anthropic employees</title></rect>
+<text x="1190.4" y="1074.0" font-size="15" fill="#141413">$45,300</text>
+<text x="900" y="1104.0" text-anchor="middle" font-size="15.5" fill="#141413">Hakeem S. Jeffries (D-NY)</text>
+<rect x="747.8" y="1090.0" width="2.2" height="18" rx="2" fill="#3b4a5e" data-tip="Hakeem S. Jeffries: $763.00 from Nvidia employees"><title>Hakeem S. Jeffries: $763.00 from Nvidia employees</title></rect>
+<rect x="698.3" y="1090.0" width="47.5" height="18" rx="2" fill="#93a0b3" data-tip="Hakeem S. Jeffries: $16,250.00 from Nvidia named lobbyists"><title>Hakeem S. Jeffries: $16,250.00 from Nvidia named lobbyists</title></rect>
+<text x="690.3" y="1104.0" text-anchor="end" font-size="15" fill="#141413">$17,013</text>
+<rect x="1050.0" y="1090.0" width="10.2" height="18" rx="2" fill="#c96442" data-tip="Hakeem S. Jeffries: $3,500.00 from Anthropic employees"><title>Hakeem S. Jeffries: $3,500.00 from Anthropic employees</title></rect>
+<text x="1068.2" y="1104.0" font-size="15" fill="#141413">$3,500</text>
+<text x="900" y="1134.0" text-anchor="middle" font-size="15.5" fill="#141413">Ted Cruz (R-TX)</text>
+<rect x="748.5" y="1120.0" width="1.5" height="18" rx="2" fill="#3b4a5e" data-tip="Ted Cruz: $20.00 from Nvidia employees"><title>Ted Cruz: $20.00 from Nvidia employees</title></rect>
+<rect x="698.3" y="1120.0" width="48.2" height="18" rx="2" fill="#93a0b3" data-tip="Ted Cruz: $16,500.00 from Nvidia named lobbyists"><title>Ted Cruz: $16,500.00 from Nvidia named lobbyists</title></rect>
+<text x="690.3" y="1134.0" text-anchor="end" font-size="15" fill="#141413">$16,520</text>
+<rect x="1050.0" y="1120.0" width="35.1" height="18" rx="2" fill="#c96442" data-tip="Ted Cruz: $12,000.00 from Anthropic employees"><title>Ted Cruz: $12,000.00 from Anthropic employees</title></rect>
+<rect x="1087.1" y="1120.0" width="7.3" height="18" rx="2" fill="#e3ac96" data-tip="Ted Cruz: $2,500.00 from Anthropic named lobbyists"><title>Ted Cruz: $2,500.00 from Anthropic named lobbyists</title></rect>
+<text x="1102.4" y="1134.0" font-size="15" fill="#141413">$14,500</text>
+<text x="900" y="1164.0" text-anchor="middle" font-size="15.5" fill="#141413">Bernard Sanders (I-VT)</text>
+<rect x="703.5" y="1150.0" width="46.5" height="18" rx="2" fill="#3b4a5e" data-tip="Bernard Sanders: $15,892.00 from Nvidia employees"><title>Bernard Sanders: $15,892.00 from Nvidia employees</title></rect>
+<text x="695.5" y="1164.0" text-anchor="end" font-size="15" fill="#141413">$15,892</text>
+<rect x="1050.0" y="1150.0" width="1.5" height="18" rx="2" fill="#c96442" data-tip="Bernard Sanders: $10.00 from Anthropic employees"><title>Bernard Sanders: $10.00 from Anthropic employees</title></rect>
+<text x="1059.5" y="1164.0" font-size="15" fill="#141413">$10</text>
+<text x="900" y="1194.0" text-anchor="middle" font-size="15.5" fill="#141413">Tom Cotton (R-AR)</text>
+<rect x="748.5" y="1180.0" width="1.5" height="18" rx="2" fill="#3b4a5e" data-tip="Tom Cotton: $38.00 from Nvidia employees"><title>Tom Cotton: $38.00 from Nvidia employees</title></rect>
+<rect x="704.1" y="1180.0" width="42.4" height="18" rx="2" fill="#93a0b3" data-tip="Tom Cotton: $14,500.00 from Nvidia named lobbyists"><title>Tom Cotton: $14,500.00 from Nvidia named lobbyists</title></rect>
+<text x="696.1" y="1194.0" text-anchor="end" font-size="15" fill="#141413">$14,538</text>
+<rect x="1050.0" y="1180.0" width="309.9" height="18" rx="2" fill="#c96442" data-tip="Tom Cotton: $106,000.00 from Anthropic employees"><title>Tom Cotton: $106,000.00 from Anthropic employees</title></rect>
+<rect x="1361.9" y="1180.0" width="7.3" height="18" rx="2" fill="#8a3518" data-tip="Tom Cotton: $2,500.00 from Anthropic PAC"><title>Tom Cotton: $2,500.00 from Anthropic PAC</title></rect>
+<rect x="1371.2" y="1180.0" width="33.6" height="18" rx="2" fill="#e3ac96" data-tip="Tom Cotton: $11,500.00 from Anthropic named lobbyists"><title>Tom Cotton: $11,500.00 from Anthropic named lobbyists</title></rect>
+<text x="1412.8" y="1194.0" font-size="15" fill="#141413">$120,000</text>
+<text x="900" y="1224.0" text-anchor="middle" font-size="15.5" fill="#141413">Ilhan Omar (D-MN)</text>
+<rect x="715.2" y="1210.0" width="34.8" height="18" rx="2" fill="#3b4a5e" data-tip="Ilhan Omar: $11,894.70 from Nvidia employees"><title>Ilhan Omar: $11,894.70 from Nvidia employees</title></rect>
+<text x="707.2" y="1224.0" text-anchor="end" font-size="15" fill="#141413">$11,895</text>
+<rect x="1050.0" y="1210.0" width="10.5" height="18" rx="2" fill="#c96442" data-tip="Ilhan Omar: $3,575.00 from Anthropic employees"><title>Ilhan Omar: $3,575.00 from Anthropic employees</title></rect>
+<text x="1068.5" y="1224.0" font-size="15" fill="#141413">$3,575</text>
+<text x="900" y="1254.0" text-anchor="middle" font-size="15.5" fill="#141413">Roger F. Wicker (R-MS)</text>
+<rect x="715.7" y="1240.0" width="34.3" height="18" rx="2" fill="#93a0b3" data-tip="Roger F. Wicker: $11,750.00 from Nvidia named lobbyists"><title>Roger F. Wicker: $11,750.00 from Nvidia named lobbyists</title></rect>
+<text x="707.7" y="1254.0" text-anchor="end" font-size="15" fill="#141413">$11,750</text>
+<rect x="1050.0" y="1240.0" width="327.4" height="18" rx="2" fill="#c96442" data-tip="Roger F. Wicker: $112,000.00 from Anthropic employees"><title>Roger F. Wicker: $112,000.00 from Anthropic employees</title></rect>
+<rect x="1379.4" y="1240.0" width="2.9" height="18" rx="2" fill="#e3ac96" data-tip="Roger F. Wicker: $1,000.00 from Anthropic named lobbyists"><title>Roger F. Wicker: $1,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1390.3" y="1254.0" font-size="15" fill="#141413">$113,000</text>
+<text x="900" y="1284.0" text-anchor="middle" font-size="15.5" fill="#141413">Kevin Hern (R-OK)</text>
+<rect x="748.5" y="1270.0" width="1.5" height="18" rx="2" fill="#3b4a5e" data-tip="Kevin Hern: $1.99 from Nvidia employees"><title>Kevin Hern: $1.99 from Nvidia employees</title></rect>
+<rect x="713.6" y="1270.0" width="32.9" height="18" rx="2" fill="#93a0b3" data-tip="Kevin Hern: $11,250.00 from Nvidia named lobbyists"><title>Kevin Hern: $11,250.00 from Nvidia named lobbyists</title></rect>
+<text x="705.6" y="1284.0" text-anchor="end" font-size="15" fill="#141413">$11,252</text>
+<rect x="1050.0" y="1270.0" width="146.2" height="18" rx="2" fill="#c96442" data-tip="Kevin Hern: $50,000.00 from Anthropic employees"><title>Kevin Hern: $50,000.00 from Anthropic employees</title></rect>
+<rect x="1198.2" y="1270.0" width="2.9" height="18" rx="2" fill="#8a3518" data-tip="Kevin Hern: $1,000.00 from Anthropic PAC"><title>Kevin Hern: $1,000.00 from Anthropic PAC</title></rect>
+<rect x="1203.1" y="1270.0" width="11.7" height="18" rx="2" fill="#e3ac96" data-tip="Kevin Hern: $4,000.00 from Anthropic named lobbyists"><title>Kevin Hern: $4,000.00 from Anthropic named lobbyists</title></rect>
+<text x="1222.8" y="1284.0" font-size="15" fill="#141413">$55,000</text>
+<text x="900" y="1332" text-anchor="middle" font-size="17" font-weight="600" fill="#141413">All 533 members: $705,928 from Nvidia’s side, $7,836,826 from Anthropic’s side. 58 members received $50,000 or more from Anthropic’s side; none did from Nvidia’s (largest $36,438).</text>
+<text x="900" y="1354" text-anchor="middle" font-size="14.5" fill="#4a4843">Not in any member’s row: $18,685 (Nvidia) and $13,125 (Anthropic) that employees gave to joint committees shared by several members.</text>
+<text x="900" y="1380" text-anchor="middle" font-size="13.5" fill="#4a4843">Source: Federal Election Commission filings received to Dec. 9, 2026, and lobbyists’ contribution reports (LD-203) to June 30, 2026, counted by the same rules for both companies;</text>
+<text x="900" y="1398" text-anchor="middle" font-size="13.5" fill="#4a4843">roster of Nov. 26, 2026. Employees are people who name the company as employer on the filing line.</text>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" id="ads" viewBox="0 0 1800 1378" x="1880" y="54" width="1800" height="1378" font-family='Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' role="img" aria-label="Who paid for which ad for or against candidates for Congress">
+<rect width="1800" height="1378" fill="#faf9f5"/>
+<defs><pattern id="hatchX" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#faf9f5"/><rect width="2.8" height="7" fill="#4a4843" opacity="0.6"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a4843"/></marker></defs>
+<text x="900.0" y="44" text-anchor="middle" font-size="36" font-family="Newsreader, Georgia, serif" font-weight="650" fill="#141413">Who paid for which ad: candidates for Congress since Jan. 1, 2025</text>
+<text x="900.0" y="75" text-anchor="middle" font-size="18" font-weight="650" fill="#141413">Four committees that got most of their money from Public First Action: $28,223,574 of ads for candidates, $4,912,542 against. On Nvidia’s side: none found.</text>
+<rect x="60" y="102.0" width="250" height="76" rx="6" fill="#faf9f5" stroke="#c96442" stroke-width="2.5"/>
+<text x="185.0" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">Anthropic</text>
+<text x="185.0" y="152" text-anchor="middle" font-size="15" fill="#4a4843">the company</text>
+<rect x="640" y="102.0" width="380" height="76" rx="6" fill="#faf9f5" stroke="#77736a" stroke-width="2.5"/>
+<text x="830.0" y="123" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">Public First Action</text>
+<text x="830.0" y="143" text-anchor="middle" font-size="15" fill="#4a4843">names no donors;</text>
+<text x="830.0" y="161" text-anchor="middle" font-size="15" fill="#4a4843">says it raised over $80 million</text>
+<rect x="1330" y="102.0" width="410" height="76" rx="6" fill="#faf9f5" stroke="#4a4843" stroke-width="2.5"/>
+<text x="1535.0" y="123" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">Four committees</text>
+<text x="1535.0" y="143" text-anchor="middle" font-size="15" fill="#4a4843">each got half or more of its</text>
+<text x="1535.0" y="161" text-anchor="middle" font-size="15" fill="#4a4843">money from Public First Action</text>
+<line x1="316" y1="140" x2="634" y2="140" stroke="#c96442" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<text x="475" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#141413">$40,000,000 announced</text>
+<text x="475" y="162" text-anchor="middle" font-size="15" fill="#4a4843">Anthropic says it cannot be used to</text>
+<text x="475" y="181" text-anchor="middle" font-size="15" fill="#4a4843">influence the election of any candidate</text>
+<line x1="1026" y1="140" x2="1324" y2="140" stroke="#4a4843" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="1175" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#141413">$30,384,053 to seven committees</text>
+<text x="1175" y="162" text-anchor="middle" font-size="15" fill="#4a4843">$28,834,053 of it to these four</text>
+<rect x="378" y="219" width="16" height="16" rx="3" fill="#4a4843"/><text x="401" y="232" font-size="15.5" fill="#141413">ads for a candidate</text>
+<rect x="587" y="219" width="16" height="16" rx="3" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1.5"/><text x="610" y="232" font-size="15.5" fill="#141413">ads against a candidate</text>
+<rect x="831" y="219" width="16" height="16" rx="3" fill="#77736a"/><text x="854" y="232" font-size="15.5" fill="#141413">TV time billed by invoice</text>
+<rect x="1092" y="219" width="16" height="16" rx="3" fill="#faf9f5" stroke="#77736a" stroke-width="1.5"/><text x="1115" y="232" font-size="15.5" fill="#141413">TV time ordered, no invoice found</text>
+<text x="460" y="270" text-anchor="end" font-size="17" font-weight="700" fill="#141413">← ads against</text>
+<text x="560" y="270" text-anchor="middle" font-size="17" font-weight="700" fill="#141413">the race</text>
+<text x="660" y="270" font-size="17" font-weight="700" fill="#141413">ads for →</text>
+<line x1="60" y1="290" x2="1740" y2="290" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="316" font-size="19" font-weight="700" fill="#141413">Jobs and Democracy PAC</text>
+<text x="1740" y="316" text-anchor="end" font-size="15.5" fill="#4a4843">$15,398,985 from Public First Action, 73% of its money</text>
+<text x="560" y="350.0" text-anchor="middle" font-size="15.5" fill="#141413">House NY-12</text>
+<rect x="660.0" y="336.0" width="850.0" height="18" rx="2" fill="#4a4843"/>
+<text x="1518.0" y="350.0" font-size="15.5" fill="#141413">Alexander Bores <tspan font-weight="700">$15,034,048</tspan></text>
+<text x="560" y="380.0" text-anchor="middle" font-size="15.5" fill="#141413">House NC-4</text>
+<rect x="660.0" y="366.0" width="91.7" height="18" rx="2" fill="#4a4843"/>
+<text x="759.7" y="380.0" font-size="15.5" fill="#141413">Valerie P. Foushee (D-NC) <tspan font-weight="700">$1,621,658</tspan></text>
+<text x="560" y="410.0" text-anchor="middle" font-size="15.5" fill="#141413">House CO-8</text>
+<rect x="426.1" y="396.0" width="33.9" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="418.1" y="410.0" text-anchor="end" font-size="15.5" fill="#141413">Gabe Evans (R-CO) <tspan font-weight="700">$599,445</tspan></text>
+<text x="560" y="440.0" text-anchor="middle" font-size="15.5" fill="#141413">House OH-7</text>
+<rect x="660.0" y="426.0" width="32.2" height="18" rx="2" fill="#4a4843"/>
+<text x="700.2" y="440.0" font-size="15.5" fill="#141413">Brian Poindexter <tspan font-weight="700">$570,204</tspan></text>
+<text x="560" y="470.0" text-anchor="middle" font-size="15.5" fill="#141413">House TX-33</text>
+<rect x="660.0" y="456.0" width="22.6" height="18" rx="2" fill="#4a4843"/>
+<text x="690.6" y="470.0" font-size="15.5" fill="#141413">Colin Allred <tspan font-weight="700">$399,676</tspan></text>
+<text x="560" y="500.0" text-anchor="middle" font-size="15.5" fill="#141413">House PA-7</text>
+<rect x="660.0" y="486.0" width="14.1" height="18" rx="2" fill="#4a4843"/>
+<text x="682.1" y="500.0" font-size="15.5" fill="#141413">Bob Brooks <tspan font-weight="700">$249,750</tspan></text>
+<line x1="60" y1="528" x2="1740" y2="528" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="554" font-size="19" font-weight="700" fill="#141413">Defending Our Values PAC</text>
+<text x="1740" y="554" text-anchor="end" font-size="15.5" fill="#4a4843">$7,935,068 from Public First Action, 94% of its money</text>
+<text x="560" y="588.0" text-anchor="middle" font-size="15.5" fill="#141413">House FL-25</text>
+<rect x="660.0" y="574.0" width="48.5" height="18" rx="2" fill="#4a4843"/>
+<text x="716.5" y="588.0" font-size="15.5" fill="#141413">Scott M. Singer <tspan font-weight="700">$857,426</tspan></text>
+<rect x="418.1" y="574.0" width="41.9" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="410.1" y="588.0" text-anchor="end" font-size="15.5" fill="#141413">Daniel John Franzese <tspan font-weight="700">$740,265</tspan></text>
+<text x="560" y="618.0" text-anchor="middle" font-size="15.5" fill="#141413">House TX-35</text>
+<rect x="660.0" y="604.0" width="84.4" height="18" rx="2" fill="#4a4843"/>
+<text x="752.4" y="618.0" font-size="15.5" fill="#141413">Carlos De La Cruz Jr. <tspan font-weight="700">$1,492,321</tspan></text>
+<text x="560" y="648.0" text-anchor="middle" font-size="15.5" fill="#141413">House TX-9</text>
+<rect x="660.0" y="634.0" width="51.1" height="18" rx="2" fill="#4a4843"/>
+<text x="719.1" y="648.0" font-size="15.5" fill="#141413">Alexandra Mealer <tspan font-weight="700">$904,612</tspan></text>
+<rect x="454.5" y="634.0" width="5.5" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="446.5" y="648.0" text-anchor="end" font-size="15.5" fill="#141413">Briscoe Rowell Cain III <tspan font-weight="700">$98,042</tspan></text>
+<text x="560" y="678.0" text-anchor="middle" font-size="15.5" fill="#141413">House UT-3</text>
+<rect x="660.0" y="664.0" width="56.5" height="18" rx="2" fill="#4a4843"/>
+<text x="724.5" y="678.0" font-size="15.5" fill="#141413">Celeste Maloy (R-UT) <tspan font-weight="700">$998,739</tspan></text>
+<text x="560" y="708.0" text-anchor="middle" font-size="15.5" fill="#141413">House AL-2</text>
+<rect x="660.0" y="694.0" width="54.3" height="18" rx="2" fill="#4a4843"/>
+<text x="722.3" y="708.0" font-size="15.5" fill="#141413">Rhett Marques <tspan font-weight="700">$959,908</tspan></text>
+<text x="560" y="738.0" text-anchor="middle" font-size="15.5" fill="#141413">Senate OK</text>
+<rect x="660.0" y="724.0" width="45.7" height="18" rx="2" fill="#4a4843"/>
+<text x="713.7" y="738.0" font-size="15.5" fill="#141413">Kevin Hern (R-OK) <tspan font-weight="700">$808,341</tspan></text>
+<text x="560" y="768.0" text-anchor="middle" font-size="15.5" fill="#141413">House GA-11</text>
+<rect x="660.0" y="754.0" width="42.9" height="18" rx="2" fill="#4a4843"/>
+<text x="710.9" y="768.0" font-size="15.5" fill="#141413">John Cowan <tspan font-weight="700">$758,576</tspan></text>
+<text x="560" y="798.0" text-anchor="middle" font-size="15.5" fill="#141413">Senate NE</text>
+<rect x="660.0" y="784.0" width="14.8" height="18" rx="2" fill="#4a4843"/>
+<text x="682.8" y="798.0" font-size="15.5" fill="#141413">Pete Ricketts (R-NE) <tspan font-weight="700">$262,625</tspan></text>
+<line x1="60" y1="826" x2="1740" y2="826" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="852" font-size="19" font-weight="700" fill="#141413">Abundant Future</text>
+<text x="1740" y="852" text-anchor="end" font-size="15.5" fill="#4a4843">$3,500,000 from Public First Action, 68% of its money</text>
+<text x="560" y="886.0" text-anchor="middle" font-size="15.5" fill="#141413">House CA-11</text>
+<rect x="660.0" y="872.0" width="115.7" height="18" rx="2" fill="#4a4843"/>
+<text x="783.7" y="886.0" font-size="15.5" fill="#141413">Scott Wiener <tspan font-weight="700">$2,047,139</tspan></text>
+<rect x="358.9" y="872.0" width="101.1" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="350.9" y="886.0" text-anchor="end" font-size="15.5" fill="#141413">Connie Chan <tspan font-weight="700">$1,788,877</tspan></text>
+<rect x="421.4" y="902.0" width="38.6" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="413.4" y="916.0" text-anchor="end" font-size="15.5" fill="#141413">Saikat Chakrabarti <tspan font-weight="700">$681,962</tspan></text>
+<line x1="60" y1="944" x2="1740" y2="944" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="970" font-size="19" font-weight="700" fill="#141413">Latino Victory Fund</text>
+<text x="1740" y="970" text-anchor="end" font-size="15.5" fill="#4a4843">$2,000,000 from Public First Action, 55% of its money</text>
+<text x="560" y="1004.0" text-anchor="middle" font-size="15.5" fill="#141413">House CO-8</text>
+<rect x="660.0" y="990.0" width="56.5" height="18" rx="2" fill="#4a4843"/>
+<text x="724.5" y="1004.0" font-size="15.5" fill="#141413">Manny Rutinel <tspan font-weight="700">$1,000,000</tspan></text>
+<rect x="403.5" y="990.0" width="56.5" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="395.5" y="1004.0" text-anchor="end" font-size="15.5" fill="#141413">Shannon Bird <tspan font-weight="700">$1,000,000</tspan></text>
+<text x="560" y="1034.0" text-anchor="middle" font-size="15.5" fill="#141413">House NY-13</text>
+<rect x="660.0" y="1020.0" width="14.6" height="18" rx="2" fill="#4a4843"/>
+<text x="682.6" y="1034.0" font-size="15.5" fill="#141413">Adriano Espaillat (D-NY) <tspan font-weight="700">$258,550</tspan></text>
+<rect x="458.5" y="1020.0" width="1.5" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="450.5" y="1034.0" text-anchor="end" font-size="15.5" fill="#141413">Darializa Avila Chevalier <tspan font-weight="700">$3,950</tspan></text>
+<line x1="60" y1="1062" x2="1740" y2="1062" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="1088" font-size="19" font-weight="700" fill="#141413">Public First Action itself</text>
+<text x="1740" y="1088" text-anchor="end" font-size="15.5" fill="#4a4843">$595,585 billed, $625,690 ordered; on no election filing</text>
+<text x="560" y="1118" text-anchor="middle" font-size="17" font-weight="700" fill="#141413">the member</text>
+<text x="660" y="1118" font-size="17" font-weight="700" fill="#141413">TV time bought under the member’s name or district →</text>
+<text x="560" y="1152.0" text-anchor="middle" font-size="15.5" fill="#141413">Josh Hawley (R-MO)</text>
+<rect x="660.0" y="1138.0" width="32.9" height="18" rx="2" fill="#77736a"/>
+<rect x="694.9" y="1138.0" width="21.6" height="18" rx="2" fill="#faf9f5" stroke="#77736a" stroke-width="1"/>
+<text x="724.5" y="1152.0" font-size="15.5" fill="#141413"><tspan font-weight="700">$581,560</tspan> billed · <tspan font-weight="700">$381,805</tspan> ordered</text>
+<text x="560" y="1182.0" text-anchor="middle" font-size="15.5" fill="#141413">Jim Banks (R-IN)</text>
+<rect x="660.0" y="1168.0" width="1.5" height="18" rx="2" fill="#77736a"/>
+<rect x="663.5" y="1168.0" width="13.7" height="18" rx="2" fill="#faf9f5" stroke="#77736a" stroke-width="1"/>
+<text x="685.2" y="1182.0" font-size="15.5" fill="#141413"><tspan font-weight="700">$9,450</tspan> billed · <tspan font-weight="700">$242,035</tspan> ordered</text>
+<text x="560" y="1212.0" text-anchor="middle" font-size="15.5" fill="#141413">Brian J. Mast (R-FL)</text>
+<rect x="660.0" y="1198.0" width="1.5" height="18" rx="2" fill="#77736a"/>
+<rect x="663.5" y="1198.0" width="1.5" height="18" rx="2" fill="#faf9f5" stroke="#77736a" stroke-width="1"/>
+<text x="673.0" y="1212.0" font-size="15.5" fill="#141413"><tspan font-weight="700">$4,575</tspan> billed · <tspan font-weight="700">$1,850</tspan> ordered</text>
+<line x1="60" y1="1236" x2="1740" y2="1236" stroke="#e1dcd0" stroke-width="1"/>
+<text x="900.0" y="1264" text-anchor="middle" font-size="14.5" fill="#4a4843">Each block is one group that paid. One scale in both directions; the longest bar is $15.03 million. No politician received an ad. A name with a party and state is a sitting member.</text>
+<text x="900.0" y="1285" text-anchor="middle" font-size="14.5" fill="#4a4843">Ads: independent expenditures (ads, mail, texts, canvassing) on the committees’ own FEC reports, from each one’s first receipt from Public First Action on. The filings do not show whose money a given payment of Public First Action was.</text>
+<text x="900.0" y="1306" text-anchor="middle" font-size="14.5" fill="#4a4843">Of 146 committees read, none gets half its money from Nvidia’s side. TV time: gross amounts in stations’ files at the FCC, read for these three members only (the three the Times article quotes against Nvidia);</text>
+<text x="900.0" y="1327" text-anchor="middle" font-size="14.5" fill="#4a4843">the files give a label, not the ad’s words, so the picture does not say whether that time was for or against the member; time on order may not all have run.</text>
+<text x="900.0" y="1348" text-anchor="middle" font-size="14.5" fill="#4a4843">Sources: Federal Election Commission filings received to Dec. 9, 2026; stations’ political files at the FCC; Anthropic’s and Public First Action’s announcements.</text>
+</svg>
+<line x1="1840.0" y1="20" x2="1840.0" y2="1450" stroke="#e1dcd0" stroke-width="2"/>
+</svg>

@@ -33,13 +33,15 @@ the cards are cut from.
   and scripts still name it.
 - `members_flow.png` (and `.svg`): the same two drawings as one wide picture, `members` on the left and `flow` on the
   right.
-- `members_all.png`, `flow_all.png`, `members_flow_all.png` (and `.svg`): the same figures with the advertising drawn
-  in (added Dec. 18, 2026; see "Ads beside the gifts" below). In `members_all` each politician's bar carries, beside
-  the gifts and in their own tones, the ads for the candidate reported to the FEC by committees that got half or more
-  of their money from Public First Action, and Public First Action's own TV buys (billed by invoice solid; ordered with
-  no invoice found, hatched); candidates who are not members have a block of their own, and ads against a candidate
-  stand apart. In `flow_all` the same money runs as gray ribbons: Anthropic's announced $40 million, Public First
-  Action, the seven committees it gave to, and their ads, into boxes headed "Advertising: no politician received it".
+- `ads.png` (and `.svg`): who paid for which ad (added Dec. 18, 2026; see "Ads beside the gifts" below). One block
+  for each group that paid, named above its bars with what it got from Public First Action; one row a race; ads
+  against a candidate run left and ads for a candidate run right, on one scale; the chain from Anthropic's announced
+  $40 million to Public First Action to the committees is drawn once at the top; a last block shows Public First
+  Action's own TV time (billed by invoice; ordered with no invoice found).
+- `members_ads.png` (and `.svg`): two panels, `members` on the left and `ads` on the right, each at its own scale.
+- `flow_all.png` (and `.svg`): the flow chart with the same advertising as gray ribbons: Anthropic's announced
+  $40 million, Public First Action, the seven committees it gave to, and their ads, into boxes headed "Advertising:
+  no politician received it".
 - `SHA256SUMS_pictures.txt`: the sha256 of the 28 pictures.
 
 The cards are three series, each numbered within itself: the overview (`claims_1_count`, `claims_2_standing`), the
@@ -67,8 +69,8 @@ under each reader and other rules is in `tables/claims_count_sensitivity.tsv`.
 ## Ads beside the gifts, and the rule (first version, Dec. 18, 2026)
 
 A gift to a politician's committee is on that committee's report. An ad is not: it is the spending of the group
-that bought it, and no politician received it. The figures `members_all` and `flow_all` set ads beside the gifts
-without adding the two into one number.
+that bought it, and no politician received it. The figures `ads` and `flow_all` set ads beside the gifts without
+adding the two into one number.
 
 The rule: a committee's independent expenditures (ads, mail, texts, canvassing; here "ads") are counted beside the
 gifts when half or more of its receipts come from one side's sources, and only from its first receipt from Public
@@ -98,15 +100,19 @@ streaming and Meta were not read.
 
 ## Changes since the first publication
 
-- Dec. 18, 2026: the three figures with the advertising drawn in were added (`members_all`, `flow_all`,
-  `members_flow_all`), and `tables/station_documents.tsv`: each station's invoice or order behind Public First
+- Dec. 18, 2026: the figures of the advertising were added (`flow_all`, `ads`, `members_ads`). A first version that
+  drew the ads into the bars of the members figure (`members_all`, `members_flow_all`) was taken out the same
+  evening: gifts and ads on one scale hid both; it is in the repository's history (commit 1e7d6f0). Also added,
+  `tables/station_documents.tsv`: each station's invoice or order behind Public First
   Action's TV buys for the three members, with its address at the FCC.
-- Dec. 18, 2026: a correction. Two committees the count had classed as hybrid PACs were candidates' own committees
-  when the gifts were made (`tables/committee_kind_corrections.tsv`): $14,125 (Anthropic's side) and $449 (Nvidia's)
-  moved from "other super PACs" to "candidates not in Congress"; no total of either side changes. The flow chart
-  (`flow.png`, and inside `members_flow.png`) was redrawn with it: to candidates $769,906 and $2,580,384 (first
-  drawn as $769,457 and $2,566,259); to other super PACs $131,942 and $2,126,452 (first $132,391 and $2,140,577);
-  the box of super PACs on Anthropic's side $5,486,352 (first $5,500,477).
+- Dec. 18, 2026: a correction, in two steps the same evening. Seven committees the count had classed as super PACs or
+  hybrid PACs were candidates' own committees when the gifts were made (`tables/committee_kind_corrections.tsv`):
+  $14,125.00 (Anthropic's side) and $9,807.50 (Nvidia's) moved from "other super PACs" to "candidates not in
+  Congress"; no total of either side changes. The flow charts (`flow.png`, `flow_all.png`, and the flow inside
+  `members_flow.png`) carry it: to candidates $779,264 and $2,580,384 (first drawn as $769,457 and $2,566,259); to
+  other super PACs $122,584 and $2,126,452 (first $132,391 and $2,140,577); the box of super PACs on Anthropic's side
+  $5,486,352 (first $5,500,477). For a few hours the pictures carried only two of the seven committees, and so
+  printed $769,906 and $131,942 on Nvidia's side (commits 4089d1b to 1e7d6f0).
 - Dec. 18, 2026: the flow chart, in both versions, states under each side's heading what the company paid for
   lobbying, and its node of the lobbyists' own gifts reads "Gifts by the lobbyists on ... lobbying reports". A
   reader had taken those gifts ($444,323 on Nvidia's side) for the lobbying bill.
@@ -150,7 +156,9 @@ A seventh class, "contradicted by the record", exists in the tables; no claim is
   `tables/issue_ad_creatives.tsv` (those TV buys and the two videos), `tables/station_documents.tsv` (one row for
   every station invoice, order and Google entry behind them, 67 rows: the station, the label as filed, the amount,
   whether it is counted and why, and the document's address at the FCC), `tables/spending_inputs.tsv` (the typed inputs),
-  `tables/flow_edges_spending.tsv` (the five flows of advertising the flow chart draws).
+  `tables/flow_edges_spending.tsv` (the five flows of advertising the flow chart draws),
+  `tables/spending_ads_by_committee.tsv` (the counted ads, one row a committee, race, candidate and direction: the
+  rows of `ads.png`).
 - `tables/committees_formal.tsv`: 146 committees that file independent expenditures and received money from a
   source of either side, each read at its own FEC reports: receipts, each source's share, whether it passes the rule.
   `tables/committee_ads_by_candidate.tsv`: their independent expenditures by candidate.
@@ -222,7 +230,7 @@ From this folder, with Python 3, and with playwright (Chromium) and Pillow for t
 `build_cards.py` stops when a card row names no claim, a number has no value, or a quotation on a card is not in
 `quotations.tsv`. The renderer also writes reduced views into `looks/cards_views/`.
 
-The figures (`flow`, `members` and their versions with the ads) are drawn by `scripts/as_run/build_figures.py` from
+The figures (`flow`, `members`, `ads` and the others) are drawn by `scripts/as_run/build_figures.py` from
 `tables/flow_edges.tsv`, `tables/flow_edges_spending.tsv`, `tables/member_money_both_sides.tsv` and
 `tables/spending_*.tsv`.
 

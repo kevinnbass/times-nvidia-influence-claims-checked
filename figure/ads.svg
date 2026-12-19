@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="ads" viewBox="0 0 1800 1378" width="1800" height="1378" font-family='Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' role="img" aria-label="Who paid for which ad for or against candidates for Congress">
+<rect width="1800" height="1378" fill="#faf9f5"/>
+<defs><pattern id="hatchX" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#faf9f5"/><rect width="2.8" height="7" fill="#4a4843" opacity="0.6"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a4843"/></marker></defs>
+<text x="900.0" y="44" text-anchor="middle" font-size="36" font-family="Newsreader, Georgia, serif" font-weight="650" fill="#141413">Who paid for which ad: candidates for Congress since Jan. 1, 2025</text>
+<text x="900.0" y="75" text-anchor="middle" font-size="18" font-weight="650" fill="#141413">Four committees that got most of their money from Public First Action: $28,223,574 of ads for candidates, $4,912,542 against. On Nvidia’s side: none found.</text>
+<rect x="60" y="102.0" width="250" height="76" rx="6" fill="#faf9f5" stroke="#c96442" stroke-width="2.5"/>
+<text x="185.0" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">Anthropic</text>
+<text x="185.0" y="152" text-anchor="middle" font-size="15" fill="#4a4843">the company</text>
+<rect x="640" y="102.0" width="380" height="76" rx="6" fill="#faf9f5" stroke="#77736a" stroke-width="2.5"/>
+<text x="830.0" y="123" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">Public First Action</text>
+<text x="830.0" y="143" text-anchor="middle" font-size="15" fill="#4a4843">names no donors;</text>
+<text x="830.0" y="161" text-anchor="middle" font-size="15" fill="#4a4843">says it raised over $80 million</text>
+<rect x="1330" y="102.0" width="410" height="76" rx="6" fill="#faf9f5" stroke="#4a4843" stroke-width="2.5"/>
+<text x="1535.0" y="123" text-anchor="middle" font-size="18" font-weight="700" fill="#141413">Four committees</text>
+<text x="1535.0" y="143" text-anchor="middle" font-size="15" fill="#4a4843">each got half or more of its</text>
+<text x="1535.0" y="161" text-anchor="middle" font-size="15" fill="#4a4843">money from Public First Action</text>
+<line x1="316" y1="140" x2="634" y2="140" stroke="#c96442" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<text x="475" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#141413">$40,000,000 announced</text>
+<text x="475" y="162" text-anchor="middle" font-size="15" fill="#4a4843">Anthropic says it cannot be used to</text>
+<text x="475" y="181" text-anchor="middle" font-size="15" fill="#4a4843">influence the election of any candidate</text>
+<line x1="1026" y1="140" x2="1324" y2="140" stroke="#4a4843" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="1175" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#141413">$30,384,053 to seven committees</text>
+<text x="1175" y="162" text-anchor="middle" font-size="15" fill="#4a4843">$28,834,053 of it to these four</text>
+<rect x="378" y="219" width="16" height="16" rx="3" fill="#4a4843"/><text x="401" y="232" font-size="15.5" fill="#141413">ads for a candidate</text>
+<rect x="587" y="219" width="16" height="16" rx="3" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1.5"/><text x="610" y="232" font-size="15.5" fill="#141413">ads against a candidate</text>
+<rect x="831" y="219" width="16" height="16" rx="3" fill="#77736a"/><text x="854" y="232" font-size="15.5" fill="#141413">TV time billed by invoice</text>
+<rect x="1092" y="219" width="16" height="16" rx="3" fill="#faf9f5" stroke="#77736a" stroke-width="1.5"/><text x="1115" y="232" font-size="15.5" fill="#141413">TV time ordered, no invoice found</text>
+<text x="460" y="270" text-anchor="end" font-size="17" font-weight="700" fill="#141413">← ads against</text>
+<text x="560" y="270" text-anchor="middle" font-size="17" font-weight="700" fill="#141413">the race</text>
+<text x="660" y="270" font-size="17" font-weight="700" fill="#141413">ads for →</text>
+<line x1="60" y1="290" x2="1740" y2="290" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="316" font-size="19" font-weight="700" fill="#141413">Jobs and Democracy PAC</text>
+<text x="1740" y="316" text-anchor="end" font-size="15.5" fill="#4a4843">$15,398,985 from Public First Action, 73% of its money</text>
+<text x="560" y="350.0" text-anchor="middle" font-size="15.5" fill="#141413">House NY-12</text>
+<rect x="660.0" y="336.0" width="850.0" height="18" rx="2" fill="#4a4843"/>
+<text x="1518.0" y="350.0" font-size="15.5" fill="#141413">Alexander Bores <tspan font-weight="700">$15,034,048</tspan></text>
+<text x="560" y="380.0" text-anchor="middle" font-size="15.5" fill="#141413">House NC-4</text>
+<rect x="660.0" y="366.0" width="91.7" height="18" rx="2" fill="#4a4843"/>
+<text x="759.7" y="380.0" font-size="15.5" fill="#141413">Valerie P. Foushee (D-NC) <tspan font-weight="700">$1,621,658</tspan></text>
+<text x="560" y="410.0" text-anchor="middle" font-size="15.5" fill="#141413">House CO-8</text>
+<rect x="426.1" y="396.0" width="33.9" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="418.1" y="410.0" text-anchor="end" font-size="15.5" fill="#141413">Gabe Evans (R-CO) <tspan font-weight="700">$599,445</tspan></text>
+<text x="560" y="440.0" text-anchor="middle" font-size="15.5" fill="#141413">House OH-7</text>
+<rect x="660.0" y="426.0" width="32.2" height="18" rx="2" fill="#4a4843"/>
+<text x="700.2" y="440.0" font-size="15.5" fill="#141413">Brian Poindexter <tspan font-weight="700">$570,204</tspan></text>
+<text x="560" y="470.0" text-anchor="middle" font-size="15.5" fill="#141413">House TX-33</text>
+<rect x="660.0" y="456.0" width="22.6" height="18" rx="2" fill="#4a4843"/>
+<text x="690.6" y="470.0" font-size="15.5" fill="#141413">Colin Allred <tspan font-weight="700">$399,676</tspan></text>
+<text x="560" y="500.0" text-anchor="middle" font-size="15.5" fill="#141413">House PA-7</text>
+<rect x="660.0" y="486.0" width="14.1" height="18" rx="2" fill="#4a4843"/>
+<text x="682.1" y="500.0" font-size="15.5" fill="#141413">Bob Brooks <tspan font-weight="700">$249,750</tspan></text>
+<line x1="60" y1="528" x2="1740" y2="528" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="554" font-size="19" font-weight="700" fill="#141413">Defending Our Values PAC</text>
+<text x="1740" y="554" text-anchor="end" font-size="15.5" fill="#4a4843">$7,935,068 from Public First Action, 94% of its money</text>
+<text x="560" y="588.0" text-anchor="middle" font-size="15.5" fill="#141413">House FL-25</text>
+<rect x="660.0" y="574.0" width="48.5" height="18" rx="2" fill="#4a4843"/>
+<text x="716.5" y="588.0" font-size="15.5" fill="#141413">Scott M. Singer <tspan font-weight="700">$857,426</tspan></text>
+<rect x="418.1" y="574.0" width="41.9" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="410.1" y="588.0" text-anchor="end" font-size="15.5" fill="#141413">Daniel John Franzese <tspan font-weight="700">$740,265</tspan></text>
+<text x="560" y="618.0" text-anchor="middle" font-size="15.5" fill="#141413">House TX-35</text>
+<rect x="660.0" y="604.0" width="84.4" height="18" rx="2" fill="#4a4843"/>
+<text x="752.4" y="618.0" font-size="15.5" fill="#141413">Carlos De La Cruz Jr. <tspan font-weight="700">$1,492,321</tspan></text>
+<text x="560" y="648.0" text-anchor="middle" font-size="15.5" fill="#141413">House TX-9</text>
+<rect x="660.0" y="634.0" width="51.1" height="18" rx="2" fill="#4a4843"/>
+<text x="719.1" y="648.0" font-size="15.5" fill="#141413">Alexandra Mealer <tspan font-weight="700">$904,612</tspan></text>
+<rect x="454.5" y="634.0" width="5.5" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="446.5" y="648.0" text-anchor="end" font-size="15.5" fill="#141413">Briscoe Rowell Cain III <tspan font-weight="700">$98,042</tspan></text>
+<text x="560" y="678.0" text-anchor="middle" font-size="15.5" fill="#141413">House UT-3</text>
+<rect x="660.0" y="664.0" width="56.5" height="18" rx="2" fill="#4a4843"/>
+<text x="724.5" y="678.0" font-size="15.5" fill="#141413">Celeste Maloy (R-UT) <tspan font-weight="700">$998,739</tspan></text>
+<text x="560" y="708.0" text-anchor="middle" font-size="15.5" fill="#141413">House AL-2</text>
+<rect x="660.0" y="694.0" width="54.3" height="18" rx="2" fill="#4a4843"/>
+<text x="722.3" y="708.0" font-size="15.5" fill="#141413">Rhett Marques <tspan font-weight="700">$959,908</tspan></text>
+<text x="560" y="738.0" text-anchor="middle" font-size="15.5" fill="#141413">Senate OK</text>
+<rect x="660.0" y="724.0" width="45.7" height="18" rx="2" fill="#4a4843"/>
+<text x="713.7" y="738.0" font-size="15.5" fill="#141413">Kevin Hern (R-OK) <tspan font-weight="700">$808,341</tspan></text>
+<text x="560" y="768.0" text-anchor="middle" font-size="15.5" fill="#141413">House GA-11</text>
+<rect x="660.0" y="754.0" width="42.9" height="18" rx="2" fill="#4a4843"/>
+<text x="710.9" y="768.0" font-size="15.5" fill="#141413">John Cowan <tspan font-weight="700">$758,576</tspan></text>
+<text x="560" y="798.0" text-anchor="middle" font-size="15.5" fill="#141413">Senate NE</text>
+<rect x="660.0" y="784.0" width="14.8" height="18" rx="2" fill="#4a4843"/>
+<text x="682.8" y="798.0" font-size="15.5" fill="#141413">Pete Ricketts (R-NE) <tspan font-weight="700">$262,625</tspan></text>
+<line x1="60" y1="826" x2="1740" y2="826" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="852" font-size="19" font-weight="700" fill="#141413">Abundant Future</text>
+<text x="1740" y="852" text-anchor="end" font-size="15.5" fill="#4a4843">$3,500,000 from Public First Action, 68% of its money</text>
+<text x="560" y="886.0" text-anchor="middle" font-size="15.5" fill="#141413">House CA-11</text>
+<rect x="660.0" y="872.0" width="115.7" height="18" rx="2" fill="#4a4843"/>
+<text x="783.7" y="886.0" font-size="15.5" fill="#141413">Scott Wiener <tspan font-weight="700">$2,047,139</tspan></text>
+<rect x="358.9" y="872.0" width="101.1" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="350.9" y="886.0" text-anchor="end" font-size="15.5" fill="#141413">Connie Chan <tspan font-weight="700">$1,788,877</tspan></text>
+<rect x="421.4" y="902.0" width="38.6" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="413.4" y="916.0" text-anchor="end" font-size="15.5" fill="#141413">Saikat Chakrabarti <tspan font-weight="700">$681,962</tspan></text>
+<line x1="60" y1="944" x2="1740" y2="944" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="970" font-size="19" font-weight="700" fill="#141413">Latino Victory Fund</text>
+<text x="1740" y="970" text-anchor="end" font-size="15.5" fill="#4a4843">$2,000,000 from Public First Action, 55% of its money</text>
+<text x="560" y="1004.0" text-anchor="middle" font-size="15.5" fill="#141413">House CO-8</text>
+<rect x="660.0" y="990.0" width="56.5" height="18" rx="2" fill="#4a4843"/>
+<text x="724.5" y="1004.0" font-size="15.5" fill="#141413">Manny Rutinel <tspan font-weight="700">$1,000,000</tspan></text>
+<rect x="403.5" y="990.0" width="56.5" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="395.5" y="1004.0" text-anchor="end" font-size="15.5" fill="#141413">Shannon Bird <tspan font-weight="700">$1,000,000</tspan></text>
+<text x="560" y="1034.0" text-anchor="middle" font-size="15.5" fill="#141413">House NY-13</text>
+<rect x="660.0" y="1020.0" width="14.6" height="18" rx="2" fill="#4a4843"/>
+<text x="682.6" y="1034.0" font-size="15.5" fill="#141413">Adriano Espaillat (D-NY) <tspan font-weight="700">$258,550</tspan></text>
+<rect x="458.5" y="1020.0" width="1.5" height="18" rx="2" fill="url(#hatchX)" stroke="#4a4843" stroke-width="1"/>
+<text x="450.5" y="1034.0" text-anchor="end" font-size="15.5" fill="#141413">Darializa Avila Chevalier <tspan font-weight="700">$3,950</tspan></text>
+<line x1="60" y1="1062" x2="1740" y2="1062" stroke="#e1dcd0" stroke-width="1"/>
+<text x="60" y="1088" font-size="19" font-weight="700" fill="#141413">Public First Action itself</text>
+<text x="1740" y="1088" text-anchor="end" font-size="15.5" fill="#4a4843">$595,585 billed, $625,690 ordered; on no election filing</text>
+<text x="560" y="1118" text-anchor="middle" font-size="17" font-weight="700" fill="#141413">the member</text>
+<text x="660" y="1118" font-size="17" font-weight="700" fill="#141413">TV time bought under the member’s name or district →</text>
+<text x="560" y="1152.0" text-anchor="middle" font-size="15.5" fill="#141413">Josh Hawley (R-MO)</text>
+<rect x="660.0" y="1138.0" width="32.9" height="18" rx="2" fill="#77736a"/>
+<rect x="694.9" y="1138.0" width="21.6" height="18" rx="2" fill="#faf9f5" stroke="#77736a" stroke-width="1"/>
+<text x="724.5" y="1152.0" font-size="15.5" fill="#141413"><tspan font-weight="700">$581,560</tspan> billed · <tspan font-weight="700">$381,805</tspan> ordered</text>
+<text x="560" y="1182.0" text-anchor="middle" font-size="15.5" fill="#141413">Jim Banks (R-IN)</text>
+<rect x="660.0" y="1168.0" width="1.5" height="18" rx="2" fill="#77736a"/>
+<rect x="663.5" y="1168.0" width="13.7" height="18" rx="2" fill="#faf9f5" stroke="#77736a" stroke-width="1"/>
+<text x="685.2" y="1182.0" font-size="15.5" fill="#141413"><tspan font-weight="700">$9,450</tspan> billed · <tspan font-weight="700">$242,035</tspan> ordered</text>
+<text x="560" y="1212.0" text-anchor="middle" font-size="15.5" fill="#141413">Brian J. Mast (R-FL)</text>
+<rect x="660.0" y="1198.0" width="1.5" height="18" rx="2" fill="#77736a"/>
+<rect x="663.5" y="1198.0" width="1.5" height="18" rx="2" fill="#faf9f5" stroke="#77736a" stroke-width="1"/>
+<text x="673.0" y="1212.0" font-size="15.5" fill="#141413"><tspan font-weight="700">$4,575</tspan> billed · <tspan font-weight="700">$1,850</tspan> ordered</text>
+<line x1="60" y1="1236" x2="1740" y2="1236" stroke="#e1dcd0" stroke-width="1"/>
+<text x="900.0" y="1264" text-anchor="middle" font-size="14.5" fill="#4a4843">Each block is one group that paid. One scale in both directions; the longest bar is $15.03 million. No politician received an ad. A name with a party and state is a sitting member.</text>
+<text x="900.0" y="1285" text-anchor="middle" font-size="14.5" fill="#4a4843">Ads: independent expenditures (ads, mail, texts, canvassing) on the committees’ own FEC reports, from each one’s first receipt from Public First Action on. The filings do not show whose money a given payment of Public First Action was.</text>
+<text x="900.0" y="1306" text-anchor="middle" font-size="14.5" fill="#4a4843">Of 146 committees read, none gets half its money from Nvidia’s side. TV time: gross amounts in stations’ files at the FCC, read for these three members only (the three the Times article quotes against Nvidia);</text>
+<text x="900.0" y="1327" text-anchor="middle" font-size="14.5" fill="#4a4843">the files give a label, not the ad’s words, so the picture does not say whether that time was for or against the member; time on order may not all have run.</text>
+<text x="900.0" y="1348" text-anchor="middle" font-size="14.5" fill="#4a4843">Sources: Federal Election Commission filings received to Dec. 9, 2026; stations’ political files at the FCC; Anthropic’s and Public First Action’s announcements.</text>
+</svg>

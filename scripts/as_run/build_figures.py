@@ -647,6 +647,158 @@ def members_all_svg():
     return '\n'.join(o), W, H
 
 
+# ------------------------------------------------------------------ figure E: who paid for which ad
+def ads_svg():
+    """The advertising in a figure of its own (the owner, Dec. 18, 2026, on the members figure with the ads in its bars:
+    "much more difficult to understand than the first version ... that showed the bars going in different directions.
+    cannot even tell who funded the nonelected folks. or the ads against."). One block a payer, named above its bars; one
+    row a race; ads against a candidate run left, ads for a candidate run right, one scale. The chain from Anthropic's
+    announcement to the committees is drawn once at the top. Every number from tables/spending_*.tsv and tables/flow_edges.tsv."""
+    ads = tsv(P / 'tables/spending_ads_by_committee.tsv')
+    com = {c['committee_id']: c for c in tsv(P / 'tables/spending_committees.tsv')}
+    num = {r['key']: r['value'] for r in tsv(P / 'tables/spending_numbers.tsv')}
+    iss = {r['member_key']: r for r in tsv(P / 'tables/spending_issue_ads.tsv')}
+    mem = {r['member_key']: r for r in tsv(P / 'tables/member_money_both_sides.tsv')}
+    assert num['nvidia_side_committees_passing'] == '0', 'a committee passes on Nvidia’s side: the figure says none was found'
+    tag = {q['name']: ' (' + q['role'].split(', ')[1] + ')' for q in tsv(P / 'tables/spending_politicians.tsv') if q['member_key']}
+    payers = {}
+    for a in ads:
+        v = D(a['counted_usd'])
+        if v <= 0:
+            continue
+        pr = payers.setdefault(a['committee_id'], {})
+        pr.setdefault(a['race'], dict(label=a['race_label'], f=[], a=[]))['f' if a['side'] == 'for' else 'a'].append((v, a['candidate']))
+    order = sorted(payers, key=lambda c: -sum(v for r in payers[c].values() for v, _ in r['f'] + r['a']))
+    for c in order:
+        assert D(com[c]['share_public_first_action_pct']) >= 50, 'a payer drawn here is under half from Public First Action alone'
+    assert len(order) == 4, 'the chain at the top says four committees'
+    W, CX, HALF, RH, BAR = 1800, 560, 100, 30, 850
+    top_v = max(v for c in order for r in payers[c].values() for v, _ in r['f'] + r['a'])
+    SC = float(top_v) / BAR                       # dollars per pixel, both directions; nothing is cut
+    FOR, OWN = INK2, GRAY
+    o = ['', '']
+    A = o.append
+    A(f'<defs><pattern id="hatchX" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="{PAPER}"/><rect width="2.8" height="7" fill="{FOR}" opacity="0.6"/></pattern>'
+      f'<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="{INK2}"/></marker></defs>')
+    A(f'<text x="{W / 2}" y="44" text-anchor="middle" font-size="36" font-family="{SERIF}" font-weight="650" fill="{INK}">Who paid for which ad: candidates for Congress since Jan. 1, 2025</text>')
+    A(f'<text x="{W / 2}" y="75" text-anchor="middle" font-size="18" font-weight="650" fill="{INK}">Four committees that got most of their money from Public First Action: {usd(num["ads_for_counted_total"])} of ads for candidates, {usd(num["ads_against_counted_total"])} against. On Nvidia’s side: none found.</text>')
+    # ---- the chain, once
+    cy, bh = 140, 76
+    boxes = [(60, 250, 'Anthropic', ['the company'], ORANGE), (640, 380, 'Public First Action', ['names no donors;', f'says it raised over {short(val("PFA-NOTE-raised"))}'], GRAY),
+             (1330, 410, 'Four committees', ['each got half or more of its', 'money from Public First Action'], INK2)]
+    for x, w, t, sub, col in boxes:
+        A(f'<rect x="{x}" y="{cy - bh / 2}" width="{w}" height="{bh}" rx="6" fill="{PAPER}" stroke="{col}" stroke-width="2.5"/>')
+        y0 = cy - 9 * len(sub) + 1
+        A(f'<text x="{x + w / 2}" y="{y0}" text-anchor="middle" font-size="18" font-weight="700" fill="{INK}">{esc(t)}</text>')
+        for n, t2 in enumerate(sub):
+            A(f'<text x="{x + w / 2}" y="{y0 + 20 + 18 * n}" text-anchor="middle" font-size="15" fill="{INK2}">{esc(t2)}</text>')
+    A(f'<line x1="316" y1="{cy}" x2="634" y2="{cy}" stroke="{ORANGE}" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>')
+    A(f'<text x="475" y="{cy - 12}" text-anchor="middle" font-size="16" font-weight="700" fill="{INK}">{usd(val("AN-CORP-PFA"))} announced</text>')
+    A(f'<text x="475" y="{cy + 22}" text-anchor="middle" font-size="15" fill="{INK2}">Anthropic says it cannot be used to</text>')
+    A(f'<text x="475" y="{cy + 41}" text-anchor="middle" font-size="15" fill="{INK2}">influence the election of any candidate</text>')
+    A(f'<line x1="1026" y1="{cy}" x2="1324" y2="{cy}" stroke="{INK2}" stroke-width="2.5" marker-end="url(#arr)"/>')
+    four = sum((D(com[c]['from_public_first_action_usd']) for c in order), D(0))
+    A(f'<text x="1175" y="{cy - 12}" text-anchor="middle" font-size="16" font-weight="700" fill="{INK}">{usd(val("PFA-COMMITTEES"))} to seven committees</text>')
+    A(f'<text x="1175" y="{cy + 22}" text-anchor="middle" font-size="15" fill="{INK2}">{usd(four)} of it to these four</text>')
+    # ---- legend and the two directions
+    lg = 232
+    items = [(FOR, None, 'ads for a candidate'), ('url(#hatchX)', FOR, 'ads against a candidate'), (OWN, None, 'TV time billed by invoice'), (PAPER, OWN, 'TV time ordered, no invoice found')]
+    x = (W - sum(46 + 8.6 * len(n_) for _, _, n_ in items)) / 2
+    for col, stroke, name in items:
+        st = f' stroke="{stroke}" stroke-width="1.5"' if stroke else ''
+        A(f'<rect x="{x:.0f}" y="{lg - 13}" width="16" height="16" rx="3" fill="{col}"{st}/><text x="{x + 23:.0f}" y="{lg}" font-size="15.5" fill="{INK}">{esc(name)}</text>')
+        x += 46 + 8.6 * len(name)
+    A(f'<text x="{CX - HALF}" y="270" text-anchor="end" font-size="17" font-weight="700" fill="{INK}">← ads against</text>')
+    A(f'<text x="{CX}" y="270" text-anchor="middle" font-size="17" font-weight="700" fill="{INK}">the race</text>')
+    A(f'<text x="{CX + HALF}" y="270" font-size="17" font-weight="700" fill="{INK}">ads for →</text>')
+    y = 284
+
+    def bar(v, cyy, side, col, stroke=None, x0=None):
+        w = max(float(v) / SC, 1.5)
+        xx = (CX + HALF if x0 is None else x0) if side == 'r' else CX - HALF - w
+        st = f' stroke="{stroke}" stroke-width="1"' if stroke else ''
+        A(f'<rect x="{xx:.1f}" y="{cyy - 9:.1f}" width="{w:.1f}" height="18" rx="2" fill="{col}"{st}/>')
+        return xx, w
+
+    for c in order:
+        k = com[c]
+        A(f'<line x1="60" y1="{y + 6}" x2="{W - 60}" y2="{y + 6}" stroke="{GRID}" stroke-width="1"/>')
+        A(f'<text x="60" y="{y + 32}" font-size="19" font-weight="700" fill="{INK}">{esc(k["committee"])}</text>')
+        A(f'<text x="{W - 60}" y="{y + 32}" text-anchor="end" font-size="15.5" fill="{INK2}">{usd(k["from_public_first_action_usd"])} from Public First Action, {D(k["share_public_first_action_pct"]):.0f}% of its money</text>')
+        y += 46
+        for race in sorted(payers[c], key=lambda r_: -sum(v for v, _ in payers[c][r_]['f'] + payers[c][r_]['a'])):
+            r = payers[c][race]
+            n = max(len(r['f']), len(r['a']), 1)
+            A(f'<text x="{CX}" y="{y + RH / 2 + 5:.1f}" text-anchor="middle" font-size="15.5" fill="{INK}">{esc(r["label"])}</text>')
+            for i, (v, name) in enumerate(sorted(r['f'], reverse=True)):
+                cyy = y + RH * i + RH / 2
+                xx, w = bar(v, cyy, 'r', FOR)
+                A(f'<text x="{xx + w + 8:.1f}" y="{cyy + 5:.1f}" font-size="15.5" fill="{INK}">{esc(name + tag.get(name, ""))} <tspan font-weight="700">{usd(v)}</tspan></text>')
+            for i, (v, name) in enumerate(sorted(r['a'], reverse=True)):
+                cyy = y + RH * i + RH / 2
+                xx, w = bar(v, cyy, 'l', 'url(#hatchX)', FOR)
+                A(f'<text x="{xx - 8:.1f}" y="{cyy + 5:.1f}" text-anchor="end" font-size="15.5" fill="{INK}">{esc(name + tag.get(name, ""))} <tspan font-weight="700">{usd(v)}</tspan></text>')
+            y += RH * n
+        y += 12
+    # ---- Public First Action's own TV time
+    A(f'<line x1="60" y1="{y + 6}" x2="{W - 60}" y2="{y + 6}" stroke="{GRID}" stroke-width="1"/>')
+    A(f'<text x="60" y="{y + 32}" font-size="19" font-weight="700" fill="{INK}">Public First Action itself</text>')
+    A(f'<text x="{W - 60}" y="{y + 32}" text-anchor="end" font-size="15.5" fill="{INK2}">{usd(num["public_first_action_own_tv_three_members_invoiced"])} billed, {usd(num["public_first_action_own_tv_three_members_ordered_no_invoice"])} ordered; on no election filing</text>')
+    A(f'<text x="{CX}" y="{y + 62}" text-anchor="middle" font-size="17" font-weight="700" fill="{INK}">the member</text>')
+    A(f'<text x="{CX + HALF}" y="{y + 62}" font-size="17" font-weight="700" fill="{INK}">TV time bought under the member’s name or district →</text>')
+    y += 76
+    for mk in sorted(iss, key=lambda m_: -D(iss[m_]['tv_total_usd'])):
+        r, m = iss[mk], mem[mk]
+        cyy = y + RH / 2
+        A(f'<text x="{CX}" y="{cyy + 5:.1f}" text-anchor="middle" font-size="15.5" fill="{INK}">{esc(m["name"])} ({m["party"]}-{m["state"]})</text>')
+        xx, w = bar(D(r['tv_invoiced_usd']), cyy, 'r', OWN)
+        xx2, w2 = bar(D(r['tv_ordered_no_invoice_usd']), cyy, 'r', PAPER, OWN, x0=xx + w + 2)
+        A(f'<text x="{xx2 + w2 + 8:.1f}" y="{cyy + 5:.1f}" font-size="15.5" fill="{INK}"><tspan font-weight="700">{usd(r["tv_invoiced_usd"])}</tspan> billed · <tspan font-weight="700">{usd(r["tv_ordered_no_invoice_usd"])}</tspan> ordered</text>')
+        y += RH
+    y += 14
+    A(f'<line x1="60" y1="{y}" x2="{W - 60}" y2="{y}" stroke="{GRID}" stroke-width="1"/>')
+    foot = [f'Each block is one group that paid. One scale in both directions; the longest bar is {short(top_v)}. No politician received an ad. A name with a party and state is a sitting member.',
+            'Ads: independent expenditures (ads, mail, texts, canvassing) on the committees’ own FEC reports, from each one’s first receipt from Public First Action on. The filings do not show whose money a given payment of Public First Action was.',
+            f'Of {num["committees_read"]} committees read, none gets half its money from Nvidia’s side. TV time: gross amounts in stations’ files at the FCC, read for these three members only (the three the Times article quotes against Nvidia);',
+            'the files give a label, not the ad’s words, so the picture does not say whether that time was for or against the member; time on order may not all have run.',
+            'Sources: Federal Election Commission filings received to Dec. 9, 2026; stations’ political files at the FCC; Anthropic’s and Public First Action’s announcements.']
+    for n, t in enumerate(foot):
+        A(f'<text x="{W / 2}" y="{y + 28 + 21 * n}" text-anchor="middle" font-size="14.5" fill="{INK2}">{esc(t)}</text>')
+    A('</svg>')
+    H = int(y + 28 + 21 * (len(foot) - 1) + 30)
+    o[0] = (f'<svg xmlns="http://www.w3.org/2000/svg" id="ads" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family=\'{FONT}\' role="img" '
+            'aria-label="Who paid for which ad for or against candidates for Congress">')
+    o[1] = f'<rect width="{W}" height="{H}" fill="{PAPER}"/>'
+    return '\n'.join(o), W, H
+
+
+def members_ads_svg():
+    """Two clean panels: the gifts figure as published on the left, the ads figure on the right, each at its own size and
+    scale; nothing is drawn again."""
+    import re
+    m, mw, mh = members_svg()
+    a, aw, ah = ads_svg()
+    gap, head = 80, 54
+    H = max(mh, ah) + head
+
+    def nest(svg, x, y, w, h):
+        hd, rest = svg.split('>', 1)
+        hd, n = re.subn(r' width="[\d.]+" height="[\d.]+"', f' x="{x}" y="{y}" width="{w}" height="{h}"', hd, count=1)
+        assert n == 1
+        return hd + '>' + rest
+    W = mw + gap + aw
+    rows = tsv(P / 'tables/member_money_both_sides.tsv')
+    top_g = max(D(r['a_direct']) for r in rows)
+    top_a = max(D(x['counted_usd']) for x in tsv(P / 'tables/spending_ads_by_committee.tsv'))
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" id="members_ads" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family=\'{FONT}\' role="img" aria-label="Gifts to members of Congress from each side, beside who paid for which ad">',
+         f'<rect width="{W}" height="{H}" fill="{PAPER}"/>',
+         f'<text x="{mw / 2}" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="{INK}">THE GIFTS · longest bar {usd(top_g)}</text>',
+         f'<text x="{mw + gap + aw / 2}" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="{INK}">THE ADS · longest bar {usd(top_a)}</text>',
+         nest(m, 0, head, mw, mh), nest(a, mw + gap, head, aw, ah),
+         f'<line x1="{mw + gap / 2}" y1="20" x2="{mw + gap / 2}" y2="{H - 40}" stroke="{GRID}" stroke-width="2"/>', '</svg>']
+    return '\n'.join(o), W, H
+
+
 # ------------------------------------------------------------------ figure A: channel by channel
 def channel_rows():
     def s(*ids):
@@ -757,7 +909,11 @@ def main():
     ma, maw, mah = members_all_svg()
     fa, faw, fah = flow_svg(True)
     mfa, mfaw, mfah = members_flow_svg(True)
+    ad, adw, adh = ads_svg()
+    mad, madw, madh = members_ads_svg()
     if '--write' in sys.argv:
+        (P / 'figure/ads.svg').write_text(ad, encoding='utf-8')
+        (P / 'figure/members_ads.svg').write_text(mad, encoding='utf-8')
         (P / 'figure/members_all.svg').write_text(ma, encoding='utf-8')
         (P / 'figure/flow_all.svg').write_text(fa, encoding='utf-8')
         (P / 'figure/members_flow_all.svg').write_text(mfa, encoding='utf-8')
@@ -769,6 +925,7 @@ def main():
         (P / 'figure/members_flow.svg').write_text(mf, encoding='utf-8')
     print('flow', fw, fh, len(f), '| members', mw, mh, len(m), '| channels', cw, ch, len(c), '| members_flow', mfw, mfh, len(mf))
     print('members_all', maw, mah, len(ma), 'ratio', round(mah / maw, 3), '| flow_all', faw, fah, 'ratio', round(fah / faw, 3), '| members_flow_all', mfaw, mfah)
+    print('ads', adw, adh, 'ratio', round(adh / adw, 3), '| members_ads', madw, madh)
 
 
 if __name__ == '__main__':

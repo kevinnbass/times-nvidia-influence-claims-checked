@@ -68,7 +68,7 @@ def main():
     pfa_ids = {r['committee_id'] for r in tsv(LEDGER / 'capitol-ledger-signals-chain.csv', d=',', enc='utf-8-sig') if r['committee_id']}
     assert len(pfa_ids) == 7, pfa_ids
     split = {('nvidia', True): D(0), ('nvidia', False): D(0), ('anthropic', True): D(0), ('anthropic', False): D(0)}
-    # two committees the frozen count classes as hybrid PACs were candidates' own committees when these gifts were made (tables/committee_kind_corrections.tsv)
+    # seven committees the frozen count classes as super or hybrid PACs were candidates' own committees when these gifts were made (tables/committee_kind_corrections.tsv)
     then_cand = {r['committee_id']: r for r in tsv(P / 'tables/committee_kind_corrections.tsv')}
     moved = {'nvidia': D(0), 'anthropic': D(0)}
     rnc = {}
@@ -86,7 +86,7 @@ def main():
         for e in edges:
             if e['id'] == f'{S}-EMP-candidates' and moved[emp]:
                 e['usd'] = f"{D(e['usd']) + moved[emp]:.2f}"
-                e['counts'] += f"; with {moved[emp]:.2f} to two committees that were candidates’ own committees at the time and are hybrid PACs now (tables/committee_kind_corrections.tsv)"
+                e['counts'] += f"; with {moved[emp]:.2f} to committees that were candidates’ own committees when the gifts were made and are PACs now (tables/committee_kind_corrections.tsv)"
         edges[:] = [e for e in edges if e['id'] != f'{S}-EMP-super_hybrid']
         add(f'{S}-EMP-super_other', S, f'{S}_EMP', 'OUTSIDE', split[(emp, False)], 'other super PACs and hybrid PACs',
             "gifts on lines naming the company as employer to super PACs and hybrid PACs other than the seven committees Public First Action paid",
