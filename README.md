@@ -22,7 +22,11 @@ the cards are cut from.
   source, the article's own caveat, what the record shows, and the standing.
 - `cards/money_1_channels.png`: the money channel by channel (lobbying, lobbyists' gifts, the company PAC,
   employees' gifts, state politics, Public First Action, the inaugural committee, the White House ballroom).
+  **Corrected Dec. 22, 2026:** employees gave members of Congress $6,444,014 on Anthropic's side (printed: $7,087,699) and
+  $279,790 on Nvidia's (printed: $280,290); Anthropic's PAC gave them $207,500 (printed: $220,750). The other rows stand.
 - `cards/money_2_members.png`: gifts to members of Congress, politician by politician and by party.
+  **Corrected Dec. 22, 2026:** 50 members, not 58, received $50,000 or more from Anthropic's side, and part of the money
+  the card counts did not go to the members' "own committees" (see "Changes since the first publication").
 - `cards/claims_all_01.png` to `_12.png`: all 69 claims, by topic.
 - `flow.png`, `members.png` (and `.svg`): two detailed money figures. `flow` is the two-sided flow chart (Nvidia's
   network on one side, Anthropic's on the other, politicians in the middle, with dollar figures). `members` is
@@ -31,6 +35,12 @@ the cards are cut from.
   printed in both). Their type is small: they are for a page, not a phone. A third detailed figure of the study,
   channel by channel, is not published here; the card `cards/money_1_channels.png` carries its rows, and the tables
   and scripts still name it.
+  **Corrected Dec. 22, 2026, `members` (also in `members_flow` and `members_ads`):** the bars count gifts to joint
+  fundraising committees whole, so some are too long: Jon Ossoff $218,939, of which $131,999 went to party
+  committees; 50 members, not 58, received $50,000 or more.
+  **Corrected Dec. 22, 2026, `flow` (also in `flow_all` and `members_flow`):** of the $7,087,699 drawn from people who name
+  Anthropic to sitting members, $892,185 went on to party committees and $94,500 to other PACs and candidates, and
+  $306,000 drawn to other PACs and joint committees reached members.
 - `members_flow.png` (and `.svg`): the same two drawings as one wide picture, `members` on the left and `flow` on the
   right.
 - `ads.png` (and `.svg`): who paid for which ad (added Dec. 18, 2026; see "Ads beside the gifts" below). One block
@@ -100,6 +110,24 @@ streaming and Meta were not read.
 
 ## Changes since the first publication
 
+- Dec. 22, 2026: a correction of the money of the members of Congress (`tables/member_money_both_sides.tsv`, the cards
+  `money_1_channels` and `money_2_members`, and the figures `members`, `members_flow`, `members_ads`, `flow` and
+  `flow_all`). The count put a gift to a joint fundraising committee whole under the member the committee is named for.
+  The reports of the committees that received the money show that part of it went elsewhere.
+  - Anthropic's side, too high: $986,685 counted for 37 members went on to party committees ($892,185) or to
+    other PACs and candidates ($94,500). The largest: Pete Ricketts $203,500, of which $133,000 went to
+    party committees; Jon Ossoff $218,939, of which $131,999; John Thune $110,000, of which $88,000;
+    Roger Wicker $113,000, of which $70,000. Five gifts of Anthropic's PAC ($13,250) were voided on Oct. 21, 2026.
+  - Anthropic's side, too low: $356,000 that 17 members' own committees report was missing, $319,000 of it through
+    funds shared by several members.
+  - With both, 50 members, not 58, received $50,000 or more from Anthropic's side, and all members together $7,192,891,
+    not $7,836,826. Of the three members the article quotes, Jim Banks received $27,500 (printed: $19,500)
+    and Brian Mast $56,500 (printed: $59,500); Josh Hawley's sum stands.
+  - Nvidia's side, by the same rule: $5,167 counted for three members went elsewhere, and $21,817 that nine members' own
+    committees report was missing. All members together received $722,578, not $705,928. None received $50,000 or
+    more; the largest total is $32,938, not $36,438, to Jon Ossoff.
+  - The pictures and the table stand as first published and print the first figures. The corrected sums are in
+    `tables/member_money_correction.tsv`.
 - Dec. 18, 2026: the figures of the advertising were added (`flow_all`, `ads`, `members_ads`). A first version that
   drew the ads into the bars of the members figure (`members_all`, `members_flow_all`) was taken out the same
   evening: gifts and ads on one scale hid both; it is in the repository's history (commit 1e7d6f0). Also added,
@@ -146,6 +174,18 @@ A seventh class, "contradicted by the record", exists in the tables; no claim is
   and its source. `tables/edges_extra.tsv`: the inaugural committee, the ballroom and Nvidia's PAC.
   `tables/edges_from_checks.tsv`: a double count found by a checker and taken out.
 - `tables/member_money_both_sides.tsv`: the 533 sitting members, each side's money to each.
+  What this table counts: gifts since Jan. 1, 2025 from people who name the company as their employer, from its PAC and
+  from its lobbyists. A gift to a joint fundraising committee is counted whole under the member it is named for, even
+  where part of it went to a party committee or another PAC, or has not been passed on. So it does not show what reached
+  the member's own committees. Corrected sums: the next table.
+- `tables/member_money_correction.tsv` (added Dec. 22, 2026): the 62 members whose sum changes, each side as published,
+  what is taken off, what is added, and the corrected sum. `tables/member_money_correction_lines.tsv`: the 243 lines
+  behind it, each with the number of the FEC filing and the line in it (a filing opens at
+  `https://docquery.fec.gov/dcdev/posted/NUMBER.fec`).
+- `tables/TABLE_29.tsv` and `tables/PARTS.tsv` (added Dec. 22, 2026): the check that found the error. The 29 members
+  whose employees' gifts stood $20,000 or more above a later count of the same filings, which takes a joint gift only at
+  the share a member's own committees list: the reason for each gap, and the 149 parts it is made of, each with its
+  filing and line.
 - `tables/sources_final.tsv`: the people and groups the article relies on, and what the record shows of their funders.
 - `tables/state_ca_search.tsv`: California's own search of state gifts.
 - `tables/gaps_state.tsv`: every finding of the checks and what was done with it.
@@ -190,6 +230,9 @@ contribution reports to June 30, 2026.
 
 ## What is still open
 
+- Where $697,041 of gifts to members' joint fundraising committees on Anthropic's side, and $1,603 on Nvidia's, went:
+  no share of it was found in the reports received to Dec. 9, 2026. Most had not been passed on by Nov. 23, 2026, or
+  went to campaigns whose next report was not yet due. It is still counted for the member (added Dec. 22, 2026).
 - Which member each lobbyist's gift belongs to, and whether the lobbyist was named for the company that quarter: the
   decisions of the replay of gifts to members that the study reads, not made again here.
 - What the Indiana ad labelled "IN-Banks" said; whether TV time ordered with no invoice in the files ran; the TV buys

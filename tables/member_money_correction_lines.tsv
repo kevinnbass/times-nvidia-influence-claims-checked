@@ -1,0 +1,244 @@
+company	member_key	what	usd_change	giver_or_payee	date	reported_by	joint_fund	fec_filing	line	employer_box	occupation_box
+anthropic	aguilar	went to a party committee	-500.00	HUBINGER, EVAN	20260622	DCCC	AGUILAR LEADERSHIP FUND	2012366	27497	ANTHROPIC	RESEARCH SCIENTIST
+anthropic	balderson	went to a party committee	-21500.00	EHRLICH, JACOB	20260923	NRCC	BALDERSON VICTORY FUND	2058177	153203	ANTHROPIC	MTS
+anthropic	barrett	went to a party committee	-8500.00	GUPTA, RISHI	20260921	NRCC	BARRETT BRIGADE VICTORY FUND	2033415	50530	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	barrett	went to a party committee	-7500.00	JOHNSTON, SCOTT	20260915	NRCC	BARRETT BRIGADE VICTORY FUND	2033415	50531	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	barrett	went to a party committee	-4250.00	LOFGREN, PETER	20260914	NRCC	BARRETT BRIGADE VICTORY FUND	2033415	50868	ANTHROPIC	TECHNICAL STAFF
+anthropic	barrett	went to a party committee	-4250.00	LOFGREN, PETER	20260914	NRCC	BARRETT BRIGADE VICTORY FUND	2033415	50871	ANTHROPIC	TECHNICAL STAFF
+anthropic	budd	went to another committee	-1500.00	Edwards-Appell, Elizabeth	20260923	CITIZENS FOR A STRONGER NATION	TED BUDD MAJORITY COMMITTEE 2028	2033931	6	Anthropic	Operations Staff
+anthropic	budd	went to another committee	-1500.00	Jermyn, Adam	20260915	CITIZENS FOR A STRONGER NATION	TED BUDD MAJORITY COMMITTEE 2028	2033931	5	Anthropic	Research Scientist
+anthropic	budd	went to a party committee	-8500.00	LIN, TAO	20260914	NRSC	TED BUDD MAJORITY COMMITTEE 2028	2038496	52583	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	budd	went to another committee	-5000.00	Lin, Tao	20260914	CITIZENS FOR A STRONGER NATION	TED BUDD MAJORITY COMMITTEE 2028	2033931	4	Anthropic	Technical Staff Member
+anthropic	capito	went to a party committee	-36500.00	ZIEGLER, DANIEL	20260924	NRSC	CAPITO VICTORY	2057124	93086	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	clark	went to another committee	-3500.00	Krieger, Mike	20260903	Villegas for Congress	CAREGIVERS HOUSE VICTORY FUND	2058886	8500	Anthropic, PBC	Technical Staff Member
+anthropic	clark	went to another committee	-3500.00	Krieger, Mike	20260903	Bobby Pulido for Texas	CAREGIVERS HOUSE VICTORY FUND	2027266	5845	Anthropic, PBC	Technical Staff Member
+anthropic	clark	went to another committee	-3500.00	Krieger, Mike	20260903	Killin for Colorado	CAREGIVERS HOUSE VICTORY FUND	2026717	4957	Anthropic, PBC	Technical Staff Member
+anthropic	clark	went to another committee	-5000.00	Krieger, Mike	20260903	CFFE PAC	CAREGIVERS HOUSE VICTORY FUND	2056029	14	Anthropic, PBC	Technical Staff Member
+anthropic	coons	went to a party committee	-8000.00	Callahan, Andrew	20260923	Democratic State Committee (Delaware)	FIRST STATE VICTORY FUND 2026	2032975	90	Anthropic PBC	Technical Staff
+anthropic	cotton	went to another committee	-1000.00	DENISON, CARSON	20260724	America One	COTTON MAJORITY COMMITTEE	2021271	24	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	cotton	went to another committee	-5000.00	EHRLICH, JACOB	20260717	America One	COTTON MAJORITY COMMITTEE	2021271	25	ANTHROPIC	MTS
+anthropic	cotton	went to another committee	-5000.00	GUPTA, RISHI	20260722	America One	COTTON MAJORITY COMMITTEE	2021271	26	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	cotton	went to a party committee	-8500.00	LOFGREN, PETER	20260718	NRSC	COTTON MAJORITY COMMITTEE	2032982	53801	ANTHROPIC	TECHNICAL STAFF
+anthropic	cotton	went to another committee	-5000.00	LOFGREN, PETER	20260718	America One	COTTON MAJORITY COMMITTEE	2021271	29	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	crawford	went to a party committee	-6500.00	LOFGREN, PETER	20261005	NRCC	CRAWFORD VICTORY COMMITTEE	2058177	153213	ANTHROPIC	TECHNICAL STAFF
+anthropic	crawford	went to a party committee	-11500.00	LOFGREN, PETER	20261005	NRCC	CRAWFORD VICTORY COMMITTEE	2058177	153214	ANTHROPIC	TECHNICAL STAFF
+anthropic	goodlander	went to a party committee	-8000.00	Thompson, Madeleine	20260920	New Hampshire Democratic Party	GOODLANDER VICTORY FUND	2033874	197	Anthropic	Computer Programmer
+anthropic	graham	went to another committee	-5000.00	Denison, Carson	20261103	Security Is Strength PAC	DARLINE GRAHAM MAJORITY FUND	2058888	7	Anthropic	Technology Staff
+anthropic	guthrie	went to a party committee	-4000.00	CHEN, BRIAN	20260629	NRCC	GUTHRIE VICTORY FUND	2039287	26615	ANTHROPIC	RESEARCH ENGINEER
+anthropic	guthrie	went to a party committee	-4413.22	EDWARDSAPPELL, ELIZABETH	20260623	NRCC	GUTHRIE VICTORY FUND	2039287	26616	ANTHROPIC	MEMBER OF OPERATIONS STAFF
+anthropic	guthrie	went to a party committee	-16500.00	EHRLICH, JACOB	20260624	NRCC	GUTHRIE VICTORY FUND	2039287	26617	ANTHROPIC	MTS
+anthropic	guthrie	went to a party committee	-4000.00	GUPTA, RISHI	20260630	NRCC	GUTHRIE VICTORY FUND	2039287	26619	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	hern	went to a party committee	-16500.00	EHRLICH, JACOB	20260909	NRSC	HERN VICTORY FUND	2057124	93093	ANTHROPIC	MTS
+anthropic	hern	went to a party committee	-25000.00	EHRLICH, JACOB	20260909	NRSC	HERN VICTORY FUND	2057124	93094	ANTHROPIC	MTS
+anthropic	houchin	went to a party committee	-3100.00	HURLIMANN, SYLVIA	20260916	NRCC	HOUCHIN VICTORY FUND	2039287	26628	ANTHROPIC PBC	TECHNICAL STAFF
+anthropic	hudson	went to a party committee	-25000.00	ZIEGLER, DANIEL	20260928	NRCC	TEAM HUDSON	2039287	26723	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	hudson	went to a party committee	-12800.00	ZIEGLER, DANIEL	20260928	NRCC	TEAM HUDSON	2039287	26724	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	husted	went to another committee	-5000.00	Chen, Brian	20260923	OHIO FLYER PAC	TEAM HUSTED	2043264	33	Anthropic	Research Engineer
+anthropic	husted	went to a party committee	-3500.00	EDWARDS-APPELL, ELIZABETH	20260918	NRSC	TEAM HUSTED	2032982	53563	ANTHROPIC	MEMBER OF OPERATIONS STAFF
+anthropic	husted	went to another committee	-5000.00	Edwards-Apple, Elizabeth	20260918	OHIO FLYER PAC	TEAM HUSTED	2023178	216	Anthropic	Member of Operations Staff
+anthropic	husted	went to another committee	-5000.00	Lucy, Michael	20260904	OHIO FLYER PAC	TEAM HUSTED	2023178	194	Anthropic	Member of Technical Staff
+anthropic	husted	went to a party committee	-2500.00	SELLITTO, MICHAEL	20260904	NRSC	TEAM HUSTED	2032982	53559	ANTHROPIC PBC	PUBLIC POLICY
+anthropic	husted	went to another committee	-5000.00	Sellitto, Michael	20260904	OHIO FLYER PAC	TEAM HUSTED	2023178	192	Anthropic	Public Policy
+anthropic	husted	went to a party committee	-3500.00	ZIEGLER, DANIEL	20260921	NRSC	TEAM HUSTED	2038496	53042	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	went to another committee	-5000.00	Ziegler, Daniel	20260921	OHIO FLYER PAC	TEAM HUSTED	2043264	32	Anthropic PBC	Machine Learning Researcher
+anthropic	landsman	went to a party committee	-1500.00	Bowman, Samuel	20260824	Ohio Democratic Party - Federal	LANDSMAN VICTORY FUND	2060570	289	Anthropic	AI Safety Researcher
+anthropic	landsman	went to a party committee	-1500.00	Callahan, Andrew	20260824	Ohio Democratic Party - Federal	LANDSMAN VICTORY FUND	2060570	290	Retired	Retired
+anthropic	lawler	went to a party committee	-2500.00	CHEN, BRIAN	20261020	NRCC	LAWLER VICTORY FUND	2058177	93465	ANTHROPIC	RESEARCH ENGINEER
+anthropic	lawler	went to a party committee	-2500.00	COLLINS, BRENDAN	20261023	NRCC	LAWLER VICTORY FUND	2058177	93474	ANTHROPIC	RESEARCH MANAGER
+anthropic	lawler	went to a party committee	-1500.00	JOHNSTON, SCOTT	20260706	NRCC	LAWLER VICTORY FUND	2009081	51011	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	lawler	went to a party committee	-2500.00	SOHL-DICKSTEIN, JASCHA	20261020	NRCC	LAWLER VICTORY FUND	2058177	93471	ANTHROPIC	SCIENTIST
+anthropic	lofgren	went to another committee	-5000.00	Hubinger, Evan	20260728	Equality PAC	LOFGREN VICTORY FUND	2060485	14547	Anthropic	Research Scientist
+anthropic	lofgren	went to another committee	-5000.00	Lee, Raphael	20260721	Equality PAC	LOFGREN VICTORY FUND	2060485	14543	Anthropic	Engineering Manager
+anthropic	mast	went to a party committee	-3000.00	GUPTA, RISHI	20260504	NRCC	MAST VICTORY COMMITTEE	2000696	56447	SOFTWARE ENGINEER	ANTHROPIC
+anthropic	matsui	went to a party committee	-10000.00	Gupta, Rishi	20261021	California Democratic Party	MATSUI VICTORY FUND	2057018	1226	Anthropic PBC	Technical Services
+anthropic	matsui	went to a party committee	-8000.00	Hubinger, Evan	20261021	California Democratic Party	MATSUI VICTORY FUND	2057018	1227	Anthropic PBC	Research Scientist
+anthropic	mcclain	went to a party committee	-14800.00	EHRLICH, JACOB	20260904	NRCC	LISA MCCLAIN LEADERSHIP FUND	2039287	26649	ANTHROPIC	MTS
+anthropic	mcclain	went to a party committee	-1700.00	EHRLICH, JACOB	20260904	NRCC	LISA MCCLAIN LEADERSHIP FUND	2039287	26791	ANTHROPIC	MTS
+anthropic	mcclain	went to a party committee	-1750.00	LOFGREN, PETER	20250329	NRCC	LISA MCCLAIN LEADERSHIP FUND	1943552	49560	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	mcclain	went to a party committee	-6500.00	ZIEGLER, DANIEL	20260903	NRCC	LISA MCCLAIN LEADERSHIP FUND	2039287	26656	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	moody	went to a party committee	-12000.00	GUPTA, RISHI	20260717	NRSC	ASHLEY MOODY VICTORY FUND	2038496	52767	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	obernolte	went to a party committee	-1500.00	CHEN, BRIAN	20260723	NRCC	OBERNOLTE VICTORY FUND	2039287	26681	ANTHROPIC	RESEARCH ENGINEER
+anthropic	obernolte	went to a party committee	-1500.00	EHRLICH, JACOB	20260722	NRCC	OBERNOLTE VICTORY FUND	2039287	26682	ANTHROPIC	MTS
+anthropic	obernolte	went to a party committee	-1500.00	HURLIMANN, SYLVIA	20260911	NRCC	OBERNOLTE VICTORY FUND	2039287	26683	ANTHROPIC PBC	TECHNICAL STAFF
+anthropic	ossoff	went to a party committee	-500.00	Bills, Steven	20260518	DSCC	OSSOFF VICTORY FUND	1985956	60203	Anthropic	AI Researcher
+anthropic	ossoff	went to a party committee	-10000.00	Bills, Steven	20260518	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	1984914	643	Anthropic	AI Researcher
+anthropic	ossoff	went to a party committee	-6499.00	Bowman, Samuel	20260608	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	2008573	830	Anthropic	AI Safety Researcher
+anthropic	ossoff	went to a party committee	-10000.00	Callahan, Andrew	20260727	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	2013246	832	Anthropic	Member Of Technical Staff
+anthropic	ossoff	went to a party committee	-8500.00	Hubinger, Evan	20260727	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	2013246	863	Anthropic	Research Scientist
+anthropic	ossoff	went to a party committee	-500.00	Leike, Jan	20260518	DSCC	OSSOFF VICTORY FUND	1985956	60152	Anthropic	Technical Staff
+anthropic	ossoff	went to a party committee	-10000.00	Leike, Jan	20260518	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	1984914	689	Anthropic	Technical Staff
+anthropic	ossoff	went to a party committee	-8500.00	Lofgren, Peter	20260727	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	2013246	880	Anthropic	Member Of Technical Staff
+anthropic	ossoff	went to a party committee	-10000.00	Markov, Todor	20260727	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	2013246	883	Anthropic	Member Of Technical Staff
+anthropic	ossoff	went to a party committee	-10000.00	Maxwell, Timothy	20260720	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	2013246	887	Anthropic	Software Engineer
+anthropic	ossoff	went to a party committee	-1800.00	Saunders, William	20260928	DSCC	OSSOFF VICTORY FUND	2038862	81364	Anthropic	AI Researcher
+anthropic	ossoff	went to a party committee	-11700.00	Saunders, William	20260928	DSCC	OSSOFF VICTORY FUND	2038862	81417	Anthropic	AI Researcher
+anthropic	ossoff	went to a party committee	-500.00	Saunders, William	20260518	DSCC	OSSOFF VICTORY FUND	1985956	60158	Anthropic	Researcher
+anthropic	ossoff	went to a party committee	-10000.00	Saunders, William	20260518	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	1984914	718	Anthropic	Researcher
+anthropic	ossoff	went to a party committee	-500.00	Templeton, Adly	20260518	DSCC	OSSOFF VICTORY FUND	1985956	60161	Anthropic	Software Engineer
+anthropic	ossoff	went to a party committee	-10000.00	Templeton, Adly	20260518	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	1984914	731	Anthropic	Software Engineer
+anthropic	ossoff	went to a party committee	-13000.00	Ziegler, Daniel	20260928	DSCC	OSSOFF VICTORY FUND	2038862	81418	Anthropic	Technical Staff
+anthropic	ossoff	went to a party committee	-10000.00	Ziegler, Daniel	20260526	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	2008573	975	Anthropic PBC	Machine Learning Researcher
+anthropic	pappas	went to a party committee	-3000.00	Jermyn, Adam	20260908	New Hampshire Democratic Party	CHRIS PAPPAS VICTORY FUND	2033874	144	Anthropic	Research Scientist
+anthropic	pappas	went to a party committee	-3000.00	Nordby, Ross	20260904	New Hampshire Democratic Party	CHRIS PAPPAS VICTORY FUND	2033874	151	Anthropic PBC	Member Of Technical Staff
+anthropic	reschenthaler	went to a party committee	-1500.00	GUPTA, RISHI	20260630	NRCC	RESCHENTHALER VICTORY FUND	2009081	51033	SOFTWARE ENGINEER	ANTHROPIC
+anthropic	reschenthaler	went to a party committee	-11500.00	LOFGREN, PETER	20260630	NRCC	RESCHENTHALER VICTORY FUND	2009081	51127	ANTHROPIC	TECHNICAL STAFF
+anthropic	ricketts	went to a party committee	-8500.00	EHRLICH, JACOB	20260623	NRSC	PETE RICKETTS VICTORY FUND	2000421	50654	ANTHROPIC	MTS
+anthropic	ricketts	went to a party committee	-8000.00	GUPTA, RISHI	20260630	NRSC	PETE RICKETTS VICTORY FUND	2008793	59975	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	ricketts	went to a party committee	-100000.00	JONES, ANDREW	20261005	NRSC	RICKETTS VICTORY	2038496	52937	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	ricketts	went to a party committee	-16500.00	LOFGREN, PETER	20260630	NRSC	PETE RICKETTS VICTORY FUND	2008793	65551	ANTHROPIC	TECHNICAL STAFF
+anthropic	schiff	went to a party committee	-13000.00	Callahan, Andrew	20260720	DSCC	SCHIFF VICTORY FUND	2033001	149358	Anthropic PBC	Technical Staff
+anthropic	schiff	went to a party committee	-1000.00	Gupta, Rishi	20260817	DSCC	SCHIFF VICTORY FUND	2033001	149360	Anthropic	Software Engineer
+anthropic	schmitt	went to a party committee	-48123.00	LOFGREN, PETER	20260924	NRSC	WINNING FOR AMERICA FUND	2038496	53078	ANTHROPIC	TECHNICAL STAFF
+anthropic	sullivan	went to another committee	-5000.00	DENISON, CARSON	20260717	LAST FRONTIER PAC	SULLIVAN VICTORY	2024217	16	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	went to another committee	-5000.00	JOHNSTON, SCOTT	20260721	LAST FRONTIER PAC	SULLIVAN VICTORY	2024217	17	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	went to a party committee	-7000.00	LOFGREN, PETER	20260718	NRSC	SULLIVAN VICTORY	2008793	65577	ANTHROPIC	TECHNICAL STAFF
+anthropic	sullivan	went to another committee	-5000.00	LOFGREN, PETER	20260718	LAST FRONTIER PAC	SULLIVAN VICTORY	2024217	18	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	thune	went to a party committee	-50000.00	EHRLICH, JACOB	20260918	NRSC	THUNE VICTORY COMMITTEE	2032982	54157	ANTHROPIC	MTS
+anthropic	thune	went to a party committee	-38000.00	EHRLICH, JACOB	20260918	NRSC	THUNE VICTORY COMMITTEE	2032982	54158	ANTHROPIC	MTS
+anthropic	warner	went to a party committee	-10000.00	Bills, Steven	20251020	Democratic Party of Virginia	MARK WARNER VICTORY FUND	1929141	546	Google Inc.	Software Engineer
+anthropic	warner	went to a party committee	-3000.00	Callahan, Andrew	20260629	Democratic Party of Virginia	MARK WARNER VICTORY FUND	2044449	340	Anthropic PBC	Technical Staff
+anthropic	warner	went to a party committee	-3000.00	Fish, Kyle	20260630	Democratic Party of Virginia	MARK WARNER VICTORY FUND	2044449	355	Anthropic	TPM
+anthropic	warner	went to a party committee	-3000.00	Lee, Raphael	20260629	Democratic Party of Virginia	MARK WARNER VICTORY FUND	2044449	375	Anthropic PBC	Technical Staff
+anthropic	warner	went to a party committee	-3000.00	Lucy, Michael	20260630	Democratic Party of Virginia	MARK WARNER VICTORY FUND	2044449	378	Anthropic	Member Of Technical Staff
+anthropic	warner	went to a party committee	-3000.00	Nordby, Ross	20260629	Democratic Party of Virginia	MARK WARNER VICTORY FUND	2044449	390	Anthropic PBC	Technical Staff
+anthropic	whitesides	went to a party committee	-4500.00	Bills, Steven	20260731	California Democratic Party	WHITESIDES VICTORY FUND	2044437	718	Anthropic PBC	AI Researcher
+anthropic	whitesides	went to a party committee	-5500.00	Callahan, Andrew	20260731	California Democratic Party	WHITESIDES VICTORY FUND	2044437	720	Anthropic PBC	Tech Staff
+anthropic	whitesides	went to a party committee	-4500.00	Ziegler, Daniel	20260731	California Democratic Party	WHITESIDES VICTORY FUND	2044437	723	Anthropic PBC	Machine Learning Researcher
+anthropic	wicker	went to a party committee	-44300.00	BROWN, TOM	20260929	NRSC	WICKER VICTORY COMMITTEE	2057124	92576	ANTHROPIC PBC	CO FOUNDER
+anthropic	wicker	went to a party committee	-25700.00	BROWN, TOM	20260929	NRSC	WICKER VICTORY COMMITTEE	2057124	94086	ANTHROPIC PBC	CO FOUNDER
+anthropic	wittman	went to a party committee	-500.00	Hurlimann, Sylvi	20260805	REPUBLICAN PARTY OF VIRGINIA INC	WITTMAN VICTORY COMMITTEE	2013001	199	Anthropic	AI Research
+anthropic	wittman	went to a party committee	-500.00	Ziegler, Daniel	20260805	REPUBLICAN PARTY OF VIRGINIA INC	WITTMAN VICTORY COMMITTEE	2013001	203	Anthropic	AI Research
+anthropic	yakym	went to a party committee	-11500.00	EHRLICH, JACOB	20260629	NRCC	RUDY VICTORY FUND	2009081	51045	ANTHROPIC	MTS
+nvidia	hickenlooper	went to a party committee	-1500.00	Lichtenbelt, Barthold	20260830	FEDERAL: Colorado Democratic Party	HICKENLOOPER VICTORY FUND	2033672	276	NVIDIA	VP Of Software
+nvidia	ossoff	went to a party committee	-3500.00	McIntyre, Bruce	20261027	Georgia Federal Elections Committee	OSSOFF VICTORY FUND	2056741	1930	Nvidia	Software Architect
+nvidia	pappas	went to another committee	-166.67	Hoose, Mark	20260615	Alaskans for Mary	PAPPAS, PELTOLA, TALARICO, VINDMAN SENATE VICTORY FUND	1997617	38368	NVIDIA	Attorney
+nvidia	merkley	share from a fund shared by several members	3500.00	Tuck, Nathan	20260724	Jeff Merkley for Oregon	OREGON BLUE VICTORY FUND	2024133	10091	NVIDIA	Computer Engineer
+nvidia	carson	share from a fund shared by several members	3000.00	Qadri, Syed	20250727	Andre Carson for Congress	THE EMPOWERMENT FUND	1921561	163	NVIDIA	Engineer
+nvidia	carson	share from a fund shared by several members	625.00	S Qadri, Syed	20250727	Andre Carson for Congress	THE EMPOWERMENT FUND	1921561	166	NVIDIA	Engineer
+nvidia	carson	share from a fund shared by several members	625.00	Mahameed, Saeed	20260503	Andre Carson for Congress	THE EMPOWERMENT FUND	1995348	203	Engineering	Engineering
+anthropic	perry	share from a fund shared by several members	1857.14	LOFGREN, PETER	20260504	Patriots for Perry	STRONGEST AMERICA JFC	1993388	2702	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	rounds	share from a fund shared by several members	3500.00	SHIELDS, DYLAN	20260717	ROUNDS FOR SENATE	ONE TEAM SENATE MAJORITY	2026951	668	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	3500.00	JERMYN, ADAM	20260713	ROUNDS FOR SENATE	ONE TEAM SENATE MAJORITY	2026951	669	ANTHROPIC	RESEARCH SCIENTIST
+anthropic	rounds	share from a fund shared by several members	3500.00	THOMPSON, MADELEINE	20260714	ROUNDS FOR SENATE	ONE TEAM SENATE MAJORITY	2026951	670	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	rounds	share from a fund shared by several members	3500.00	MARKOV, TODOR	20260723	ROUNDS FOR SENATE	ONE TEAM SENATE MAJORITY	2026951	671	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	3500.00	HURLIMANN, SYLVIA	20260714	ROUNDS FOR SENATE	ONE TEAM SENATE MAJORITY	2026951	673	ANTHROPIC, PBC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	3500.00	EVANS, MONTY	20260713	ROUNDS FOR SENATE	ONE TEAM SENATE MAJORITY	2026951	674	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	2500.00	JOHNSTON, SCOTT	20260723	ROUNDS FOR SENATE	ONE TEAM SENATE MAJORITY	2026951	679	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	3500.00	THOMPSON, MADELEINE	20260714	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2025647	5496	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	sullivan	share from a fund shared by several members	3500.00	THOMPSON, MADELEINE	20260714	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2025647	5502	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	sullivan	share from a fund shared by several members	3500.00	GUPTA, RISHI	20260713	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2025647	5506	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	3500.00	EHRLICH, JACOB	20260714	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2025647	5507	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	3500.00	APPELL, ELIZABETH	20260717	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2025647	5508	ANTHROPIC	MEMBER OF OPERATIONS STAFF
+anthropic	sullivan	share from a fund shared by several members	3500.00	GUPTA, RISHI	20260713	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2025647	5510	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	3500.00	EHRLICH, JACOB	20260714	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2025647	5511	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	3500.00	APPELL, ELIZABETH	20260717	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2025647	5512	ANTHROPIC	MEMBER OF OPERATIONS STAFF
+anthropic	sullivan	share from a fund shared by several members	3500.00	LUCY, MICHAEL	20261029	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2057713	2594	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	3500.00	LUCY, MICHAEL	20261029	ALASKANS FOR DAN SULLIVAN	ONE TEAM SENATE MAJORITY	2057713	2597	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	5000.00	THOMPSON, MADELEINE	20260714	TRUE NORTH PAC	ONE TEAM SENATE MAJORITY	2023010	42	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	sullivan	share from a fund shared by several members	5000.00	GUPTA, RISHI	20260713	TRUE NORTH PAC	ONE TEAM SENATE MAJORITY	2023010	46	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	5000.00	EHRLICH, JACOB	20260723	TRUE NORTH PAC	ONE TEAM SENATE MAJORITY	2023010	49	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	sullivan	share from a fund shared by several members	5000.00	APPELL, ELIZABETH	20260717	TRUE NORTH PAC	ONE TEAM SENATE MAJORITY	2023010	50	ANTHROPIC	MEMBER OF OPERATIONS STAFF
+anthropic	sullivan	share from a fund shared by several members	5000.00	LUCY, MICHAEL	20260715	TRUE NORTH PAC	ONE TEAM SENATE MAJORITY	2053194	40	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	5000.00	EVANS, MONTY	20260713	THE PETER NORBECK LEADERSHIP PAC	ONE TEAM SENATE MAJORITY	2024740	24	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	5000.00	HURLIMANN, SYLVIA	20260714	THE PETER NORBECK LEADERSHIP PAC	ONE TEAM SENATE MAJORITY	2024740	25	ANTHROPIC, PBC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	5000.00	JERMYN, ADAM	20260713	THE PETER NORBECK LEADERSHIP PAC	ONE TEAM SENATE MAJORITY	2024740	29	ANTHROPIC	RESEARCH SCIENTIST
+anthropic	rounds	share from a fund shared by several members	5000.00	MARKOV, TODOR	20260723	THE PETER NORBECK LEADERSHIP PAC	ONE TEAM SENATE MAJORITY	2024740	30	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	5000.00	SHIELDS, DYLAN	20260717	THE PETER NORBECK LEADERSHIP PAC	ONE TEAM SENATE MAJORITY	2024740	31	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	rounds	share from a fund shared by several members	5000.00	THOMPSON, MADELEINE	20260714	THE PETER NORBECK LEADERSHIP PAC	ONE TEAM SENATE MAJORITY	2024740	36	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	rounds	share from a fund shared by several members	5000.00	JOHNSTON, SCOTT	20260723	THE PETER NORBECK LEADERSHIP PAC	ONE TEAM SENATE MAJORITY	2024740	39	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	johnson-la	share from a fund shared by several members	3333.33	LIN, TAO	20251103	Mike Johnson for Louisiana	GROW THE MAJORITY	1940481	110659	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	johnson-la	share from a fund shared by several members	3500.00	ZIEGLER, DANIEL	20251021	Mike Johnson for Louisiana	GROW THE MAJORITY	1940481	110718	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	johnson-la	share from a fund shared by several members	3333.33	LIN, TAO	20251103	Mike Johnson for Louisiana	GROW THE MAJORITY	1940481	110815	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	johnson-la	share from a fund shared by several members	3500.00	ZIEGLER, DANIEL	20251021	Mike Johnson for Louisiana	GROW THE MAJORITY	1940481	110872	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	johnson-la	share from a fund shared by several members	3333.33	LIN, TAO	20251103	American Revival PAC	GROW THE MAJORITY	1940466	167	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	johnson-la	share from a fund shared by several members	0.01	LIN, TAO	20251103	American Revival PAC	GROW THE MAJORITY	1940466	168	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	johnson-la	share from a fund shared by several members	3500.00	ZIEGLER, DANIEL	20251021	American Revival PAC	GROW THE MAJORITY	1940466	266	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	johnson-la	share from a fund shared by several members	1500.00	ZIEGLER, DANIEL	20251021	American Revival PAC	GROW THE MAJORITY	1940466	267	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20251124	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1940014	109871	Nvidia Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20251020	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1940014	109985	Nvidia Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260120	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1963942	125431	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260223	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1963942	126462	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20251222	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1963942	126768	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260420	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1994262	44045	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260323	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1994262	44828	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260518	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1994262	45490	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260622	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	1994262	46885	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260720	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	2024431	176181	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260824	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	2024431	176588	NVIDIA Corporation	Software Architect
+nvidia	ocasiocortez	share from a fund shared by several members	12.50	Bishop, Darrell	20260921	Alexandria Ocasio-Cortez for Congress	THE SQUAD VICTORY FUND	2024431	176989	NVIDIA Corporation	Software Architect
+anthropic	kim-ca	share from a fund shared by several members	1857.15	Lofgren, Peter	20260504	Young Kim for Congress	STRONGEST AMERICA JFC	1996828	14955	Anthropic	Software Engineer
+nvidia	tlaib	share from a fund shared by several members	250.00	Harrim, Mohammad	20250210	Rashida Tlaib for Congress	ROOTED IN MOVEMENT	1886483	1931	Nvidia	Software Engineering
+nvidia	tlaib	share from a fund shared by several members	125.00	Qadri, Syed	20250727	Rashida Tlaib for Congress	THE EMPOWERMENT FUND	1920990	5098	NVIDIA	Engineer
+nvidia	tlaib	share from a fund shared by several members	500.00	Qadri, Syed	20250727	Rashida Tlaib for Congress	THE EMPOWERMENT FUND	1920990	5113	NVIDIA	Engineer
+nvidia	tlaib	share from a fund shared by several members	3000.00	Qadri, Syed	20250727	Rashida Tlaib for Congress	THE EMPOWERMENT FUND	1920990	5124	NVIDIA	Engineer
+nvidia	tlaib	share from a fund shared by several members	625.00	Mahameed, Saeed	20260503	Rashida Tlaib for Congress	THE EMPOWERMENT FUND	1996480	7079	Nvidia	Engineering
+nvidia	omar	share from a fund shared by several members	3000.00	Qadri, Syed	20250727	Ilhan for Congress	THE EMPOWERMENT FUND	1920513	6851	NVIDIA	Engineer
+nvidia	omar	share from a fund shared by several members	500.00	Qadri, Syed	20250727	Ilhan for Congress	THE EMPOWERMENT FUND	1920513	6852	NVIDIA	Engineer
+nvidia	omar	share from a fund shared by several members	125.00	Qadri, Syed	20250727	Ilhan for Congress	THE EMPOWERMENT FUND	1920513	6853	NVIDIA	Engineer
+nvidia	omar	share from a fund shared by several members	625.00	Mahameed, Saeed	20260503	Ilhan for Congress	THE EMPOWERMENT FUND	2003145	11808	Nvidia	Engineering
+anthropic	kean	share from a fund shared by several members	1857.15	LOFGREN, PETER	20260504	KEAN FOR CONGRESS INC	STRONGEST AMERICA JFC	2047503	510	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	salazar	share from a fund shared by several members	1857.14	LOFGREN, PETER	20260504	Salazar for Congress	STRONGEST AMERICA JFC	1995196	349	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	luna	share from a fund shared by several members	1857.14	LOFGREN, PETER	20260504	ANNA PAULINA LUNA FOR CONGRESS	STRONGEST AMERICA JFC	1994540	3211	ANTHROPIC	SOFTWARE ENGINEER
+nvidia	ramirez	share from a fund shared by several members	250.00	Harrim, Mohammad	20250210	United with Delia for Congress	ROOTED IN MOVEMENT	1886901	319	Nvidia	Software Engineering
+nvidia	gray	share from a fund shared by several members	333.33	Twardowski, Kirk	20261005	Adam Gray for Congress	CALIFORNIA HOUSE MAJORITY FUND	2058654	387	NVDIA Corp	Engineeer
+anthropic	lawler	share from a fund shared by several members	1857.14	LOFGREN, PETER	20260622	LAWLER FOR CONGRESS, INC.	STRONGEST AMERICA JFC	1989486	1233	ANTHROPIC	SOFTWARE ENGINEER
+anthropic	ricketts	share from a fund shared by several members	3500.00	ZIEGLER, DANIEL	20260723	PETE RICKETTS FOR SENATE	ONE TEAM SENATE MAJORITY	2027137	3026	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	ricketts	share from a fund shared by several members	3500.00	COLLINS, BRENDAN	20260714	PETE RICKETTS FOR SENATE	ONE TEAM SENATE MAJORITY	2027137	3027	ANTHROPIC	RESEARCH ENGINEER
+anthropic	ricketts	share from a fund shared by several members	3500.00	CHEN, BRIAN	20260714	PETE RICKETTS FOR SENATE	ONE TEAM SENATE MAJORITY	2027137	3030	ANTHROPIC	RESEARCH ENGINEER
+anthropic	ricketts	share from a fund shared by several members	3500.00	LUCY, MICHAEL	20260807	PETE RICKETTS FOR SENATE	ONE TEAM SENATE MAJORITY	2027137	3033	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	ricketts	share from a fund shared by several members	5000.00	ZIEGLER, DANIEL	20260723	AMERICAN EXCELLENCE PAC	ONE TEAM SENATE MAJORITY	2054155	62	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	ricketts	share from a fund shared by several members	5000.00	COLLINS, BRENDAN	20260714	AMERICAN EXCELLENCE PAC	ONE TEAM SENATE MAJORITY	2054155	63	ANTHROPIC	RESEARCH ENGINEER
+anthropic	ricketts	share from a fund shared by several members	5000.00	CHEN, BRIAN	20260714	AMERICAN EXCELLENCE PAC	ONE TEAM SENATE MAJORITY	2054155	67	ANTHROPIC	RESEARCH ENGINEER
+anthropic	ricketts	share from a fund shared by several members	5000.00	LUCY, MICHAEL	20260807	AMERICAN EXCELLENCE PAC	ONE TEAM SENATE MAJORITY	2054155	70	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+nvidia	simon	share from a fund shared by several members	3000.00	Qadri, Syed	20250727	Lateefah for Congress	THE EMPOWERMENT FUND	1919494	491	NVIDIA	Engineer
+nvidia	simon	share from a fund shared by several members	625.00	S Qadri, Syed	20250727	Lateefah for Congress	THE EMPOWERMENT FUND	1919494	494	NVIDIA	Engineer
+nvidia	simon	share from a fund shared by several members	625.00	Mahameed, Saeed	20260602	Lateefah for Congress	THE EMPOWERMENT FUND	2015594	392	Nvidia	Engineering
+anthropic	mackenzie	share from a fund shared by several members	1857.14	LOFGREN, PETER	20260504	MACKENZIE FOR CONGRESS COMMITTEE	STRONGEST AMERICA JFC	1995251	3451	ANTHROPIC	SOFTWARE ENGINEER
+nvidia	tran	share from a fund shared by several members	333.33	Twardowski, Kirk	20261005	Derek Tran for Congress	CALIFORNIA HOUSE MAJORITY FUND	2040080	565	NVDIA Corp	Engineeer
+anthropic	moody	share from a fund shared by several members	3500.00	HURLIMANN, SYLVIA	20260806	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11579	ANTHROPIC, PBC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	3500.00	JERMYN, ADAM	20260806	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11580	ANTHROPIC	RESEARCH SCIENTIST
+anthropic	moody	share from a fund shared by several members	3500.00	HURLIMANN, SYLVIA	20260806	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11583	ANTHROPIC, PBC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	3500.00	JERMYN, ADAM	20260806	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11584	ANTHROPIC	RESEARCH SCIENTIST
+anthropic	moody	share from a fund shared by several members	3500.00	DENISON, CARSON	20260817	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11590	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	3500.00	EHRLICH, JACOB	20260817	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11591	ANTHROPIC	MTS
+anthropic	moody	share from a fund shared by several members	3500.00	GUPTA, RISHI	20260817	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11592	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	3500.00	LOFGREN, PETER	20260817	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11593	ANTHROPIC	TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	3500.00	DENISON, CARSON	20260817	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11595	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	3500.00	EHRLICH, JACOB	20260817	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11596	ANTHROPIC	MTS
+anthropic	moody	share from a fund shared by several members	3500.00	GUPTA, RISHI	20260817	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11597	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	3500.00	LOFGREN, PETER	20260817	MOODY FOR FLORIDA	ONE TEAM SENATE MAJORITY	2026655	11598	ANTHROPIC	TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	3500.00	ZIEGLER, DANIEL	20260713	HUSTED FOR SENATE	ONE TEAM SENATE MAJORITY	2023761	21292	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	husted	share from a fund shared by several members	3500.00	DENISON, CARSON	20260714	HUSTED FOR SENATE	ONE TEAM SENATE MAJORITY	2023761	21294	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	3500.00	EDWARDS-APPELL, ELIZABETH	20260717	HUSTED FOR SENATE	ONE TEAM SENATE MAJORITY	2023761	21295	ANTHROPIC	MEMBER OF OPERATIONS STAFF
+anthropic	husted	share from a fund shared by several members	3500.00	JOHNSTON, SCOTT	20260713	HUSTED FOR SENATE	ONE TEAM SENATE MAJORITY	2023761	21297	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	3500.00	LOFGREN, PETER	20260715	HUSTED FOR SENATE	ONE TEAM SENATE MAJORITY	2023761	21298	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	3500.00	MERRILL, NICHOLAS	20260715	HUSTED FOR SENATE	ONE TEAM SENATE MAJORITY	2023761	21299	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	3500.00	SELLITTO, MICHAEL	20260723	HUSTED FOR SENATE	ONE TEAM SENATE MAJORITY	2023761	21301	ANTHROPIC PBC	PUBLIC POLICY
+anthropic	moody	share from a fund shared by several members	5000.00	HURLIMANN, SYLVIA	20260806	FLORIDA LEADS	ONE TEAM SENATE MAJORITY	2026650	28	ANTHROPIC, PBC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	5000.00	JERMYN, ADAM	20260806	FLORIDA LEADS	ONE TEAM SENATE MAJORITY	2026650	29	ANTHROPIC	RESEARCH SCIENTIST
+anthropic	moody	share from a fund shared by several members	5000.00	DENISON, CARSON	20260902	FLORIDA LEADS	ONE TEAM SENATE MAJORITY	2026650	38	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	5000.00	EHRLICH, JACOB	20260902	FLORIDA LEADS	ONE TEAM SENATE MAJORITY	2026650	39	ANTHROPIC	MTS
+anthropic	moody	share from a fund shared by several members	5000.00	GUPTA, RISHI	20260902	FLORIDA LEADS	ONE TEAM SENATE MAJORITY	2026650	40	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	moody	share from a fund shared by several members	5000.00	LOFGREN, PETER	20260902	FLORIDA LEADS	ONE TEAM SENATE MAJORITY	2026650	41	ANTHROPIC	TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	5000.00	ZIEGLER, DANIEL	20260713	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	ONE TEAM SENATE MAJORITY	2023659	33	ANTHROPIC PBC	MACHINE LEARNING RESEARCHER
+anthropic	husted	share from a fund shared by several members	5000.00	DENISON, CARSON	20260714	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	ONE TEAM SENATE MAJORITY	2023659	35	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	5000.00	EDWARDS-APPELL, ELIZABETH	20260717	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	ONE TEAM SENATE MAJORITY	2023659	36	ANTHROPIC	MEMBER OF OPERATIONS STAFF
+anthropic	husted	share from a fund shared by several members	5000.00	JOHNSTON, SCOTT	20260713	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	ONE TEAM SENATE MAJORITY	2023659	37	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	5000.00	LOFGREN, PETER	20260713	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	ONE TEAM SENATE MAJORITY	2023659	38	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	5000.00	MERRILL, NICHOLAS	20260715	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	ONE TEAM SENATE MAJORITY	2023659	39	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+anthropic	husted	share from a fund shared by several members	5000.00	SELLITTO, MICHAEL	20260723	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	ONE TEAM SENATE MAJORITY	2023659	40	ANTHROPIC PBC	PUBLIC POLICY
+anthropic	guthrie	missing in the table: gift to the leadership PAC BrettPAC	5000.00	Hydrie, Alexander	20260823			2053266	31	Anthropic	Technical Staff
+anthropic	guthrie	missing in the table: gift to the leadership PAC BrettPAC	5000.00	Leike, Jan	20260823			2053266	34	Anthropic	Technical Staff
+anthropic	guthrie	missing in the table: gift to the leadership PAC BrettPAC	5000.00	Lofgren, Peter	20260901			2053266	36	Anthropic	Research Engineer
+anthropic	banks	missing in the table: share from Banks Victory Fund, to the leadership PAC	2000.00	EVANS, MONTY	20260621			2000379	34	ANTHROPIC PBC	MEMBER OF TECHNICAL STAFF
+anthropic	banks	missing in the table: share from Banks Victory Fund, to the leadership PAC	5000.00	LOFGREN, PETER	20260623			2000379	37	ANTHROPIC	TECHNICAL STAFF
+anthropic	banks	missing in the table: share from Banks Victory Fund, to the leadership PAC	1000.00	EHRLICH, JACOB	20260623			2000379	38	ANTHROPIC	MTS
+anthropic	fong	missing in the table: share from Fong Victory Fund, to the leadership PAC	3500.00	Evans, Monty	20260706			2032240	27	Anthropic PBC	Member of Technical Staff
+anthropic	fong	missing in the table: share from Fong Victory Fund, to the leadership PAC	3500.00	Johnston, Scott	20260708			2032240	28	Anthropic	Member of Technical Staff
+anthropic	khanna	missing in the table: gift the campaign reattributed from a spouse	3500.00	Jensen, Kate	20250514			1901934	586	Anthropic	Head Of Sales
+anthropic	khanna	missing in the table: gift the campaign reattributed from a spouse	3500.00	Jensen, Kate	20250514			1901934	587	Anthropic	Head Of Sales
+anthropic	clark	PAC gift the PAC voided	-3500.00	Katherine Clark For Congress	20261021			2055736	101		
+anthropic	vasquez	PAC gift the PAC voided	-1250.00	Gabe Vasquez For Congress	20261021			2055736	102		
+anthropic	bluntrochester	PAC gift the PAC voided	-3500.00	Lisa Blunt Rochester For Senate	20261021			2055736	103		
+anthropic	padilla	PAC gift the PAC voided	-3500.00	Alex Padilla For Senate	20261021			2055736	104		
+anthropic	panetta	PAC gift the PAC voided	-1500.00	Jimmy Panetta For Congress	20261021			2055736	107		
